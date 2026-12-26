@@ -1,0 +1,1001 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+1,ORD-2023-00001,2023-04-25,2023-04-26,Second Class,C-1238,Alex Johnson,Home Office,United States,Columbus,Ohio,43004,East,P-19863,Technology,Machines,Laser Printer,3069.69,4,0.05,1160.52
+2,ORD-2024-00002,2024-07-28,2024-07-30,Second Class,C-1980,Casey Brown,Corporate,United States,New York City,New York,10001,East,P-11674,Technology,Copiers,Multifunction Copier,4440.19,8,0.2,1403.69
+3,ORD-2024-00003,2024-01-25,2024-01-26,First Class,C-1591,Robin Thomas,Consumer,United States,Los Angeles,California,90001,West,P-11139,Office Supplies,Storage,Storage Box,250.58,5,0.0,72.99
+4,ORD-2024-00004,2024-11-08,2024-11-10,Second Class,C-1546,Casey Johnson,Home Office,United States,New York City,New York,10001,East,P-14010,Office Supplies,Binders,Ring Binder Pack,99.74,2,0.15,26.74
+5,ORD-2024-00005,2024-04-18,2024-04-22,Second Class,C-1671,Cameron Miller,Corporate,United States,Chicago,Illinois,60601,Central,P-16482,Office Supplies,Paper,Sticky Notes Pack,40.56,6,0.0,13.34
+6,ORD-2024-00006,2024-10-20,2024-10-24,Same Day,C-1093,Morgan Brown,Consumer,United States,Atlanta,Georgia,30301,South,P-11796,Furniture,Bookcases,Wood Bookcase,907.49,4,0.3,38.84
+7,ORD-2024-00007,2024-10-04,2024-10-06,First Class,C-1787,Alex Johnson,Home Office,United States,Chicago,Illinois,60601,Central,P-15573,Technology,Copiers,Compact Copier,845.57,2,0.15,25.06
+8,ORD-2023-00008,2023-10-28,2023-11-01,Second Class,C-1156,Drew Thomas,Corporate,United States,Los Angeles,California,90001,West,P-12646,Furniture,Furnishings,Desk Lamp,1709.64,5,0.2,219.66
+9,ORD-2024-00009,2024-06-27,2024-06-28,Standard Class,C-1749,Cameron Johnson,Corporate,United States,Dallas,Texas,75201,Central,P-11133,Technology,Machines,Document Scanner,756.07,1,0.0,238.5
+10,ORD-2024-00010,2024-06-29,2024-07-01,First Class,C-1408,Sam Davis,Home Office,United States,Seattle,Washington,98101,West,P-16118,Furniture,Furnishings,Decorative Vase,828.23,3,0.1,56.1
+11,ORD-2024-00011,2024-06-13,2024-06-17,Standard Class,C-1927,Alex Davis,Consumer,United States,San Diego,California,92101,West,P-15413,Furniture,Tables,Office Desk,82.5,2,0.1,31.58
+12,ORD-2024-00012,2024-06-10,2024-06-12,Standard Class,C-1674,Morgan Johnson,Corporate,United States,Los Angeles,California,90001,West,P-15804,Office Supplies,Art,Marker Set,111.53,3,0.3,4.29
+13,ORD-2024-00013,2024-02-25,2024-02-29,Same Day,C-1187,Avery Brown,Corporate,United States,San Antonio,Texas,78201,Central,P-17579,Technology,Phones,Conference Phone,1563.46,2,0.0,524.47
+14,ORD-2023-00014,2023-03-19,2023-03-23,Second Class,C-1388,Jamie Smith,Consumer,United States,Houston,Texas,77001,Central,P-16396,Technology,Phones,Smartphone,187.2,1,0.0,47.71
+15,ORD-2024-00015,2024-04-10,2024-04-13,Same Day,C-1514,Alex Thomas,Home Office,United States,Phoenix,Arizona,85001,West,P-12579,Office Supplies,Art,Marker Set,32.51,4,0.1,12.3
+16,ORD-2024-00016,2024-06-04,2024-06-05,Standard Class,C-1429,Alex Thomas,Home Office,United States,New York City,New York,10001,East,P-19562,Furniture,Chairs,Mesh Task Chair,670.37,2,0.3,90.85
+17,ORD-2024-00017,2024-06-19,2024-06-22,Same Day,C-1636,Jordan Smith,Home Office,United States,Jacksonville,Florida,32099,South,P-11638,Office Supplies,Paper,Sticky Notes Pack,86.96,6,0.05,21.16
+18,ORD-2024-00018,2024-07-04,2024-07-06,Standard Class,C-1683,Cameron Anderson,Home Office,United States,Los Angeles,California,90001,West,P-14905,Technology,Machines,Laser Printer,1079.24,6,0.0,147.35
+19,ORD-2024-00019,2024-11-10,2024-11-11,Same Day,C-1257,Robin Wilson,Consumer,United States,Atlanta,Georgia,30301,South,P-11512,Furniture,Bookcases,Wood Bookcase,447.87,2,0.3,55.82
+20,ORD-2024-00020,2024-03-09,2024-03-12,Second Class,C-1558,Jordan Johnson,Consumer,United States,Columbus,Ohio,43004,East,P-16049,Furniture,Chairs,Wooden Dining Chair,1133.15,3,0.3,103.32
+21,ORD-2024-00021,2024-07-19,2024-07-21,First Class,C-1798,Morgan Johnson,Home Office,United States,Jacksonville,Florida,32099,South,P-16658,Office Supplies,Paper,Copy Paper,326.1,5,0.1,31.64
+22,ORD-2023-00022,2023-06-08,2023-06-10,Second Class,C-1806,Morgan Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-11771,Furniture,Tables,Conference Table,393.61,1,0.05,50.04
+23,ORD-2023-00023,2023-02-09,2023-02-13,First Class,C-1359,Casey Johnson,Home Office,United States,San Antonio,Texas,78201,Central,P-18346,Furniture,Tables,Conference Table,2470.91,6,0.1,424.11
+24,ORD-2024-00024,2024-11-26,2024-12-01,Standard Class,C-1394,Riley Moore,Home Office,United States,San Antonio,Texas,78201,Central,P-13114,Office Supplies,Binders,Ring Binder Pack,420.78,5,0.05,86.73
+25,ORD-2023-00025,2023-02-15,2023-02-21,First Class,C-1682,Jordan Wilson,Corporate,United States,Phoenix,Arizona,85001,West,P-15344,Office Supplies,Binders,Lever Arch File,308.17,4,0.1,53.9
+26,ORD-2024-00026,2024-12-14,2024-12-17,First Class,C-1293,Drew Smith,Consumer,United States,San Antonio,Texas,78201,Central,P-17043,Technology,Accessories,Wireless Mouse,4002.8,7,0.3,596.92
+27,ORD-2024-00027,2024-08-16,2024-08-21,First Class,C-1527,Robin Johnson,Home Office,United States,Seattle,Washington,98101,West,P-15491,Technology,Machines,Document Scanner,4920.78,8,0.15,196.93
+28,ORD-2023-00028,2023-08-29,2023-09-04,Second Class,C-1735,Robin Thomas,Home Office,United States,Los Angeles,California,90001,West,P-16291,Office Supplies,Paper,Copy Paper,265.86,3,0.0,42.2
+29,ORD-2024-00029,2024-02-14,2024-02-16,Second Class,C-1820,Jordan Taylor,Corporate,United States,San Diego,California,92101,West,P-18702,Furniture,Chairs,Ergonomic Office Chair,835.12,7,0.05,328.67
+30,ORD-2024-00030,2024-09-01,2024-09-04,Second Class,C-1281,Drew Taylor,Corporate,United States,Dallas,Texas,75201,Central,P-11269,Office Supplies,Art,Drawing Paper,340.65,8,0.05,108.93
+31,ORD-2023-00031,2023-10-20,2023-10-22,Same Day,C-1425,Riley Anderson,Consumer,United States,Charlotte,North Carolina,28202,South,P-13388,Office Supplies,Storage,Desktop Drawer,70.19,2,0.05,23.51
+32,ORD-2024-00032,2024-03-06,2024-03-10,Second Class,C-1499,Jamie Anderson,Consumer,United States,Denver,Colorado,80201,West,P-14471,Technology,Phones,Conference Phone,4100.87,7,0.15,265.62
+33,ORD-2024-00033,2024-05-12,2024-05-13,Standard Class,C-1085,Jamie Thomas,Home Office,United States,San Antonio,Texas,78201,Central,P-17022,Office Supplies,Storage,Storage Box,216.56,7,0.3,38.03
+34,ORD-2024-00034,2024-04-17,2024-04-19,Standard Class,C-1481,Jamie Wilson,Consumer,United States,Chicago,Illinois,60601,Central,P-18837,Furniture,Bookcases,Metal Bookcase,1534.27,6,0.05,466.03
+35,ORD-2023-00035,2023-12-25,2023-12-27,Second Class,C-1476,Robin Johnson,Home Office,United States,New York City,New York,10001,East,P-14198,Technology,Phones,Conference Phone,62.42,1,0.0,22.98
+36,ORD-2024-00036,2024-01-13,2024-01-15,Standard Class,C-1606,Sam Davis,Home Office,United States,Seattle,Washington,98101,West,P-13978,Technology,Phones,Smartphone,2686.53,5,0.0,298.93
+37,ORD-2024-00037,2024-12-14,2024-12-17,Standard Class,C-1443,Jamie Taylor,Corporate,United States,Los Angeles,California,90001,West,P-17532,Technology,Phones,Conference Phone,93.56,1,0.1,17.72
+38,ORD-2023-00038,2023-06-06,2023-06-10,Same Day,C-1249,Jordan Wilson,Corporate,United States,Charlotte,North Carolina,28202,South,P-19336,Furniture,Bookcases,Corner Shelf,1763.38,8,0.15,126.62
+39,ORD-2024-00039,2024-11-15,2024-11-19,Standard Class,C-1529,Casey Anderson,Consumer,United States,Jacksonville,Florida,32099,South,P-11402,Office Supplies,Binders,Presentation Binder,196.74,6,0.05,60.89
+40,ORD-2024-00040,2024-02-21,2024-02-25,First Class,C-1484,Morgan Wilson,Home Office,United States,Houston,Texas,77001,Central,P-18698,Technology,Accessories,USB-C Hub,334.56,8,0.3,82.8
+41,ORD-2024-00041,2024-03-11,2024-03-17,Second Class,C-1221,Sam Brown,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-17933,Technology,Machines,Document Scanner,4764.23,8,0.1,1318.32
+42,ORD-2024-00042,2024-08-26,2024-08-31,First Class,C-1714,Alex Anderson,Consumer,United States,Phoenix,Arizona,85001,West,P-18042,Technology,Machines,Laser Printer,205.55,4,0.1,44.97
+43,ORD-2023-00043,2023-01-13,2023-01-18,Standard Class,C-1590,Jamie Taylor,Home Office,United States,Los Angeles,California,90001,West,P-10878,Office Supplies,Art,Sketch Pens,60.61,8,0.1,13.26
+44,ORD-2023-00044,2023-06-02,2023-06-07,First Class,C-1880,Avery Taylor,Home Office,United States,Chicago,Illinois,60601,Central,P-17025,Office Supplies,Binders,Ring Binder Pack,89.83,2,0.2,25.75
+45,ORD-2024-00045,2024-08-05,2024-08-10,Same Day,C-1298,Avery Thomas,Consumer,United States,Phoenix,Arizona,85001,West,P-13792,Furniture,Chairs,Ergonomic Office Chair,1350.43,4,0.1,519.08
+46,ORD-2024-00046,2024-12-24,2024-12-27,Second Class,C-1930,Drew Davis,Corporate,United States,Phoenix,Arizona,85001,West,P-12330,Technology,Copiers,Multifunction Copier,2197.12,4,0.1,170.66
+47,ORD-2023-00047,2023-03-03,2023-03-05,Standard Class,C-1910,Jordan Thomas,Corporate,United States,Los Angeles,California,90001,West,P-15280,Office Supplies,Storage,Desktop Drawer,109.1,2,0.15,22.79
+48,ORD-2023-00048,2023-09-14,2023-09-15,Second Class,C-1599,Avery Wilson,Corporate,United States,Jacksonville,Florida,32099,South,P-18056,Furniture,Tables,Side Table,320.62,1,0.3,88.47
+49,ORD-2024-00049,2024-04-26,2024-04-29,Same Day,C-1090,Drew Smith,Corporate,United States,Los Angeles,California,90001,West,P-14135,Office Supplies,Storage,Desktop Drawer,120.95,2,0.05,9.6
+50,ORD-2023-00050,2023-04-29,2023-05-03,First Class,C-1562,Alex Davis,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-14719,Technology,Phones,Conference Phone,3925.99,8,0.15,833.51
+51,ORD-2024-00051,2024-12-16,2024-12-20,Standard Class,C-1663,Jordan Taylor,Consumer,United States,San Diego,California,92101,West,P-18165,Furniture,Chairs,Mesh Task Chair,326.38,4,0.3,82.94
+52,ORD-2023-00052,2023-10-26,2023-10-31,First Class,C-1791,Taylor Johnson,Corporate,United States,Atlanta,Georgia,30301,South,P-15568,Technology,Machines,Document Scanner,2536.17,8,0.15,164.55
+53,ORD-2024-00053,2024-06-03,2024-06-06,Same Day,C-1466,Riley Anderson,Corporate,United States,Atlanta,Georgia,30301,South,P-13090,Furniture,Bookcases,Corner Shelf,1334.64,5,0.2,285.97
+54,ORD-2023-00054,2023-09-02,2023-09-07,Same Day,C-1987,Robin Brown,Consumer,United States,Charlotte,North Carolina,28202,South,P-12068,Office Supplies,Paper,Premium Notepad,58.18,1,0.1,14.87
+55,ORD-2024-00055,2024-08-27,2024-08-30,Same Day,C-1665,Casey Miller,Consumer,United States,Dallas,Texas,75201,Central,P-15383,Furniture,Furnishings,Desk Lamp,3256.47,8,0.0,1196.81
+56,ORD-2024-00056,2024-11-21,2024-11-26,Same Day,C-1100,Sam Johnson,Home Office,United States,Denver,Colorado,80201,West,P-11646,Office Supplies,Storage,Storage Box,63.26,8,0.2,1.08
+57,ORD-2023-00057,2023-06-20,2023-06-26,Second Class,C-1080,Taylor Brown,Home Office,United States,San Diego,California,92101,West,P-16267,Office Supplies,Binders,Ring Binder Pack,217.42,6,0.0,52.05
+58,ORD-2024-00058,2024-11-30,2024-12-02,Second Class,C-1075,Robin Anderson,Corporate,United States,Jacksonville,Florida,32099,South,P-15661,Office Supplies,Paper,Copy Paper,145.37,8,0.3,3.17
+59,ORD-2023-00059,2023-11-03,2023-11-09,Standard Class,C-1849,Casey Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-16484,Office Supplies,Storage,Desktop Drawer,367.59,5,0.05,102.58
+60,ORD-2023-00060,2023-01-09,2023-01-14,Standard Class,C-1925,Casey Brown,Home Office,United States,Phoenix,Arizona,85001,West,P-10645,Technology,Phones,Conference Phone,5260.69,8,0.1,1730.16
+61,ORD-2024-00061,2024-03-27,2024-03-28,First Class,C-1850,Riley Anderson,Consumer,United States,Phoenix,Arizona,85001,West,P-14210,Technology,Machines,Laminator,1200.77,3,0.0,422.35
+62,ORD-2024-00062,2024-05-08,2024-05-11,Standard Class,C-1809,Drew Miller,Corporate,United States,Atlanta,Georgia,30301,South,P-10228,Technology,Machines,Laser Printer,6243.36,8,0.0,1084.89
+63,ORD-2024-00063,2024-07-03,2024-07-04,First Class,C-1937,Cameron Anderson,Home Office,United States,Phoenix,Arizona,85001,West,P-13626,Office Supplies,Storage,Storage Box,235.66,5,0.2,32.42
+64,ORD-2023-00064,2023-03-06,2023-03-12,Same Day,C-1464,Drew Brown,Corporate,United States,Columbus,Ohio,43004,East,P-18850,Office Supplies,Storage,Storage Box,597.65,7,0.0,150.91
+65,ORD-2024-00065,2024-08-24,2024-08-30,First Class,C-1101,Avery Davis,Home Office,United States,San Antonio,Texas,78201,Central,P-16018,Technology,Accessories,Keyboard,483.1,2,0.15,76.76
+66,ORD-2024-00066,2024-10-22,2024-10-25,First Class,C-1249,Alex Smith,Consumer,United States,Dallas,Texas,75201,Central,P-19250,Furniture,Furnishings,Wall Clock,2094.96,4,0.0,728.8
+67,ORD-2023-00067,2023-03-12,2023-03-17,Second Class,C-1112,Drew Wilson,Home Office,United States,Houston,Texas,77001,Central,P-10422,Furniture,Tables,Office Desk,2514.56,6,0.05,158.79
+68,ORD-2023-00068,2023-01-16,2023-01-19,Standard Class,C-1462,Riley Anderson,Home Office,United States,Chicago,Illinois,60601,Central,P-13629,Furniture,Bookcases,Wood Bookcase,167.36,3,0.1,23.4
+69,ORD-2023-00069,2023-02-14,2023-02-20,Standard Class,C-1329,Avery Johnson,Home Office,United States,Jacksonville,Florida,32099,South,P-12430,Technology,Machines,Document Scanner,409.46,1,0.0,156.94
+70,ORD-2023-00070,2023-05-10,2023-05-13,Same Day,C-1462,Drew Davis,Consumer,United States,Los Angeles,California,90001,West,P-16779,Technology,Machines,Document Scanner,3073.16,5,0.15,1019.45
+71,ORD-2024-00071,2024-04-09,2024-04-13,Same Day,C-1098,Jordan Johnson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16105,Office Supplies,Binders,Presentation Binder,228.0,7,0.1,21.39
+72,ORD-2023-00072,2023-05-14,2023-05-19,First Class,C-1360,Casey Thomas,Consumer,United States,Seattle,Washington,98101,West,P-19468,Furniture,Bookcases,Corner Shelf,369.08,2,0.15,26.57
+73,ORD-2023-00073,2023-08-06,2023-08-08,Standard Class,C-1623,Drew Thomas,Home Office,United States,Dallas,Texas,75201,Central,P-14381,Technology,Copiers,Multifunction Copier,1254.65,2,0.1,234.06
+74,ORD-2023-00074,2023-07-04,2023-07-07,Second Class,C-1385,Alex Johnson,Corporate,United States,New York City,New York,10001,East,P-17432,Technology,Machines,Document Scanner,3642.18,6,0.0,1443.55
+75,ORD-2023-00075,2023-06-11,2023-06-14,Same Day,C-1424,Jamie Taylor,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-13531,Office Supplies,Storage,Storage Box,137.76,2,0.0,54.04
+76,ORD-2024-00076,2024-06-08,2024-06-09,Standard Class,C-1209,Cameron Smith,Corporate,United States,Seattle,Washington,98101,West,P-13460,Office Supplies,Art,Marker Set,160.48,5,0.3,53.45
+77,ORD-2023-00077,2023-05-21,2023-05-24,Standard Class,C-1406,Robin Miller,Home Office,United States,Seattle,Washington,98101,West,P-10693,Office Supplies,Storage,File Organizer,16.24,1,0.15,2.27
+78,ORD-2023-00078,2023-01-20,2023-01-24,Same Day,C-1851,Taylor Thomas,Home Office,United States,San Antonio,Texas,78201,Central,P-15928,Furniture,Bookcases,Corner Shelf,1362.36,7,0.2,265.19
+79,ORD-2024-00079,2024-03-23,2024-03-24,Standard Class,C-1543,Jordan Anderson,Home Office,United States,Los Angeles,California,90001,West,P-13176,Furniture,Furnishings,Decorative Vase,422.82,7,0.2,114.22
+80,ORD-2023-00080,2023-12-24,2023-12-27,Same Day,C-1772,Robin Taylor,Home Office,United States,Atlanta,Georgia,30301,South,P-19494,Technology,Accessories,Wireless Mouse,333.84,2,0.05,51.94
+81,ORD-2024-00081,2024-11-28,2024-12-03,Standard Class,C-1317,Riley Anderson,Corporate,United States,San Diego,California,92101,West,P-17404,Technology,Machines,Laminator,3333.56,6,0.05,446.36
+82,ORD-2023-00082,2023-02-28,2023-03-03,Second Class,C-1329,Alex Taylor,Home Office,United States,New York City,New York,10001,East,P-17792,Office Supplies,Binders,Lever Arch File,59.3,2,0.2,1.41
+83,ORD-2023-00083,2023-06-04,2023-06-05,First Class,C-1381,Cameron Brown,Corporate,United States,Dallas,Texas,75201,Central,P-16347,Office Supplies,Binders,Presentation Binder,11.79,2,0.2,0.31
+84,ORD-2023-00084,2023-12-13,2023-12-19,First Class,C-1083,Cameron Brown,Home Office,United States,San Antonio,Texas,78201,Central,P-12317,Technology,Phones,Conference Phone,2253.07,6,0.0,753.25
+85,ORD-2023-00085,2023-12-25,2023-12-28,Standard Class,C-1661,Sam Anderson,Home Office,United States,Atlanta,Georgia,30301,South,P-16937,Technology,Copiers,Multifunction Copier,586.53,2,0.1,200.56
+86,ORD-2024-00086,2024-01-06,2024-01-07,Standard Class,C-1677,Jordan Anderson,Corporate,United States,Dallas,Texas,75201,Central,P-12147,Office Supplies,Storage,File Organizer,164.95,4,0.1,59.47
+87,ORD-2024-00087,2024-01-21,2024-01-23,Second Class,C-1546,Casey Taylor,Consumer,United States,Jacksonville,Florida,32099,South,P-15070,Furniture,Tables,Side Table,546.84,3,0.3,143.6
+88,ORD-2024-00088,2024-04-25,2024-04-27,Same Day,C-1895,Casey Smith,Corporate,United States,Seattle,Washington,98101,West,P-19085,Office Supplies,Art,Sketch Pens,170.02,5,0.15,51.92
+89,ORD-2023-00089,2023-04-16,2023-04-22,First Class,C-1952,Morgan Taylor,Consumer,United States,Atlanta,Georgia,30301,South,P-16797,Technology,Phones,Cordless Office Phone,324.87,2,0.05,81.12
+90,ORD-2024-00090,2024-02-10,2024-02-15,Standard Class,C-1293,Taylor Brown,Corporate,United States,New York City,New York,10001,East,P-12273,Office Supplies,Paper,Premium Notepad,56.53,2,0.1,8.78
+91,ORD-2024-00091,2024-12-23,2024-12-27,First Class,C-1124,Casey Davis,Consumer,United States,Seattle,Washington,98101,West,P-13906,Office Supplies,Binders,Ring Binder Pack,15.17,1,0.1,2.85
+92,ORD-2024-00092,2024-10-16,2024-10-21,First Class,C-1246,Alex Thomas,Home Office,United States,San Antonio,Texas,78201,Central,P-16825,Office Supplies,Binders,Ring Binder Pack,373.43,8,0.2,50.53
+93,ORD-2024-00093,2024-11-11,2024-11-17,First Class,C-1246,Riley Johnson,Home Office,United States,Chicago,Illinois,60601,Central,P-11698,Furniture,Bookcases,Wood Bookcase,412.05,1,0.15,98.42
+94,ORD-2024-00094,2024-08-18,2024-08-24,Second Class,C-1064,Avery Brown,Home Office,United States,Seattle,Washington,98101,West,P-17498,Office Supplies,Paper,Copy Paper,284.55,6,0.2,28.04
+95,ORD-2023-00095,2023-10-28,2023-10-30,First Class,C-1882,Morgan Wilson,Consumer,United States,New York City,New York,10001,East,P-15438,Furniture,Tables,Office Desk,1622.28,6,0.1,482.64
+96,ORD-2023-00096,2023-05-08,2023-05-11,Same Day,C-1080,Casey Johnson,Corporate,United States,Phoenix,Arizona,85001,West,P-19870,Office Supplies,Art,Drawing Paper,136.45,8,0.15,32.51
+97,ORD-2023-00097,2023-07-04,2023-07-09,Standard Class,C-1744,Riley Taylor,Corporate,United States,Denver,Colorado,80201,West,P-17126,Office Supplies,Storage,File Organizer,54.65,2,0.1,13.17
+98,ORD-2024-00098,2024-10-16,2024-10-17,First Class,C-1392,Robin Miller,Home Office,United States,Phoenix,Arizona,85001,West,P-10530,Furniture,Furnishings,Wall Clock,325.59,3,0.0,132.9
+99,ORD-2023-00099,2023-06-07,2023-06-13,Second Class,C-1511,Jordan Smith,Home Office,United States,Jacksonville,Florida,32099,South,P-16340,Office Supplies,Storage,Desktop Drawer,396.27,8,0.0,78.92
+100,ORD-2024-00100,2024-07-29,2024-07-30,Second Class,C-1920,Jordan Taylor,Home Office,United States,Atlanta,Georgia,30301,South,P-17292,Office Supplies,Storage,Storage Box,217.05,8,0.05,53.36
+101,ORD-2024-00101,2024-11-29,2024-12-02,First Class,C-1520,Robin Brown,Consumer,United States,Los Angeles,California,90001,West,P-11988,Technology,Machines,Laminator,1236.66,2,0.2,115.1
+102,ORD-2023-00102,2023-05-23,2023-05-25,Same Day,C-1787,Sam Taylor,Corporate,United States,Houston,Texas,77001,Central,P-19419,Office Supplies,Binders,Presentation Binder,262.35,6,0.15,94.3
+103,ORD-2023-00103,2023-05-09,2023-05-12,Standard Class,C-1851,Taylor Moore,Consumer,United States,Los Angeles,California,90001,West,P-18488,Technology,Phones,Cordless Office Phone,4221.51,8,0.3,594.55
+104,ORD-2023-00104,2023-11-08,2023-11-10,Second Class,C-1640,Drew Wilson,Corporate,United States,Chicago,Illinois,60601,Central,P-18740,Furniture,Bookcases,Corner Shelf,1882.63,4,0.1,708.47
+105,ORD-2024-00105,2024-05-29,2024-06-04,Same Day,C-1632,Casey Davis,Home Office,United States,Los Angeles,California,90001,West,P-10496,Furniture,Tables,Office Desk,269.83,6,0.2,6.35
+106,ORD-2024-00106,2024-10-04,2024-10-09,First Class,C-1621,Avery Davis,Consumer,United States,San Diego,California,92101,West,P-15121,Office Supplies,Storage,Desktop Drawer,120.41,4,0.3,35.23
+107,ORD-2023-00107,2023-11-23,2023-11-29,First Class,C-1968,Jordan Smith,Corporate,United States,Denver,Colorado,80201,West,P-16850,Office Supplies,Art,Marker Set,150.93,6,0.2,44.03
+108,ORD-2023-00108,2023-06-13,2023-06-16,Same Day,C-1989,Jamie Anderson,Consumer,United States,Houston,Texas,77001,Central,P-13524,Technology,Machines,Laser Printer,2031.35,3,0.15,469.58
+109,ORD-2023-00109,2023-12-28,2023-12-29,Standard Class,C-1410,Jamie Miller,Consumer,United States,Jacksonville,Florida,32099,South,P-19343,Furniture,Bookcases,Metal Bookcase,2242.05,8,0.1,189.46
+110,ORD-2023-00110,2023-07-19,2023-07-22,Same Day,C-1382,Taylor Johnson,Corporate,United States,Dallas,Texas,75201,Central,P-19139,Technology,Machines,Laser Printer,4203.59,7,0.2,610.89
+111,ORD-2023-00111,2023-05-28,2023-05-30,First Class,C-1953,Drew Brown,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-15218,Technology,Copiers,Compact Copier,732.39,1,0.0,178.28
+112,ORD-2024-00112,2024-02-07,2024-02-12,Standard Class,C-1426,Riley Miller,Home Office,United States,Chicago,Illinois,60601,Central,P-15040,Technology,Machines,Laminator,3124.67,6,0.2,752.95
+113,ORD-2024-00113,2024-12-05,2024-12-11,Second Class,C-1032,Jamie Brown,Home Office,United States,Seattle,Washington,98101,West,P-11800,Furniture,Furnishings,Wall Clock,172.05,4,0.3,10.92
+114,ORD-2023-00114,2023-01-20,2023-01-24,Second Class,C-1531,Sam Smith,Consumer,United States,Houston,Texas,77001,Central,P-19189,Office Supplies,Art,Marker Set,231.07,7,0.3,32.48
+115,ORD-2024-00115,2024-11-09,2024-11-13,Same Day,C-1196,Robin Wilson,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-14571,Technology,Copiers,Color Copier,887.18,3,0.15,92.87
+116,ORD-2023-00116,2023-11-02,2023-11-04,Standard Class,C-1587,Casey Wilson,Home Office,United States,Dallas,Texas,75201,Central,P-18899,Office Supplies,Storage,Storage Box,87.54,4,0.3,-0.96
+117,ORD-2024-00117,2024-02-09,2024-02-12,First Class,C-1140,Drew Wilson,Consumer,United States,San Antonio,Texas,78201,Central,P-19614,Furniture,Bookcases,Wood Bookcase,264.95,5,0.3,30.05
+118,ORD-2023-00118,2023-09-06,2023-09-07,Same Day,C-1668,Drew Brown,Corporate,United States,Houston,Texas,77001,Central,P-17822,Technology,Accessories,USB-C Hub,1795.62,4,0.0,338.29
+119,ORD-2023-00119,2023-07-24,2023-07-27,Second Class,C-1956,Taylor Moore,Consumer,United States,Columbus,Ohio,43004,East,P-16504,Office Supplies,Storage,Storage Box,23.97,1,0.0,3.14
+120,ORD-2024-00120,2024-05-22,2024-05-24,Same Day,C-1910,Drew Anderson,Consumer,United States,Seattle,Washington,98101,West,P-18261,Technology,Machines,Laser Printer,796.91,1,0.1,222.04
+121,ORD-2023-00121,2023-10-07,2023-10-09,Same Day,C-1846,Morgan Brown,Corporate,United States,San Diego,California,92101,West,P-18442,Furniture,Bookcases,Wood Bookcase,937.95,8,0.3,57.7
+122,ORD-2023-00122,2023-03-30,2023-04-03,Standard Class,C-1267,Riley Wilson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-15890,Technology,Phones,Smartphone,683.33,3,0.15,194.99
+123,ORD-2023-00123,2023-08-30,2023-08-31,First Class,C-1629,Jordan Wilson,Consumer,United States,Charlotte,North Carolina,28202,South,P-13590,Technology,Phones,Cordless Office Phone,3849.05,5,0.05,655.68
+124,ORD-2024-00124,2024-05-04,2024-05-06,Same Day,C-1540,Jordan Anderson,Home Office,United States,Chicago,Illinois,60601,Central,P-15927,Office Supplies,Storage,Desktop Drawer,480.01,8,0.2,60.95
+125,ORD-2024-00125,2024-07-31,2024-08-01,Same Day,C-1828,Jordan Anderson,Consumer,United States,Los Angeles,California,90001,West,P-17429,Furniture,Tables,Side Table,581.34,3,0.05,194.72
+126,ORD-2024-00126,2024-06-09,2024-06-13,Standard Class,C-1433,Cameron Johnson,Corporate,United States,Chicago,Illinois,60601,Central,P-11044,Office Supplies,Binders,Lever Arch File,370.73,8,0.3,12.64
+127,ORD-2023-00127,2023-03-03,2023-03-04,Same Day,C-1384,Jamie Taylor,Consumer,United States,Dallas,Texas,75201,Central,P-18835,Office Supplies,Binders,Presentation Binder,464.58,7,0.05,87.36
+128,ORD-2024-00128,2024-10-31,2024-11-03,Same Day,C-1544,Avery Anderson,Corporate,United States,Chicago,Illinois,60601,Central,P-13762,Furniture,Tables,Side Table,563.27,7,0.2,41.91
+129,ORD-2024-00129,2024-04-16,2024-04-19,Standard Class,C-1608,Morgan Johnson,Consumer,United States,Houston,Texas,77001,Central,P-17314,Furniture,Bookcases,Wood Bookcase,903.76,2,0.0,108.02
+130,ORD-2024-00130,2024-11-19,2024-11-25,First Class,C-1591,Casey Davis,Home Office,United States,Jacksonville,Florida,32099,South,P-15253,Furniture,Tables,Side Table,221.91,1,0.15,29.69
+131,ORD-2023-00131,2023-11-06,2023-11-08,Same Day,C-1048,Jamie Anderson,Corporate,United States,Houston,Texas,77001,Central,P-16244,Technology,Accessories,Keyboard,3587.2,5,0.1,280.35
+132,ORD-2024-00132,2024-06-21,2024-06-24,Same Day,C-1936,Sam Brown,Consumer,United States,Seattle,Washington,98101,West,P-19214,Technology,Copiers,Color Copier,1214.62,3,0.1,134.46
+133,ORD-2024-00133,2024-03-02,2024-03-07,Standard Class,C-1274,Sam Davis,Corporate,United States,San Antonio,Texas,78201,Central,P-19911,Technology,Accessories,Keyboard,3000.61,4,0.1,356.29
+134,ORD-2023-00134,2023-02-10,2023-02-11,Second Class,C-1712,Sam Taylor,Home Office,United States,Jacksonville,Florida,32099,South,P-13350,Furniture,Tables,Conference Table,688.11,4,0.1,219.81
+135,ORD-2023-00135,2023-09-03,2023-09-08,First Class,C-1936,Sam Taylor,Consumer,United States,San Antonio,Texas,78201,Central,P-16073,Office Supplies,Storage,Desktop Drawer,195.36,8,0.2,13.13
+136,ORD-2024-00136,2024-02-28,2024-02-29,Same Day,C-1583,Riley Davis,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-18180,Technology,Accessories,USB-C Hub,1620.5,3,0.0,450.54
+137,ORD-2024-00137,2024-11-01,2024-11-07,Standard Class,C-1859,Drew Smith,Consumer,United States,Dallas,Texas,75201,Central,P-10794,Office Supplies,Storage,Desktop Drawer,492.1,8,0.15,66.17
+138,ORD-2023-00138,2023-01-07,2023-01-11,Standard Class,C-1006,Avery Taylor,Home Office,United States,Seattle,Washington,98101,West,P-19038,Furniture,Tables,Office Desk,442.92,3,0.0,89.99
+139,ORD-2023-00139,2023-01-13,2023-01-14,Second Class,C-1246,Jordan Anderson,Consumer,United States,San Antonio,Texas,78201,Central,P-18625,Technology,Machines,Laminator,2065.7,5,0.0,207.6
+140,ORD-2023-00140,2023-12-29,2024-01-01,Standard Class,C-1415,Robin Smith,Corporate,United States,Phoenix,Arizona,85001,West,P-16179,Office Supplies,Binders,Presentation Binder,530.5,7,0.15,67.86
+141,ORD-2024-00141,2024-05-02,2024-05-03,Standard Class,C-1235,Jordan Anderson,Consumer,United States,Dallas,Texas,75201,Central,P-19286,Technology,Phones,Conference Phone,2146.93,3,0.0,488.66
+142,ORD-2023-00142,2023-10-05,2023-10-06,Standard Class,C-1306,Sam Moore,Consumer,United States,San Diego,California,92101,West,P-19239,Furniture,Bookcases,Corner Shelf,487.65,1,0.05,98.62
+143,ORD-2024-00143,2024-08-03,2024-08-07,Same Day,C-1992,Jordan Miller,Corporate,United States,Houston,Texas,77001,Central,P-10485,Technology,Machines,Document Scanner,1843.9,3,0.3,600.83
+144,ORD-2023-00144,2023-10-07,2023-10-11,Standard Class,C-1274,Morgan Johnson,Consumer,United States,Columbus,Ohio,43004,East,P-16225,Office Supplies,Paper,Premium Notepad,323.59,7,0.15,41.08
+145,ORD-2024-00145,2024-10-11,2024-10-13,Same Day,C-1459,Jordan Brown,Home Office,United States,Charlotte,North Carolina,28202,South,P-19088,Technology,Copiers,Color Copier,2551.49,6,0.0,411.15
+146,ORD-2024-00146,2024-02-22,2024-02-23,Second Class,C-1585,Jordan Anderson,Home Office,United States,Dallas,Texas,75201,Central,P-12778,Furniture,Chairs,Wooden Dining Chair,548.79,2,0.2,150.16
+147,ORD-2024-00147,2024-01-25,2024-01-27,Second Class,C-1738,Riley Wilson,Home Office,United States,Columbus,Ohio,43004,East,P-18123,Furniture,Bookcases,Metal Bookcase,468.16,5,0.15,122.66
+148,ORD-2024-00148,2024-09-23,2024-09-25,Second Class,C-1307,Riley Moore,Corporate,United States,Jacksonville,Florida,32099,South,P-19883,Office Supplies,Binders,Ring Binder Pack,162.85,5,0.0,23.88
+149,ORD-2023-00149,2023-07-25,2023-07-29,First Class,C-1116,Casey Moore,Home Office,United States,Charlotte,North Carolina,28202,South,P-13273,Office Supplies,Paper,Premium Notepad,315.52,6,0.1,41.88
+150,ORD-2024-00150,2024-07-12,2024-07-14,Second Class,C-1648,Jamie Taylor,Corporate,United States,Jacksonville,Florida,32099,South,P-13965,Technology,Phones,Conference Phone,4232.18,8,0.3,1174.3
+151,ORD-2024-00151,2024-11-05,2024-11-07,Standard Class,C-1809,Sam Moore,Corporate,United States,Phoenix,Arizona,85001,West,P-18796,Technology,Copiers,Color Copier,659.07,2,0.15,121.55
+152,ORD-2024-00152,2024-10-15,2024-10-16,Standard Class,C-1010,Riley Moore,Consumer,United States,Jacksonville,Florida,32099,South,P-14239,Furniture,Tables,Side Table,2098.77,6,0.05,372.88
+153,ORD-2024-00153,2024-06-06,2024-06-12,First Class,C-1425,Avery Johnson,Consumer,United States,Houston,Texas,77001,Central,P-11901,Technology,Accessories,Keyboard,3240.15,6,0.15,976.48
+154,ORD-2023-00154,2023-05-26,2023-05-29,Standard Class,C-1023,Casey Smith,Corporate,United States,Denver,Colorado,80201,West,P-11791,Office Supplies,Storage,Desktop Drawer,143.84,4,0.2,20.25
+155,ORD-2023-00155,2023-06-18,2023-06-24,Same Day,C-1029,Robin Moore,Home Office,United States,Columbus,Ohio,43004,East,P-13232,Furniture,Tables,Side Table,872.97,3,0.1,232.06
+156,ORD-2024-00156,2024-08-29,2024-09-02,First Class,C-1333,Drew Brown,Consumer,United States,San Diego,California,92101,West,P-17496,Office Supplies,Binders,Lever Arch File,245.19,4,0.05,50.19
+157,ORD-2023-00157,2023-09-26,2023-10-02,Standard Class,C-1688,Robin Wilson,Consumer,United States,Los Angeles,California,90001,West,P-15131,Office Supplies,Storage,Storage Box,77.41,7,0.2,17.98
+158,ORD-2023-00158,2023-09-02,2023-09-05,Second Class,C-1501,Drew Brown,Corporate,United States,Los Angeles,California,90001,West,P-12298,Furniture,Tables,Conference Table,564.14,3,0.2,125.3
+159,ORD-2023-00159,2023-11-19,2023-11-23,Same Day,C-1727,Robin Taylor,Corporate,United States,Chicago,Illinois,60601,Central,P-18006,Technology,Phones,Cordless Office Phone,738.71,1,0.15,153.03
+160,ORD-2023-00160,2023-03-26,2023-03-31,Standard Class,C-1586,Avery Anderson,Consumer,United States,Chicago,Illinois,60601,Central,P-14389,Furniture,Tables,Conference Table,135.71,1,0.1,25.87
+161,ORD-2024-00161,2024-07-10,2024-07-13,First Class,C-1356,Alex Taylor,Consumer,United States,Seattle,Washington,98101,West,P-17193,Technology,Phones,Conference Phone,4315.33,8,0.2,692.28
+162,ORD-2023-00162,2023-05-01,2023-05-03,Second Class,C-1331,Drew Wilson,Home Office,United States,Denver,Colorado,80201,West,P-14794,Furniture,Bookcases,Corner Shelf,2342.91,7,0.05,307.33
+163,ORD-2024-00163,2024-08-09,2024-08-12,Second Class,C-1779,Sam Miller,Home Office,United States,Phoenix,Arizona,85001,West,P-16434,Technology,Phones,Smartphone,1074.43,7,0.0,134.88
+164,ORD-2023-00164,2023-05-26,2023-05-31,Same Day,C-1973,Casey Miller,Corporate,United States,San Diego,California,92101,West,P-15362,Technology,Machines,Laminator,4745.17,7,0.15,1643.15
+165,ORD-2023-00165,2023-01-03,2023-01-09,First Class,C-1560,Riley Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-12139,Furniture,Furnishings,Decorative Vase,2668.64,6,0.0,372.41
+166,ORD-2024-00166,2024-05-11,2024-05-14,Second Class,C-1705,Alex Moore,Consumer,United States,Jacksonville,Florida,32099,South,P-14945,Technology,Phones,Smartphone,211.71,2,0.3,11.02
+167,ORD-2023-00167,2023-10-08,2023-10-09,Standard Class,C-1720,Morgan Moore,Consumer,United States,Chicago,Illinois,60601,Central,P-10017,Technology,Machines,Document Scanner,160.7,2,0.1,27.62
+168,ORD-2024-00168,2024-05-03,2024-05-04,Second Class,C-1392,Avery Johnson,Consumer,United States,Houston,Texas,77001,Central,P-11678,Furniture,Tables,Side Table,313.22,8,0.0,39.93
+169,ORD-2023-00169,2023-11-17,2023-11-20,Second Class,C-1643,Avery Miller,Home Office,United States,Los Angeles,California,90001,West,P-12480,Office Supplies,Paper,Premium Notepad,34.2,3,0.3,10.91
+170,ORD-2024-00170,2024-02-26,2024-03-02,First Class,C-1660,Taylor Davis,Consumer,United States,Atlanta,Georgia,30301,South,P-14065,Technology,Copiers,Multifunction Copier,1338.32,2,0.0,402.14
+171,ORD-2024-00171,2024-09-07,2024-09-12,Second Class,C-1506,Robin Smith,Corporate,United States,Dallas,Texas,75201,Central,P-11847,Technology,Machines,Laminator,394.75,1,0.3,112.4
+172,ORD-2024-00172,2024-05-26,2024-06-01,Same Day,C-1977,Robin Brown,Consumer,United States,Houston,Texas,77001,Central,P-10273,Technology,Phones,Conference Phone,702.9,1,0.1,143.36
+173,ORD-2023-00173,2023-03-11,2023-03-12,Second Class,C-1284,Jordan Anderson,Consumer,United States,Jacksonville,Florida,32099,South,P-15077,Office Supplies,Paper,Copy Paper,49.35,1,0.15,11.2
+174,ORD-2024-00174,2024-06-07,2024-06-09,Same Day,C-1626,Jamie Johnson,Home Office,United States,Los Angeles,California,90001,West,P-10901,Furniture,Bookcases,Metal Bookcase,710.67,2,0.1,275.24
+175,ORD-2024-00175,2024-11-13,2024-11-19,Second Class,C-1380,Sam Wilson,Consumer,United States,Phoenix,Arizona,85001,West,P-14403,Technology,Accessories,Wireless Mouse,328.6,1,0.3,71.57
+176,ORD-2023-00176,2023-05-01,2023-05-02,Second Class,C-1376,Avery Thomas,Consumer,United States,Charlotte,North Carolina,28202,South,P-14179,Office Supplies,Art,Sketch Pens,96.47,2,0.1,23.41
+177,ORD-2023-00177,2023-04-16,2023-04-21,Same Day,C-1229,Taylor Smith,Corporate,United States,Seattle,Washington,98101,West,P-14067,Technology,Phones,Smartphone,84.31,1,0.0,24.98
+178,ORD-2023-00178,2023-11-24,2023-11-27,First Class,C-1088,Casey Wilson,Home Office,United States,San Antonio,Texas,78201,Central,P-17483,Furniture,Bookcases,Wood Bookcase,142.44,1,0.05,37.51
+179,ORD-2024-00179,2024-01-13,2024-01-15,Second Class,C-1006,Drew Davis,Corporate,United States,New York City,New York,10001,East,P-10391,Office Supplies,Storage,Storage Box,297.77,4,0.15,30.59
+180,ORD-2024-00180,2024-07-08,2024-07-11,Standard Class,C-1995,Jamie Taylor,Consumer,United States,Houston,Texas,77001,Central,P-14584,Technology,Phones,Cordless Office Phone,215.55,1,0.3,46.78
+181,ORD-2023-00181,2023-02-14,2023-02-16,Standard Class,C-1445,Jordan Thomas,Home Office,United States,Los Angeles,California,90001,West,P-12141,Technology,Copiers,Compact Copier,646.26,6,0.15,204.58
+182,ORD-2023-00182,2023-10-26,2023-10-29,Standard Class,C-1168,Jordan Brown,Corporate,United States,Houston,Texas,77001,Central,P-17635,Office Supplies,Art,Drawing Paper,130.09,6,0.1,43.81
+183,ORD-2024-00183,2024-02-21,2024-02-22,Standard Class,C-1220,Sam Thomas,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-12430,Technology,Machines,Laser Printer,880.63,8,0.1,109.88
+184,ORD-2024-00184,2024-12-29,2024-12-31,Second Class,C-1096,Drew Anderson,Corporate,United States,Los Angeles,California,90001,West,P-11669,Office Supplies,Art,Drawing Paper,52.17,1,0.3,-1.22
+185,ORD-2023-00185,2023-05-24,2023-05-25,Standard Class,C-1066,Casey Johnson,Consumer,United States,Seattle,Washington,98101,West,P-17265,Furniture,Chairs,Ergonomic Office Chair,1308.7,3,0.05,242.92
+186,ORD-2023-00186,2023-05-12,2023-05-13,Second Class,C-1362,Robin Moore,Consumer,United States,Seattle,Washington,98101,West,P-13066,Office Supplies,Binders,Ring Binder Pack,426.83,8,0.0,121.95
+187,ORD-2023-00187,2023-10-14,2023-10-18,Second Class,C-1658,Taylor Moore,Home Office,United States,Phoenix,Arizona,85001,West,P-14082,Furniture,Chairs,Mesh Task Chair,523.54,4,0.3,177.95
+188,ORD-2024-00188,2024-07-10,2024-07-11,First Class,C-1059,Morgan Smith,Corporate,United States,Columbus,Ohio,43004,East,P-18674,Office Supplies,Storage,Desktop Drawer,339.88,8,0.1,114.78
+189,ORD-2024-00189,2024-08-21,2024-08-23,First Class,C-1957,Cameron Moore,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-12885,Furniture,Chairs,Ergonomic Office Chair,1115.46,4,0.1,130.56
+190,ORD-2024-00190,2024-08-29,2024-09-01,First Class,C-1179,Avery Anderson,Corporate,United States,Houston,Texas,77001,Central,P-10621,Technology,Machines,Laminator,368.82,1,0.3,65.94
+191,ORD-2023-00191,2023-02-27,2023-03-01,Standard Class,C-1151,Riley Smith,Home Office,United States,Los Angeles,California,90001,West,P-12320,Technology,Accessories,Wireless Mouse,5876.09,8,0.0,1787.17
+192,ORD-2023-00192,2023-04-24,2023-04-29,First Class,C-1178,Robin Taylor,Home Office,United States,Seattle,Washington,98101,West,P-19207,Office Supplies,Binders,Presentation Binder,167.73,7,0.2,46.97
+193,ORD-2024-00193,2024-09-20,2024-09-23,Standard Class,C-1186,Jamie Thomas,Home Office,United States,Charlotte,North Carolina,28202,South,P-15213,Furniture,Tables,Conference Table,1363.52,5,0.3,-43.91
+194,ORD-2024-00194,2024-09-18,2024-09-20,Same Day,C-1011,Jordan Miller,Corporate,United States,Atlanta,Georgia,30301,South,P-13435,Technology,Phones,Cordless Office Phone,2389.32,3,0.1,769.2
+195,ORD-2024-00195,2024-12-10,2024-12-11,Same Day,C-1103,Jamie Miller,Corporate,United States,Houston,Texas,77001,Central,P-19470,Office Supplies,Storage,File Organizer,67.0,1,0.0,7.99
+196,ORD-2024-00196,2024-12-04,2024-12-06,Standard Class,C-1346,Taylor Johnson,Home Office,United States,Columbus,Ohio,43004,East,P-17909,Furniture,Furnishings,Desk Lamp,40.81,1,0.1,10.72
+197,ORD-2023-00197,2023-02-01,2023-02-05,First Class,C-1676,Sam Anderson,Corporate,United States,Charlotte,North Carolina,28202,South,P-14872,Technology,Accessories,USB-C Hub,5839.44,7,0.05,1554.15
+198,ORD-2023-00198,2023-04-09,2023-04-10,Second Class,C-1174,Jordan Smith,Home Office,United States,Houston,Texas,77001,Central,P-14781,Office Supplies,Art,Marker Set,10.38,1,0.1,1.88
+199,ORD-2024-00199,2024-04-29,2024-04-30,Standard Class,C-1269,Taylor Taylor,Corporate,United States,Los Angeles,California,90001,West,P-17619,Office Supplies,Art,Sketch Pens,331.52,8,0.3,74.19
+200,ORD-2023-00200,2023-08-20,2023-08-23,Same Day,C-1988,Alex Moore,Home Office,United States,Phoenix,Arizona,85001,West,P-17779,Technology,Phones,Smartphone,797.92,2,0.0,129.91
+201,ORD-2023-00201,2023-08-30,2023-09-03,Second Class,C-1995,Avery Brown,Consumer,United States,Jacksonville,Florida,32099,South,P-13157,Office Supplies,Binders,Presentation Binder,38.76,1,0.2,2.15
+202,ORD-2023-00202,2023-02-13,2023-02-17,First Class,C-1877,Jamie Anderson,Corporate,United States,Chicago,Illinois,60601,Central,P-18514,Furniture,Furnishings,Desk Lamp,402.75,3,0.2,140.98
+203,ORD-2023-00203,2023-01-13,2023-01-19,First Class,C-1888,Cameron Johnson,Home Office,United States,San Diego,California,92101,West,P-15633,Technology,Copiers,Multifunction Copier,4611.19,7,0.05,365.82
+204,ORD-2024-00204,2024-02-25,2024-02-28,Second Class,C-1050,Jamie Miller,Home Office,United States,Atlanta,Georgia,30301,South,P-17785,Office Supplies,Art,Drawing Paper,309.25,8,0.0,58.3
+205,ORD-2023-00205,2023-10-03,2023-10-06,First Class,C-1275,Casey Taylor,Home Office,United States,Atlanta,Georgia,30301,South,P-16828,Furniture,Bookcases,Metal Bookcase,2110.8,5,0.1,150.65
+206,ORD-2024-00206,2024-10-23,2024-10-24,Same Day,C-1138,Jordan Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-19317,Furniture,Furnishings,Desk Lamp,1394.04,7,0.3,401.18
+207,ORD-2023-00207,2023-06-27,2023-06-29,Standard Class,C-1247,Jamie Johnson,Corporate,United States,New York City,New York,10001,East,P-18008,Furniture,Chairs,Ergonomic Office Chair,51.88,1,0.15,13.25
+208,ORD-2024-00208,2024-04-01,2024-04-03,Second Class,C-1662,Cameron Davis,Consumer,United States,Jacksonville,Florida,32099,South,P-13387,Office Supplies,Storage,Desktop Drawer,170.75,3,0.1,46.59
+209,ORD-2024-00209,2024-10-29,2024-11-02,Same Day,C-1916,Casey Wilson,Corporate,United States,Phoenix,Arizona,85001,West,P-15713,Technology,Phones,Conference Phone,475.13,1,0.15,184.76
+210,ORD-2023-00210,2023-09-16,2023-09-18,First Class,C-1305,Robin Thomas,Home Office,United States,San Diego,California,92101,West,P-11771,Office Supplies,Storage,Storage Box,268.75,7,0.2,23.4
+211,ORD-2023-00211,2023-03-07,2023-03-10,Same Day,C-1676,Alex Thomas,Corporate,United States,San Diego,California,92101,West,P-12292,Office Supplies,Storage,Desktop Drawer,282.6,5,0.3,73.09
+212,ORD-2023-00212,2023-01-27,2023-02-02,Same Day,C-1928,Sam Davis,Home Office,United States,Charlotte,North Carolina,28202,South,P-15873,Office Supplies,Storage,Desktop Drawer,41.87,7,0.15,8.4
+213,ORD-2023-00213,2023-11-04,2023-11-06,Standard Class,C-1227,Robin Miller,Corporate,United States,Dallas,Texas,75201,Central,P-13659,Technology,Accessories,Keyboard,1251.43,2,0.15,170.19
+214,ORD-2023-00214,2023-11-11,2023-11-15,Second Class,C-1512,Jordan Taylor,Consumer,United States,Charlotte,North Carolina,28202,South,P-16253,Office Supplies,Storage,Desktop Drawer,188.98,5,0.15,29.67
+215,ORD-2023-00215,2023-11-02,2023-11-06,Standard Class,C-1499,Sam Brown,Corporate,United States,Dallas,Texas,75201,Central,P-12897,Furniture,Tables,Office Desk,884.64,4,0.1,215.28
+216,ORD-2024-00216,2024-10-11,2024-10-12,Same Day,C-1439,Jamie Moore,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-16280,Furniture,Furnishings,Wall Clock,1260.78,4,0.05,186.12
+217,ORD-2023-00217,2023-02-08,2023-02-13,Second Class,C-1105,Riley Wilson,Corporate,United States,New York City,New York,10001,East,P-18246,Furniture,Bookcases,Wood Bookcase,639.11,6,0.2,170.55
+218,ORD-2023-00218,2023-11-10,2023-11-12,First Class,C-1768,Riley Taylor,Consumer,United States,Jacksonville,Florida,32099,South,P-12701,Furniture,Chairs,Wooden Dining Chair,1741.79,5,0.15,88.53
+219,ORD-2024-00219,2024-02-18,2024-02-19,First Class,C-1789,Alex Moore,Home Office,United States,Atlanta,Georgia,30301,South,P-10796,Furniture,Tables,Side Table,1177.19,3,0.05,328.41
+220,ORD-2023-00220,2023-02-19,2023-02-25,First Class,C-1430,Robin Smith,Home Office,United States,Jacksonville,Florida,32099,South,P-11654,Furniture,Chairs,Ergonomic Office Chair,448.5,2,0.15,69.78
+221,ORD-2024-00221,2024-06-16,2024-06-19,Second Class,C-1366,Morgan Wilson,Home Office,United States,Columbus,Ohio,43004,East,P-16713,Technology,Accessories,Keyboard,227.97,2,0.2,79.78
+222,ORD-2023-00222,2023-06-14,2023-06-15,Standard Class,C-1798,Avery Brown,Home Office,United States,Phoenix,Arizona,85001,West,P-11229,Technology,Copiers,Multifunction Copier,871.9,8,0.1,307.22
+223,ORD-2023-00223,2023-04-14,2023-04-17,Same Day,C-1756,Robin Miller,Consumer,United States,Charlotte,North Carolina,28202,South,P-11556,Technology,Accessories,Keyboard,874.67,5,0.1,337.99
+224,ORD-2023-00224,2023-02-16,2023-02-17,Same Day,C-1985,Jordan Moore,Corporate,United States,Denver,Colorado,80201,West,P-14453,Furniture,Tables,Conference Table,2687.04,6,0.15,699.48
+225,ORD-2024-00225,2024-01-30,2024-02-05,Same Day,C-1185,Cameron Taylor,Home Office,United States,Denver,Colorado,80201,West,P-16221,Office Supplies,Art,Drawing Paper,199.41,3,0.0,26.51
+226,ORD-2024-00226,2024-01-03,2024-01-08,Second Class,C-1978,Robin Anderson,Home Office,United States,Seattle,Washington,98101,West,P-15542,Furniture,Tables,Conference Table,3936.89,8,0.0,776.78
+227,ORD-2024-00227,2024-06-19,2024-06-25,Standard Class,C-1658,Cameron Smith,Consumer,United States,Dallas,Texas,75201,Central,P-18283,Technology,Phones,Cordless Office Phone,1271.84,4,0.15,114.99
+228,ORD-2024-00228,2024-04-25,2024-04-29,Same Day,C-1454,Morgan Johnson,Home Office,United States,Denver,Colorado,80201,West,P-17341,Furniture,Chairs,Wooden Dining Chair,1170.84,6,0.05,259.0
+229,ORD-2024-00229,2024-05-25,2024-05-29,Second Class,C-1670,Cameron Wilson,Home Office,United States,Los Angeles,California,90001,West,P-17474,Office Supplies,Binders,Presentation Binder,7.08,1,0.0,0.99
+230,ORD-2024-00230,2024-01-08,2024-01-09,First Class,C-1560,Riley Miller,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16125,Furniture,Furnishings,Wall Clock,2091.27,8,0.3,227.0
+231,ORD-2023-00231,2023-04-19,2023-04-20,Standard Class,C-1775,Morgan Miller,Corporate,United States,Charlotte,North Carolina,28202,South,P-10761,Furniture,Furnishings,Desk Lamp,1161.71,7,0.0,151.32
+232,ORD-2024-00232,2024-10-10,2024-10-16,Same Day,C-1946,Drew Moore,Home Office,United States,Atlanta,Georgia,30301,South,P-12903,Technology,Phones,Cordless Office Phone,4866.94,8,0.3,1514.7
+233,ORD-2024-00233,2024-08-15,2024-08-17,First Class,C-1407,Sam Davis,Corporate,United States,Charlotte,North Carolina,28202,South,P-14819,Technology,Accessories,Wireless Mouse,2332.47,7,0.3,364.72
+234,ORD-2023-00234,2023-05-17,2023-05-19,Second Class,C-1727,Robin Miller,Home Office,United States,San Diego,California,92101,West,P-12913,Office Supplies,Storage,Storage Box,216.75,6,0.3,52.82
+235,ORD-2024-00235,2024-07-09,2024-07-15,Same Day,C-1827,Drew Wilson,Consumer,United States,Dallas,Texas,75201,Central,P-18564,Technology,Machines,Laminator,1531.77,2,0.1,222.04
+236,ORD-2023-00236,2023-01-26,2023-01-30,Second Class,C-1771,Alex Wilson,Home Office,United States,Los Angeles,California,90001,West,P-10529,Furniture,Chairs,Mesh Task Chair,163.87,1,0.05,29.51
+237,ORD-2024-00237,2024-04-08,2024-04-09,Same Day,C-1979,Jamie Moore,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-15122,Technology,Accessories,USB-C Hub,4257.26,7,0.05,760.26
+238,ORD-2023-00238,2023-02-25,2023-02-26,Second Class,C-1301,Cameron Davis,Corporate,United States,Dallas,Texas,75201,Central,P-12906,Technology,Machines,Laser Printer,4550.32,8,0.05,676.62
+239,ORD-2023-00239,2023-03-18,2023-03-20,Standard Class,C-1157,Avery Brown,Corporate,United States,Columbus,Ohio,43004,East,P-19779,Furniture,Chairs,Wooden Dining Chair,151.93,1,0.15,17.78
+240,ORD-2024-00240,2024-10-02,2024-10-07,Same Day,C-1556,Drew Brown,Home Office,United States,New York City,New York,10001,East,P-16609,Technology,Machines,Document Scanner,1398.41,6,0.0,499.91
+241,ORD-2023-00241,2023-12-24,2023-12-26,Standard Class,C-1684,Robin Smith,Corporate,United States,Los Angeles,California,90001,West,P-17301,Furniture,Bookcases,Metal Bookcase,796.5,6,0.1,33.7
+242,ORD-2024-00242,2024-10-19,2024-10-24,Same Day,C-1498,Drew Miller,Consumer,United States,Houston,Texas,77001,Central,P-14856,Technology,Accessories,Wireless Mouse,1912.11,6,0.15,394.79
+243,ORD-2024-00243,2024-10-29,2024-10-31,Standard Class,C-1210,Robin Moore,Home Office,United States,Atlanta,Georgia,30301,South,P-17130,Office Supplies,Binders,Ring Binder Pack,139.0,3,0.2,23.77
+244,ORD-2023-00244,2023-03-15,2023-03-21,First Class,C-1417,Cameron Davis,Corporate,United States,Columbus,Ohio,43004,East,P-17391,Technology,Accessories,Wireless Mouse,511.84,8,0.3,31.41
+245,ORD-2024-00245,2024-02-19,2024-02-23,Standard Class,C-1296,Jordan Miller,Home Office,United States,Columbus,Ohio,43004,East,P-14937,Office Supplies,Binders,Presentation Binder,105.51,2,0.2,15.11
+246,ORD-2023-00246,2023-03-30,2023-04-02,First Class,C-1693,Casey Brown,Home Office,United States,Jacksonville,Florida,32099,South,P-16113,Office Supplies,Art,Sketch Pens,19.47,1,0.15,1.74
+247,ORD-2024-00247,2024-07-20,2024-07-25,Second Class,C-1422,Sam Miller,Home Office,United States,New York City,New York,10001,East,P-18397,Furniture,Chairs,Ergonomic Office Chair,273.82,1,0.2,66.82
+248,ORD-2023-00248,2023-06-14,2023-06-16,Standard Class,C-1297,Drew Taylor,Home Office,United States,Chicago,Illinois,60601,Central,P-11103,Furniture,Bookcases,Wood Bookcase,723.05,2,0.05,102.9
+249,ORD-2023-00249,2023-04-11,2023-04-13,First Class,C-1631,Avery Taylor,Home Office,United States,Phoenix,Arizona,85001,West,P-15008,Technology,Copiers,Color Copier,1646.12,6,0.05,638.49
+250,ORD-2024-00250,2024-08-21,2024-08-23,First Class,C-1898,Riley Brown,Corporate,United States,Charlotte,North Carolina,28202,South,P-17583,Technology,Machines,Document Scanner,1558.79,7,0.05,242.91
+251,ORD-2024-00251,2024-01-03,2024-01-06,Standard Class,C-1869,Jordan Johnson,Home Office,United States,San Diego,California,92101,West,P-10511,Office Supplies,Binders,Ring Binder Pack,28.87,2,0.1,8.36
+252,ORD-2024-00252,2024-08-18,2024-08-23,Second Class,C-1475,Cameron Wilson,Home Office,United States,Denver,Colorado,80201,West,P-18362,Office Supplies,Paper,Copy Paper,201.65,5,0.2,64.93
+253,ORD-2024-00253,2024-02-11,2024-02-14,Same Day,C-1961,Cameron Brown,Corporate,United States,Los Angeles,California,90001,West,P-10662,Technology,Phones,Conference Phone,528.05,4,0.2,161.7
+254,ORD-2024-00254,2024-05-14,2024-05-16,First Class,C-1105,Alex Smith,Home Office,United States,Houston,Texas,77001,Central,P-18542,Furniture,Bookcases,Metal Bookcase,1517.29,4,0.0,437.05
+255,ORD-2023-00255,2023-10-08,2023-10-14,Same Day,C-1361,Morgan Anderson,Corporate,United States,Columbus,Ohio,43004,East,P-17976,Office Supplies,Paper,Premium Notepad,511.86,7,0.1,148.65
+256,ORD-2024-00256,2024-05-08,2024-05-13,Second Class,C-1424,Sam Johnson,Corporate,United States,Seattle,Washington,98101,West,P-11856,Furniture,Tables,Conference Table,212.9,3,0.05,73.47
+257,ORD-2024-00257,2024-11-22,2024-11-26,Standard Class,C-1912,Robin Anderson,Home Office,United States,San Diego,California,92101,West,P-12406,Office Supplies,Paper,Sticky Notes Pack,12.45,3,0.3,2.22
+258,ORD-2023-00258,2023-06-20,2023-06-23,Second Class,C-1224,Avery Taylor,Corporate,United States,New York City,New York,10001,East,P-19844,Furniture,Furnishings,Decorative Vase,286.93,1,0.3,72.5
+259,ORD-2024-00259,2024-08-19,2024-08-21,Same Day,C-1846,Drew Anderson,Consumer,United States,Chicago,Illinois,60601,Central,P-19920,Technology,Machines,Laser Printer,1878.69,6,0.15,674.78
+260,ORD-2023-00260,2023-07-01,2023-07-05,Same Day,C-1379,Robin Moore,Consumer,United States,Los Angeles,California,90001,West,P-18680,Technology,Phones,Conference Phone,1121.94,2,0.0,155.55
+261,ORD-2023-00261,2023-08-23,2023-08-27,First Class,C-1193,Drew Moore,Consumer,United States,San Antonio,Texas,78201,Central,P-10116,Office Supplies,Storage,Storage Box,76.56,2,0.15,7.51
+262,ORD-2024-00262,2024-06-19,2024-06-20,Same Day,C-1578,Casey Anderson,Corporate,United States,Jacksonville,Florida,32099,South,P-14514,Technology,Phones,Cordless Office Phone,381.16,4,0.3,70.01
+263,ORD-2024-00263,2024-02-11,2024-02-13,Standard Class,C-1765,Sam Brown,Consumer,United States,Columbus,Ohio,43004,East,P-17317,Office Supplies,Art,Marker Set,123.96,6,0.2,28.95
+264,ORD-2024-00264,2024-12-17,2024-12-19,Standard Class,C-1843,Robin Smith,Consumer,United States,Seattle,Washington,98101,West,P-17727,Furniture,Tables,Side Table,2818.87,7,0.1,1067.46
+265,ORD-2024-00265,2024-09-06,2024-09-10,Standard Class,C-1968,Drew Wilson,Consumer,United States,Atlanta,Georgia,30301,South,P-18099,Furniture,Chairs,Wooden Dining Chair,274.39,4,0.1,14.76
+266,ORD-2023-00266,2023-01-11,2023-01-13,Second Class,C-1088,Robin Smith,Corporate,United States,San Diego,California,92101,West,P-16544,Technology,Machines,Laser Printer,456.79,1,0.2,66.53
+267,ORD-2024-00267,2024-11-16,2024-11-20,First Class,C-1986,Cameron Miller,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-13707,Office Supplies,Paper,Sticky Notes Pack,58.13,1,0.3,4.91
+268,ORD-2023-00268,2023-07-19,2023-07-23,First Class,C-1710,Drew Wilson,Corporate,United States,Jacksonville,Florida,32099,South,P-16178,Office Supplies,Binders,Presentation Binder,132.71,3,0.15,37.59
+269,ORD-2024-00269,2024-05-10,2024-05-12,First Class,C-1422,Morgan Davis,Corporate,United States,Jacksonville,Florida,32099,South,P-18462,Office Supplies,Art,Drawing Paper,290.88,8,0.2,62.45
+270,ORD-2023-00270,2023-01-10,2023-01-16,First Class,C-1187,Riley Davis,Home Office,United States,Dallas,Texas,75201,Central,P-13115,Office Supplies,Paper,Premium Notepad,126.84,2,0.15,8.03
+271,ORD-2023-00271,2023-07-24,2023-07-26,Standard Class,C-1782,Jordan Taylor,Home Office,United States,San Diego,California,92101,West,P-10692,Technology,Accessories,Keyboard,2180.82,4,0.05,785.3
+272,ORD-2024-00272,2024-05-08,2024-05-11,Same Day,C-1489,Taylor Smith,Home Office,United States,Denver,Colorado,80201,West,P-10533,Technology,Machines,Document Scanner,2048.58,5,0.15,471.86
+273,ORD-2023-00273,2023-12-22,2023-12-26,First Class,C-1627,Jordan Miller,Corporate,United States,Dallas,Texas,75201,Central,P-13066,Technology,Accessories,Keyboard,73.08,2,0.3,8.84
+274,ORD-2023-00274,2023-09-27,2023-09-29,Same Day,C-1184,Jamie Wilson,Home Office,United States,Dallas,Texas,75201,Central,P-12148,Office Supplies,Art,Drawing Paper,218.48,6,0.1,30.91
+275,ORD-2024-00275,2024-12-03,2024-12-05,Second Class,C-1914,Jamie Taylor,Home Office,United States,Jacksonville,Florida,32099,South,P-18470,Furniture,Bookcases,Wood Bookcase,809.04,7,0.15,197.14
+276,ORD-2023-00276,2023-11-20,2023-11-24,First Class,C-1266,Jordan Taylor,Corporate,United States,Dallas,Texas,75201,Central,P-15903,Office Supplies,Storage,Storage Box,15.34,1,0.15,4.21
+277,ORD-2024-00277,2024-07-24,2024-07-27,First Class,C-1332,Taylor Wilson,Home Office,United States,Dallas,Texas,75201,Central,P-18363,Office Supplies,Binders,Presentation Binder,156.29,2,0.1,29.93
+278,ORD-2024-00278,2024-04-02,2024-04-03,Second Class,C-1351,Jordan Johnson,Consumer,United States,San Diego,California,92101,West,P-15136,Office Supplies,Storage,Desktop Drawer,238.99,3,0.05,47.73
+279,ORD-2024-00279,2024-10-30,2024-11-02,Second Class,C-1188,Avery Moore,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-12048,Technology,Machines,Laminator,5340.18,7,0.1,734.18
+280,ORD-2023-00280,2023-08-29,2023-09-04,Standard Class,C-1106,Jamie Anderson,Corporate,United States,Charlotte,North Carolina,28202,South,P-12544,Office Supplies,Binders,Ring Binder Pack,24.19,3,0.15,5.25
+281,ORD-2024-00281,2024-11-01,2024-11-05,Same Day,C-1998,Riley Taylor,Home Office,United States,Los Angeles,California,90001,West,P-14463,Office Supplies,Paper,Copy Paper,64.98,5,0.15,23.42
+282,ORD-2024-00282,2024-03-31,2024-04-02,Second Class,C-1824,Riley Taylor,Consumer,United States,Dallas,Texas,75201,Central,P-17239,Technology,Accessories,USB-C Hub,2334.67,8,0.3,271.81
+283,ORD-2024-00283,2024-01-10,2024-01-14,Same Day,C-1306,Sam Taylor,Consumer,United States,Phoenix,Arizona,85001,West,P-17052,Office Supplies,Paper,Premium Notepad,69.21,1,0.0,22.32
+284,ORD-2023-00284,2023-10-27,2023-11-01,Second Class,C-1269,Jamie Moore,Consumer,United States,Seattle,Washington,98101,West,P-16917,Furniture,Chairs,Mesh Task Chair,1408.15,6,0.05,488.05
+285,ORD-2023-00285,2023-09-03,2023-09-08,Same Day,C-1192,Avery Wilson,Corporate,United States,Columbus,Ohio,43004,East,P-10317,Technology,Machines,Document Scanner,687.71,5,0.15,236.28
+286,ORD-2023-00286,2023-02-20,2023-02-25,Same Day,C-1319,Morgan Miller,Corporate,United States,Chicago,Illinois,60601,Central,P-16084,Furniture,Tables,Office Desk,447.28,5,0.1,169.44
+287,ORD-2024-00287,2024-12-14,2024-12-15,Standard Class,C-1997,Jamie Smith,Home Office,United States,San Diego,California,92101,West,P-14078,Office Supplies,Binders,Ring Binder Pack,9.13,1,0.1,2.88
+288,ORD-2024-00288,2024-03-29,2024-03-31,Second Class,C-1644,Casey Miller,Home Office,United States,San Antonio,Texas,78201,Central,P-10691,Technology,Phones,Smartphone,4954.37,8,0.3,781.24
+289,ORD-2024-00289,2024-07-16,2024-07-21,Standard Class,C-1171,Jamie Miller,Corporate,United States,Charlotte,North Carolina,28202,South,P-19579,Furniture,Bookcases,Metal Bookcase,1047.94,5,0.05,83.79
+290,ORD-2024-00290,2024-02-10,2024-02-12,Standard Class,C-1061,Cameron Miller,Corporate,United States,Los Angeles,California,90001,West,P-12521,Furniture,Chairs,Mesh Task Chair,1915.48,8,0.3,625.95
+291,ORD-2024-00291,2024-07-03,2024-07-04,First Class,C-1741,Sam Moore,Consumer,United States,Charlotte,North Carolina,28202,South,P-14107,Furniture,Furnishings,Desk Lamp,2117.32,6,0.2,502.5
+292,ORD-2023-00292,2023-02-10,2023-02-14,Second Class,C-1070,Casey Thomas,Home Office,United States,Atlanta,Georgia,30301,South,P-12539,Technology,Copiers,Compact Copier,818.26,5,0.2,188.63
+293,ORD-2023-00293,2023-10-30,2023-11-02,First Class,C-1738,Cameron Davis,Consumer,United States,San Diego,California,92101,West,P-18830,Technology,Machines,Document Scanner,559.94,1,0.3,78.99
+294,ORD-2024-00294,2024-02-01,2024-02-03,Second Class,C-1894,Alex Brown,Consumer,United States,Denver,Colorado,80201,West,P-13310,Technology,Copiers,Compact Copier,768.79,3,0.2,246.9
+295,ORD-2024-00295,2024-05-12,2024-05-14,Standard Class,C-1952,Sam Johnson,Consumer,United States,Los Angeles,California,90001,West,P-18051,Furniture,Chairs,Mesh Task Chair,1407.79,7,0.3,492.92
+296,ORD-2023-00296,2023-03-23,2023-03-27,Second Class,C-1983,Casey Johnson,Home Office,United States,Atlanta,Georgia,30301,South,P-11591,Technology,Phones,Cordless Office Phone,3606.61,7,0.1,737.31
+297,ORD-2023-00297,2023-08-25,2023-08-30,First Class,C-1690,Robin Thomas,Corporate,United States,Los Angeles,California,90001,West,P-16997,Office Supplies,Paper,Copy Paper,62.03,4,0.2,15.6
+298,ORD-2023-00298,2023-04-17,2023-04-19,Same Day,C-1782,Riley Miller,Home Office,United States,Atlanta,Georgia,30301,South,P-17054,Furniture,Furnishings,Decorative Vase,489.14,6,0.3,115.98
+299,ORD-2023-00299,2023-11-28,2023-12-03,Second Class,C-1911,Cameron Smith,Corporate,United States,Denver,Colorado,80201,West,P-10107,Furniture,Tables,Conference Table,2386.13,5,0.1,306.98
+300,ORD-2023-00300,2023-08-16,2023-08-18,First Class,C-1375,Taylor Brown,Home Office,United States,Phoenix,Arizona,85001,West,P-14093,Office Supplies,Binders,Lever Arch File,212.31,5,0.2,71.28
+301,ORD-2023-00301,2023-09-20,2023-09-23,Standard Class,C-1609,Sam Thomas,Home Office,United States,Houston,Texas,77001,Central,P-14921,Furniture,Furnishings,Decorative Vase,209.32,4,0.3,27.13
+302,ORD-2024-00302,2024-08-13,2024-08-17,Same Day,C-1055,Cameron Smith,Corporate,United States,New York City,New York,10001,East,P-18591,Furniture,Chairs,Wooden Dining Chair,1272.49,6,0.15,373.66
+303,ORD-2023-00303,2023-11-23,2023-11-28,Second Class,C-1442,Drew Johnson,Corporate,United States,New York City,New York,10001,East,P-16460,Technology,Accessories,Keyboard,1447.48,4,0.05,366.32
+304,ORD-2023-00304,2023-05-16,2023-05-19,Second Class,C-1499,Taylor Taylor,Corporate,United States,Chicago,Illinois,60601,Central,P-19360,Furniture,Furnishings,Decorative Vase,192.47,1,0.2,24.59
+305,ORD-2024-00305,2024-07-28,2024-08-02,First Class,C-1195,Jamie Miller,Corporate,United States,Houston,Texas,77001,Central,P-15644,Technology,Accessories,Wireless Mouse,1503.25,2,0.1,535.2
+306,ORD-2024-00306,2024-11-02,2024-11-03,Standard Class,C-1757,Sam Johnson,Consumer,United States,Jacksonville,Florida,32099,South,P-13982,Office Supplies,Paper,Premium Notepad,50.3,8,0.2,15.39
+307,ORD-2023-00307,2023-06-01,2023-06-04,Same Day,C-1637,Drew Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-12315,Furniture,Bookcases,Corner Shelf,480.21,2,0.1,105.62
+308,ORD-2024-00308,2024-12-16,2024-12-22,Standard Class,C-1397,Robin Smith,Home Office,United States,Charlotte,North Carolina,28202,South,P-14445,Furniture,Furnishings,Decorative Vase,110.44,1,0.1,21.87
+309,ORD-2024-00309,2024-11-06,2024-11-09,Standard Class,C-1190,Cameron Anderson,Consumer,United States,Columbus,Ohio,43004,East,P-18202,Furniture,Chairs,Wooden Dining Chair,3588.3,7,0.05,355.97
+310,ORD-2024-00310,2024-07-28,2024-08-03,First Class,C-1831,Casey Davis,Consumer,United States,San Diego,California,92101,West,P-14221,Furniture,Chairs,Ergonomic Office Chair,1292.92,5,0.1,213.2
+311,ORD-2024-00311,2024-02-01,2024-02-02,Same Day,C-1246,Cameron Davis,Home Office,United States,Atlanta,Georgia,30301,South,P-12502,Technology,Machines,Laser Printer,324.17,3,0.1,79.88
+312,ORD-2023-00312,2023-11-16,2023-11-21,Second Class,C-1440,Sam Anderson,Consumer,United States,San Antonio,Texas,78201,Central,P-19254,Office Supplies,Art,Drawing Paper,153.81,3,0.05,52.88
+313,ORD-2023-00313,2023-06-11,2023-06-14,Second Class,C-1797,Avery Wilson,Consumer,United States,Atlanta,Georgia,30301,South,P-11749,Furniture,Chairs,Ergonomic Office Chair,2333.84,6,0.05,623.2
+314,ORD-2023-00314,2023-07-09,2023-07-10,Same Day,C-1729,Drew Thomas,Home Office,United States,Chicago,Illinois,60601,Central,P-16126,Technology,Machines,Laminator,1126.94,4,0.2,149.51
+315,ORD-2024-00315,2024-02-01,2024-02-05,Second Class,C-1067,Sam Davis,Consumer,United States,Chicago,Illinois,60601,Central,P-17197,Office Supplies,Paper,Copy Paper,265.05,4,0.05,83.76
+316,ORD-2024-00316,2024-09-23,2024-09-27,Standard Class,C-1533,Cameron Thomas,Consumer,United States,Denver,Colorado,80201,West,P-17399,Technology,Machines,Document Scanner,2290.61,4,0.15,593.83
+317,ORD-2023-00317,2023-02-13,2023-02-15,Same Day,C-1170,Casey Wilson,Corporate,United States,San Diego,California,92101,West,P-14823,Technology,Copiers,Compact Copier,694.41,1,0.2,211.57
+318,ORD-2023-00318,2023-02-25,2023-03-03,Same Day,C-1331,Taylor Moore,Corporate,United States,Jacksonville,Florida,32099,South,P-10408,Technology,Accessories,Keyboard,5686.52,8,0.0,575.1
+319,ORD-2024-00319,2024-04-09,2024-04-14,Same Day,C-1649,Jordan Johnson,Corporate,United States,Chicago,Illinois,60601,Central,P-11397,Technology,Accessories,Keyboard,1175.95,2,0.1,386.39
+320,ORD-2024-00320,2024-12-25,2024-12-29,Standard Class,C-1429,Taylor Brown,Corporate,United States,Dallas,Texas,75201,Central,P-15071,Technology,Accessories,Keyboard,3699.47,7,0.0,724.21
+321,ORD-2024-00321,2024-04-01,2024-04-04,Same Day,C-1243,Alex Thomas,Consumer,United States,Charlotte,North Carolina,28202,South,P-19647,Technology,Accessories,Wireless Mouse,158.0,3,0.05,37.46
+322,ORD-2024-00322,2024-05-02,2024-05-06,Standard Class,C-1668,Taylor Brown,Corporate,United States,Columbus,Ohio,43004,East,P-10601,Office Supplies,Art,Marker Set,26.52,1,0.05,3.51
+323,ORD-2023-00323,2023-02-03,2023-02-09,Second Class,C-1989,Sam Thomas,Corporate,United States,Chicago,Illinois,60601,Central,P-19485,Technology,Machines,Document Scanner,365.88,2,0.0,118.29
+324,ORD-2023-00324,2023-02-06,2023-02-07,Same Day,C-1537,Casey Miller,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-13425,Office Supplies,Storage,Desktop Drawer,535.67,7,0.0,139.23
+325,ORD-2023-00325,2023-03-01,2023-03-02,Same Day,C-1532,Taylor Thomas,Home Office,United States,Jacksonville,Florida,32099,South,P-18154,Technology,Phones,Cordless Office Phone,2100.39,5,0.15,101.06
+326,ORD-2023-00326,2023-07-04,2023-07-09,Standard Class,C-1341,Jamie Moore,Corporate,United States,San Diego,California,92101,West,P-19181,Furniture,Bookcases,Wood Bookcase,47.35,1,0.0,6.23
+327,ORD-2024-00327,2024-10-14,2024-10-16,First Class,C-1405,Robin Miller,Home Office,United States,Seattle,Washington,98101,West,P-19321,Furniture,Tables,Side Table,1988.78,5,0.1,595.94
+328,ORD-2023-00328,2023-01-30,2023-02-01,Same Day,C-1802,Drew Miller,Corporate,United States,Jacksonville,Florida,32099,South,P-10917,Furniture,Bookcases,Metal Bookcase,3029.98,8,0.15,439.1
+329,ORD-2024-00329,2024-06-17,2024-06-20,Standard Class,C-1347,Taylor Wilson,Corporate,United States,Denver,Colorado,80201,West,P-18753,Technology,Machines,Laminator,786.92,1,0.05,112.75
+330,ORD-2023-00330,2023-06-19,2023-06-24,Same Day,C-1849,Morgan Miller,Corporate,United States,Denver,Colorado,80201,West,P-13541,Technology,Copiers,Multifunction Copier,129.68,2,0.1,32.66
+331,ORD-2023-00331,2023-11-06,2023-11-08,First Class,C-1794,Avery Anderson,Corporate,United States,Dallas,Texas,75201,Central,P-12347,Furniture,Bookcases,Wood Bookcase,1054.17,4,0.0,263.52
+332,ORD-2023-00332,2023-04-11,2023-04-16,First Class,C-1478,Cameron Johnson,Consumer,United States,Seattle,Washington,98101,West,P-11689,Technology,Accessories,Wireless Mouse,122.43,1,0.15,36.36
+333,ORD-2024-00333,2024-11-05,2024-11-11,First Class,C-1152,Avery Johnson,Consumer,United States,Dallas,Texas,75201,Central,P-14483,Office Supplies,Binders,Lever Arch File,110.58,5,0.3,29.02
+334,ORD-2023-00334,2023-01-16,2023-01-21,First Class,C-1553,Jordan Wilson,Corporate,United States,Los Angeles,California,90001,West,P-10831,Technology,Phones,Smartphone,3106.67,6,0.2,890.22
+335,ORD-2023-00335,2023-01-30,2023-02-03,First Class,C-1319,Sam Taylor,Corporate,United States,Chicago,Illinois,60601,Central,P-13246,Technology,Phones,Smartphone,4532.5,7,0.0,530.15
+336,ORD-2024-00336,2024-11-17,2024-11-22,Same Day,C-1237,Sam Taylor,Consumer,United States,Charlotte,North Carolina,28202,South,P-12354,Furniture,Furnishings,Decorative Vase,1360.85,3,0.0,360.76
+337,ORD-2024-00337,2024-09-23,2024-09-26,First Class,C-1618,Taylor Wilson,Home Office,United States,Denver,Colorado,80201,West,P-12087,Office Supplies,Art,Marker Set,35.65,6,0.1,9.78
+338,ORD-2023-00338,2023-04-16,2023-04-20,Standard Class,C-1348,Avery Moore,Consumer,United States,Dallas,Texas,75201,Central,P-19682,Technology,Phones,Cordless Office Phone,717.29,2,0.1,128.91
+339,ORD-2024-00339,2024-03-21,2024-03-26,Same Day,C-1180,Drew Johnson,Corporate,United States,San Antonio,Texas,78201,Central,P-16648,Office Supplies,Paper,Copy Paper,74.73,2,0.3,10.47
+340,ORD-2024-00340,2024-09-04,2024-09-05,Second Class,C-1676,Robin Smith,Consumer,United States,Los Angeles,California,90001,West,P-17421,Technology,Copiers,Color Copier,4163.96,8,0.3,-27.11
+341,ORD-2023-00341,2023-10-26,2023-10-30,Standard Class,C-1596,Jamie Miller,Consumer,United States,Dallas,Texas,75201,Central,P-18362,Technology,Copiers,Multifunction Copier,2027.67,4,0.3,126.74
+342,ORD-2023-00342,2023-05-11,2023-05-14,Same Day,C-1640,Morgan Moore,Corporate,United States,San Antonio,Texas,78201,Central,P-16271,Furniture,Bookcases,Corner Shelf,397.23,1,0.0,50.52
+343,ORD-2024-00343,2024-01-26,2024-01-30,Second Class,C-1011,Casey Brown,Consumer,United States,San Antonio,Texas,78201,Central,P-10257,Technology,Accessories,USB-C Hub,1953.42,3,0.15,509.06
+344,ORD-2024-00344,2024-05-13,2024-05-19,Same Day,C-1521,Cameron Brown,Corporate,United States,Chicago,Illinois,60601,Central,P-19044,Office Supplies,Paper,Copy Paper,163.74,3,0.3,9.15
+345,ORD-2024-00345,2024-04-05,2024-04-09,First Class,C-1034,Drew Thomas,Consumer,United States,Denver,Colorado,80201,West,P-19308,Office Supplies,Paper,Copy Paper,262.31,7,0.2,36.47
+346,ORD-2024-00346,2024-12-22,2024-12-25,Standard Class,C-1251,Drew Johnson,Corporate,United States,San Diego,California,92101,West,P-11279,Furniture,Furnishings,Decorative Vase,780.99,2,0.05,120.98
+347,ORD-2024-00347,2024-10-10,2024-10-15,First Class,C-1983,Riley Moore,Corporate,United States,Columbus,Ohio,43004,East,P-14738,Technology,Machines,Laminator,389.88,1,0.1,31.91
+348,ORD-2023-00348,2023-02-06,2023-02-12,Standard Class,C-1293,Sam Thomas,Corporate,United States,Chicago,Illinois,60601,Central,P-11351,Technology,Machines,Laminator,2673.98,5,0.0,526.38
+349,ORD-2024-00349,2024-06-01,2024-06-02,First Class,C-1827,Taylor Taylor,Consumer,United States,Chicago,Illinois,60601,Central,P-14280,Office Supplies,Storage,File Organizer,23.5,5,0.1,7.75
+350,ORD-2024-00350,2024-12-18,2024-12-20,Second Class,C-1676,Jamie Moore,Corporate,United States,Seattle,Washington,98101,West,P-12740,Office Supplies,Paper,Sticky Notes Pack,78.47,1,0.1,7.95
+351,ORD-2024-00351,2024-08-14,2024-08-20,Same Day,C-1699,Drew Davis,Home Office,United States,Houston,Texas,77001,Central,P-16390,Office Supplies,Binders,Lever Arch File,219.53,5,0.0,56.65
+352,ORD-2023-00352,2023-09-26,2023-09-28,Same Day,C-1625,Drew Miller,Home Office,United States,San Diego,California,92101,West,P-14466,Technology,Copiers,Multifunction Copier,2118.06,5,0.15,158.63
+353,ORD-2023-00353,2023-10-04,2023-10-07,First Class,C-1560,Riley Brown,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-10138,Furniture,Bookcases,Corner Shelf,2577.38,7,0.15,501.56
+354,ORD-2023-00354,2023-03-11,2023-03-12,Second Class,C-1973,Jordan Smith,Home Office,United States,Denver,Colorado,80201,West,P-11995,Office Supplies,Binders,Lever Arch File,32.02,2,0.3,10.31
+355,ORD-2023-00355,2023-05-03,2023-05-04,First Class,C-1263,Casey Moore,Consumer,United States,Charlotte,North Carolina,28202,South,P-11212,Technology,Accessories,Keyboard,1332.74,3,0.0,135.54
+356,ORD-2023-00356,2023-03-05,2023-03-09,Standard Class,C-1147,Robin Taylor,Home Office,United States,Phoenix,Arizona,85001,West,P-17065,Office Supplies,Storage,File Organizer,44.86,5,0.1,14.72
+357,ORD-2024-00357,2024-09-20,2024-09-26,Standard Class,C-1955,Avery Brown,Consumer,United States,Houston,Texas,77001,Central,P-16397,Furniture,Furnishings,Decorative Vase,264.77,5,0.0,41.24
+358,ORD-2023-00358,2023-06-05,2023-06-11,Second Class,C-1003,Jordan Anderson,Corporate,United States,Phoenix,Arizona,85001,West,P-17898,Office Supplies,Art,Drawing Paper,56.24,1,0.2,11.91
+359,ORD-2024-00359,2024-08-03,2024-08-08,Same Day,C-1778,Riley Johnson,Corporate,United States,Los Angeles,California,90001,West,P-13327,Office Supplies,Storage,Storage Box,381.41,5,0.15,90.0
+360,ORD-2024-00360,2024-07-21,2024-07-22,Second Class,C-1025,Taylor Smith,Home Office,United States,Chicago,Illinois,60601,Central,P-19714,Office Supplies,Paper,Premium Notepad,244.28,7,0.0,50.04
+361,ORD-2024-00361,2024-05-15,2024-05-19,Same Day,C-1962,Robin Anderson,Home Office,United States,Houston,Texas,77001,Central,P-18791,Furniture,Bookcases,Metal Bookcase,432.62,8,0.0,175.4
+362,ORD-2024-00362,2024-08-16,2024-08-18,Second Class,C-1647,Taylor Smith,Consumer,United States,Chicago,Illinois,60601,Central,P-15035,Furniture,Chairs,Mesh Task Chair,947.89,3,0.15,334.23
+363,ORD-2023-00363,2023-04-10,2023-04-14,First Class,C-1123,Riley Moore,Home Office,United States,Denver,Colorado,80201,West,P-19436,Technology,Accessories,USB-C Hub,1142.72,2,0.0,455.42
+364,ORD-2023-00364,2023-05-21,2023-05-24,Second Class,C-1947,Taylor Taylor,Home Office,United States,Dallas,Texas,75201,Central,P-10666,Furniture,Chairs,Mesh Task Chair,182.41,3,0.1,62.0
+365,ORD-2023-00365,2023-04-13,2023-04-19,Same Day,C-1708,Casey Moore,Consumer,United States,Chicago,Illinois,60601,Central,P-13377,Technology,Copiers,Multifunction Copier,711.32,1,0.15,94.99
+366,ORD-2024-00366,2024-10-17,2024-10-20,First Class,C-1428,Robin Wilson,Consumer,United States,Chicago,Illinois,60601,Central,P-19137,Technology,Copiers,Color Copier,755.82,4,0.05,172.64
+367,ORD-2023-00367,2023-07-16,2023-07-17,Same Day,C-1509,Jordan Brown,Consumer,United States,Houston,Texas,77001,Central,P-12617,Technology,Phones,Conference Phone,2787.01,6,0.2,907.25
+368,ORD-2023-00368,2023-02-14,2023-02-15,Second Class,C-1161,Alex Anderson,Consumer,United States,Columbus,Ohio,43004,East,P-17947,Technology,Machines,Document Scanner,2740.46,4,0.15,672.64
+369,ORD-2023-00369,2023-04-29,2023-04-30,Same Day,C-1890,Jordan Davis,Consumer,United States,Dallas,Texas,75201,Central,P-16152,Furniture,Furnishings,Decorative Vase,700.52,6,0.15,86.18
+370,ORD-2023-00370,2023-08-14,2023-08-15,First Class,C-1207,Morgan Miller,Corporate,United States,Atlanta,Georgia,30301,South,P-12084,Office Supplies,Art,Marker Set,375.14,7,0.05,105.04
+371,ORD-2024-00371,2024-12-09,2024-12-14,Second Class,C-1591,Robin Thomas,Home Office,United States,New York City,New York,10001,East,P-13763,Furniture,Bookcases,Wood Bookcase,460.99,2,0.15,33.16
+372,ORD-2024-00372,2024-02-26,2024-03-02,Second Class,C-1935,Cameron Davis,Home Office,United States,Los Angeles,California,90001,West,P-10083,Office Supplies,Paper,Sticky Notes Pack,454.11,8,0.15,138.03
+373,ORD-2023-00373,2023-02-15,2023-02-16,Second Class,C-1135,Alex Moore,Corporate,United States,San Antonio,Texas,78201,Central,P-14846,Office Supplies,Binders,Presentation Binder,380.28,7,0.15,88.32
+374,ORD-2024-00374,2024-10-25,2024-10-26,Second Class,C-1808,Taylor Moore,Corporate,United States,Houston,Texas,77001,Central,P-17607,Furniture,Furnishings,Decorative Vase,1886.71,5,0.05,752.31
+375,ORD-2024-00375,2024-10-10,2024-10-11,First Class,C-1753,Morgan Johnson,Consumer,United States,Charlotte,North Carolina,28202,South,P-18433,Technology,Phones,Cordless Office Phone,1323.22,6,0.2,53.4
+376,ORD-2024-00376,2024-11-21,2024-11-24,Second Class,C-1342,Sam Davis,Consumer,United States,Atlanta,Georgia,30301,South,P-18841,Furniture,Chairs,Wooden Dining Chair,1804.65,6,0.15,381.67
+377,ORD-2024-00377,2024-10-26,2024-10-30,Same Day,C-1513,Riley Taylor,Home Office,United States,Los Angeles,California,90001,West,P-12010,Technology,Accessories,USB-C Hub,2255.74,4,0.1,707.29
+378,ORD-2024-00378,2024-12-27,2025-01-01,Standard Class,C-1400,Avery Johnson,Consumer,United States,San Diego,California,92101,West,P-14724,Technology,Machines,Document Scanner,3567.69,6,0.3,977.68
+379,ORD-2023-00379,2023-04-22,2023-04-24,Second Class,C-1485,Robin Anderson,Corporate,United States,Los Angeles,California,90001,West,P-16883,Office Supplies,Binders,Lever Arch File,54.99,3,0.15,20.64
+380,ORD-2024-00380,2024-10-22,2024-10-23,Same Day,C-1468,Riley Taylor,Corporate,United States,San Diego,California,92101,West,P-19293,Office Supplies,Paper,Copy Paper,46.25,1,0.05,9.56
+381,ORD-2023-00381,2023-11-10,2023-11-12,First Class,C-1186,Taylor Anderson,Consumer,United States,Chicago,Illinois,60601,Central,P-12514,Office Supplies,Paper,Premium Notepad,43.57,6,0.1,10.86
+382,ORD-2023-00382,2023-09-01,2023-09-02,First Class,C-1459,Riley Brown,Home Office,United States,Chicago,Illinois,60601,Central,P-12663,Furniture,Bookcases,Corner Shelf,431.23,3,0.15,162.39
+383,ORD-2023-00383,2023-11-05,2023-11-06,Same Day,C-1917,Robin Wilson,Corporate,United States,Dallas,Texas,75201,Central,P-19399,Furniture,Furnishings,Wall Clock,1307.7,3,0.15,251.96
+384,ORD-2023-00384,2023-05-31,2023-06-05,Same Day,C-1365,Cameron Davis,Consumer,United States,Columbus,Ohio,43004,East,P-15347,Technology,Copiers,Color Copier,874.58,2,0.3,304.06
+385,ORD-2024-00385,2024-09-14,2024-09-20,Same Day,C-1325,Jamie Davis,Home Office,United States,New York City,New York,10001,East,P-19913,Furniture,Tables,Conference Table,312.19,4,0.0,29.47
+386,ORD-2023-00386,2023-02-27,2023-03-05,Second Class,C-1745,Drew Johnson,Corporate,United States,Dallas,Texas,75201,Central,P-16809,Office Supplies,Art,Marker Set,31.8,7,0.1,9.21
+387,ORD-2024-00387,2024-03-29,2024-04-01,Standard Class,C-1955,Drew Miller,Home Office,United States,Seattle,Washington,98101,West,P-16156,Furniture,Furnishings,Decorative Vase,3094.17,7,0.05,911.56
+388,ORD-2023-00388,2023-01-07,2023-01-11,Same Day,C-1043,Casey Anderson,Corporate,United States,Los Angeles,California,90001,West,P-19588,Technology,Machines,Document Scanner,1985.32,3,0.2,543.96
+389,ORD-2024-00389,2024-05-20,2024-05-25,Same Day,C-1183,Robin Wilson,Corporate,United States,Phoenix,Arizona,85001,West,P-14009,Technology,Copiers,Multifunction Copier,592.67,1,0.0,120.65
+390,ORD-2023-00390,2023-05-03,2023-05-06,Standard Class,C-1865,Jordan Miller,Corporate,United States,New York City,New York,10001,East,P-12668,Office Supplies,Binders,Lever Arch File,199.21,6,0.2,19.64
+391,ORD-2023-00391,2023-03-01,2023-03-03,Standard Class,C-1526,Casey Wilson,Consumer,United States,Jacksonville,Florida,32099,South,P-13002,Office Supplies,Art,Drawing Paper,74.11,3,0.1,6.48
+392,ORD-2023-00392,2023-04-07,2023-04-12,First Class,C-1381,Alex Brown,Corporate,United States,Seattle,Washington,98101,West,P-16750,Furniture,Bookcases,Metal Bookcase,1746.02,5,0.1,321.21
+393,ORD-2023-00393,2023-06-16,2023-06-17,Standard Class,C-1427,Sam Anderson,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-11251,Furniture,Tables,Side Table,1689.02,4,0.05,128.95
+394,ORD-2023-00394,2023-05-15,2023-05-16,Standard Class,C-1762,Sam Wilson,Consumer,United States,Los Angeles,California,90001,West,P-13643,Office Supplies,Storage,Desktop Drawer,458.94,6,0.05,68.56
+395,ORD-2024-00395,2024-12-11,2024-12-13,Standard Class,C-1201,Avery Moore,Consumer,United States,Chicago,Illinois,60601,Central,P-10537,Technology,Accessories,Keyboard,1811.6,3,0.05,266.43
+396,ORD-2024-00396,2024-11-06,2024-11-11,Second Class,C-1189,Cameron Davis,Home Office,United States,Seattle,Washington,98101,West,P-15759,Technology,Phones,Cordless Office Phone,96.81,2,0.1,36.1
+397,ORD-2023-00397,2023-04-03,2023-04-05,Standard Class,C-1541,Jordan Thomas,Consumer,United States,New York City,New York,10001,East,P-13138,Technology,Machines,Laminator,3606.73,6,0.1,1110.23
+398,ORD-2023-00398,2023-06-25,2023-06-30,Second Class,C-1526,Jamie Moore,Consumer,United States,Phoenix,Arizona,85001,West,P-16677,Furniture,Chairs,Ergonomic Office Chair,2840.68,8,0.1,978.03
+399,ORD-2023-00399,2023-11-18,2023-11-19,First Class,C-1467,Jordan Moore,Home Office,United States,Los Angeles,California,90001,West,P-15111,Office Supplies,Binders,Lever Arch File,164.75,3,0.15,61.61
+400,ORD-2024-00400,2024-03-30,2024-04-01,Standard Class,C-1405,Alex Taylor,Corporate,United States,Columbus,Ohio,43004,East,P-18563,Technology,Copiers,Color Copier,4861.7,7,0.05,434.06
+401,ORD-2024-00401,2024-11-23,2024-11-24,Second Class,C-1609,Morgan Miller,Corporate,United States,Columbus,Ohio,43004,East,P-12011,Furniture,Tables,Conference Table,1661.77,7,0.3,84.31
+402,ORD-2024-00402,2024-03-10,2024-03-16,Second Class,C-1786,Drew Wilson,Corporate,United States,Houston,Texas,77001,Central,P-11770,Office Supplies,Storage,Storage Box,121.19,5,0.3,-4.45
+403,ORD-2023-00403,2023-09-14,2023-09-18,First Class,C-1156,Jamie Thomas,Corporate,United States,Los Angeles,California,90001,West,P-11578,Office Supplies,Paper,Sticky Notes Pack,25.64,3,0.0,4.86
+404,ORD-2023-00404,2023-03-20,2023-03-26,Standard Class,C-1440,Drew Smith,Consumer,United States,Seattle,Washington,98101,West,P-16285,Technology,Copiers,Color Copier,967.41,4,0.1,254.51
+405,ORD-2023-00405,2023-11-19,2023-11-23,Same Day,C-1499,Taylor Wilson,Consumer,United States,San Diego,California,92101,West,P-19320,Office Supplies,Art,Marker Set,74.09,1,0.05,12.32
+406,ORD-2024-00406,2024-05-17,2024-05-23,Standard Class,C-1028,Casey Miller,Home Office,United States,Columbus,Ohio,43004,East,P-10739,Technology,Copiers,Color Copier,1320.82,3,0.2,296.12
+407,ORD-2024-00407,2024-01-11,2024-01-14,First Class,C-1606,Morgan Davis,Consumer,United States,Chicago,Illinois,60601,Central,P-11073,Technology,Phones,Conference Phone,1787.79,6,0.15,448.47
+408,ORD-2023-00408,2023-11-09,2023-11-10,Standard Class,C-1324,Sam Taylor,Corporate,United States,Denver,Colorado,80201,West,P-19344,Office Supplies,Paper,Copy Paper,469.5,6,0.0,53.3
+409,ORD-2023-00409,2023-11-27,2023-12-02,Same Day,C-1650,Jamie Davis,Consumer,United States,San Antonio,Texas,78201,Central,P-18779,Furniture,Furnishings,Desk Lamp,1046.94,4,0.1,358.96
+410,ORD-2023-00410,2023-10-22,2023-10-25,Same Day,C-1437,Casey Johnson,Consumer,United States,Houston,Texas,77001,Central,P-15690,Furniture,Bookcases,Corner Shelf,2371.75,7,0.05,493.46
+411,ORD-2023-00411,2023-03-20,2023-03-26,Second Class,C-1590,Alex Anderson,Corporate,United States,Seattle,Washington,98101,West,P-13489,Office Supplies,Storage,Desktop Drawer,145.97,6,0.05,25.85
+412,ORD-2024-00412,2024-04-23,2024-04-26,First Class,C-1880,Jamie Moore,Consumer,United States,Columbus,Ohio,43004,East,P-13335,Technology,Copiers,Compact Copier,200.42,1,0.2,18.56
+413,ORD-2024-00413,2024-02-27,2024-03-01,Same Day,C-1432,Avery Anderson,Home Office,United States,Denver,Colorado,80201,West,P-10606,Office Supplies,Paper,Premium Notepad,57.45,4,0.15,6.76
+414,ORD-2023-00414,2023-06-13,2023-06-16,First Class,C-1616,Alex Johnson,Corporate,United States,Houston,Texas,77001,Central,P-11041,Furniture,Chairs,Wooden Dining Chair,1115.15,5,0.3,69.39
+415,ORD-2024-00415,2024-02-21,2024-02-24,Same Day,C-1905,Drew Wilson,Consumer,United States,Atlanta,Georgia,30301,South,P-13900,Technology,Phones,Cordless Office Phone,2401.58,3,0.05,535.62
+416,ORD-2023-00416,2023-05-06,2023-05-09,Same Day,C-1546,Cameron Smith,Corporate,United States,Jacksonville,Florida,32099,South,P-11850,Office Supplies,Art,Drawing Paper,44.83,4,0.15,13.01
+417,ORD-2024-00417,2024-07-12,2024-07-16,Second Class,C-1259,Alex Smith,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16302,Office Supplies,Paper,Premium Notepad,96.19,3,0.1,15.28
+418,ORD-2024-00418,2024-10-16,2024-10-22,First Class,C-1215,Jordan Davis,Consumer,United States,Phoenix,Arizona,85001,West,P-17190,Office Supplies,Binders,Lever Arch File,279.62,4,0.15,16.52
+419,ORD-2023-00419,2023-11-21,2023-11-27,First Class,C-1518,Jordan Brown,Consumer,United States,Columbus,Ohio,43004,East,P-15764,Office Supplies,Binders,Presentation Binder,67.17,2,0.15,7.73
+420,ORD-2024-00420,2024-09-08,2024-09-14,First Class,C-1589,Morgan Wilson,Consumer,United States,San Antonio,Texas,78201,Central,P-11815,Technology,Machines,Document Scanner,424.11,1,0.0,85.68
+421,ORD-2023-00421,2023-09-13,2023-09-18,Second Class,C-1086,Riley Wilson,Corporate,United States,Chicago,Illinois,60601,Central,P-16022,Technology,Accessories,USB-C Hub,1002.65,7,0.1,331.14
+422,ORD-2024-00422,2024-02-07,2024-02-11,Standard Class,C-1410,Sam Brown,Home Office,United States,Chicago,Illinois,60601,Central,P-17027,Technology,Accessories,Wireless Mouse,656.28,1,0.2,36.04
+423,ORD-2023-00423,2023-09-24,2023-09-26,Second Class,C-1195,Jordan Davis,Corporate,United States,Jacksonville,Florida,32099,South,P-14717,Furniture,Bookcases,Wood Bookcase,810.14,2,0.0,215.29
+424,ORD-2024-00424,2024-05-21,2024-05-25,Same Day,C-1929,Casey Davis,Consumer,United States,Charlotte,North Carolina,28202,South,P-16056,Furniture,Furnishings,Desk Lamp,1473.32,4,0.1,205.61
+425,ORD-2024-00425,2024-12-01,2024-12-07,First Class,C-1074,Jamie Thomas,Consumer,United States,Jacksonville,Florida,32099,South,P-19125,Office Supplies,Binders,Ring Binder Pack,667.27,8,0.05,224.29
+426,ORD-2023-00426,2023-02-23,2023-02-26,Second Class,C-1266,Drew Smith,Consumer,United States,New York City,New York,10001,East,P-18253,Furniture,Furnishings,Wall Clock,165.63,1,0.0,47.34
+427,ORD-2023-00427,2023-12-14,2023-12-18,Same Day,C-1289,Casey Miller,Corporate,United States,San Diego,California,92101,West,P-14321,Furniture,Chairs,Wooden Dining Chair,1124.58,7,0.05,256.67
+428,ORD-2023-00428,2023-11-17,2023-11-21,Second Class,C-1036,Alex Davis,Corporate,United States,Dallas,Texas,75201,Central,P-14263,Furniture,Bookcases,Corner Shelf,2440.91,8,0.05,639.76
+429,ORD-2024-00429,2024-12-23,2024-12-27,First Class,C-1095,Taylor Johnson,Consumer,United States,Chicago,Illinois,60601,Central,P-14654,Office Supplies,Binders,Presentation Binder,55.23,1,0.15,10.66
+430,ORD-2023-00430,2023-06-22,2023-06-28,Standard Class,C-1908,Morgan Taylor,Corporate,United States,Chicago,Illinois,60601,Central,P-10425,Technology,Machines,Laminator,2242.1,4,0.2,614.73
+431,ORD-2024-00431,2024-11-28,2024-12-04,Standard Class,C-1337,Casey Thomas,Consumer,United States,Phoenix,Arizona,85001,West,P-17423,Furniture,Furnishings,Wall Clock,205.55,2,0.1,34.92
+432,ORD-2024-00432,2024-08-05,2024-08-07,Second Class,C-1988,Casey Brown,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-11461,Furniture,Chairs,Mesh Task Chair,2007.21,5,0.1,405.42
+433,ORD-2023-00433,2023-08-02,2023-08-04,First Class,C-1681,Cameron Brown,Consumer,United States,New York City,New York,10001,East,P-16020,Office Supplies,Art,Sketch Pens,218.68,3,0.0,23.32
+434,ORD-2023-00434,2023-07-24,2023-07-28,Standard Class,C-1041,Robin Moore,Home Office,United States,Dallas,Texas,75201,Central,P-15599,Office Supplies,Art,Sketch Pens,47.04,5,0.2,12.31
+435,ORD-2024-00435,2024-11-23,2024-11-25,Second Class,C-1535,Robin Wilson,Corporate,United States,San Diego,California,92101,West,P-14841,Technology,Accessories,Keyboard,1314.58,2,0.1,359.43
+436,ORD-2023-00436,2023-02-18,2023-02-23,Standard Class,C-1787,Casey Thomas,Home Office,United States,Jacksonville,Florida,32099,South,P-10266,Furniture,Chairs,Mesh Task Chair,406.13,2,0.2,76.75
+437,ORD-2024-00437,2024-11-08,2024-11-12,First Class,C-1349,Avery Thomas,Consumer,United States,Los Angeles,California,90001,West,P-13458,Furniture,Tables,Conference Table,249.37,1,0.0,43.34
+438,ORD-2023-00438,2023-03-22,2023-03-28,Same Day,C-1310,Sam Moore,Home Office,United States,Chicago,Illinois,60601,Central,P-15910,Technology,Machines,Laminator,246.09,2,0.15,79.13
+439,ORD-2024-00439,2024-11-20,2024-11-26,Same Day,C-1664,Alex Davis,Consumer,United States,Charlotte,North Carolina,28202,South,P-13961,Technology,Copiers,Color Copier,1411.04,2,0.05,247.01
+440,ORD-2024-00440,2024-10-03,2024-10-08,Standard Class,C-1880,Avery Taylor,Corporate,United States,San Antonio,Texas,78201,Central,P-19588,Furniture,Chairs,Wooden Dining Chair,2121.19,8,0.05,744.29
+441,ORD-2023-00441,2023-07-26,2023-07-29,First Class,C-1037,Cameron Thomas,Corporate,United States,Houston,Texas,77001,Central,P-16548,Technology,Copiers,Multifunction Copier,2485.07,6,0.0,692.51
+442,ORD-2024-00442,2024-06-09,2024-06-14,Same Day,C-1637,Avery Johnson,Home Office,United States,San Diego,California,92101,West,P-15681,Technology,Copiers,Multifunction Copier,414.43,1,0.2,109.22
+443,ORD-2024-00443,2024-12-15,2024-12-19,Second Class,C-1904,Cameron Taylor,Corporate,United States,San Diego,California,92101,West,P-16395,Furniture,Tables,Conference Table,721.08,4,0.15,56.32
+444,ORD-2024-00444,2024-11-20,2024-11-26,Same Day,C-1103,Taylor Thomas,Corporate,United States,San Antonio,Texas,78201,Central,P-18089,Technology,Machines,Document Scanner,284.87,3,0.2,63.72
+445,ORD-2023-00445,2023-08-29,2023-08-31,Same Day,C-1116,Jordan Miller,Home Office,United States,Phoenix,Arizona,85001,West,P-13714,Technology,Phones,Smartphone,4065.64,6,0.1,425.94
+446,ORD-2024-00446,2024-07-29,2024-07-31,Standard Class,C-1948,Cameron Johnson,Corporate,United States,Los Angeles,California,90001,West,P-17489,Office Supplies,Storage,Desktop Drawer,311.42,6,0.0,40.44
+447,ORD-2023-00447,2023-04-24,2023-04-25,Same Day,C-1750,Casey Taylor,Consumer,United States,Denver,Colorado,80201,West,P-12527,Technology,Phones,Conference Phone,631.67,1,0.2,50.07
+448,ORD-2024-00448,2024-01-08,2024-01-11,First Class,C-1381,Taylor Johnson,Home Office,United States,Columbus,Ohio,43004,East,P-16799,Furniture,Chairs,Ergonomic Office Chair,2931.81,8,0.15,671.09
+449,ORD-2024-00449,2024-10-06,2024-10-12,Standard Class,C-1453,Drew Miller,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-10162,Furniture,Tables,Side Table,705.35,7,0.05,65.6
+450,ORD-2024-00450,2024-06-13,2024-06-14,First Class,C-1429,Cameron Smith,Corporate,United States,Charlotte,North Carolina,28202,South,P-19070,Furniture,Bookcases,Metal Bookcase,1719.34,7,0.05,169.7
+451,ORD-2023-00451,2023-11-08,2023-11-14,Same Day,C-1714,Drew Thomas,Corporate,United States,Denver,Colorado,80201,West,P-16627,Technology,Machines,Document Scanner,153.51,1,0.1,38.4
+452,ORD-2023-00452,2023-07-22,2023-07-25,First Class,C-1533,Jordan Anderson,Corporate,United States,Seattle,Washington,98101,West,P-12621,Furniture,Chairs,Mesh Task Chair,2082.97,6,0.15,110.06
+453,ORD-2023-00453,2023-01-29,2023-02-03,Standard Class,C-1048,Drew Miller,Home Office,United States,New York City,New York,10001,East,P-12043,Technology,Machines,Laser Printer,2347.97,5,0.3,179.82
+454,ORD-2023-00454,2023-11-02,2023-11-07,Second Class,C-1358,Drew Thomas,Corporate,United States,San Diego,California,92101,West,P-14661,Technology,Phones,Cordless Office Phone,3012.94,6,0.05,301.11
+455,ORD-2024-00455,2024-08-09,2024-08-15,Same Day,C-1083,Sam Moore,Consumer,United States,Columbus,Ohio,43004,East,P-11018,Furniture,Furnishings,Decorative Vase,815.36,4,0.0,242.3
+456,ORD-2023-00456,2023-05-14,2023-05-18,Same Day,C-1705,Avery Moore,Corporate,United States,San Antonio,Texas,78201,Central,P-16830,Furniture,Furnishings,Desk Lamp,1285.29,6,0.3,293.16
+457,ORD-2023-00457,2023-06-16,2023-06-18,First Class,C-1943,Alex Brown,Consumer,United States,Denver,Colorado,80201,West,P-19856,Technology,Accessories,Keyboard,3780.36,8,0.05,646.1
+458,ORD-2024-00458,2024-02-23,2024-02-24,Second Class,C-1802,Alex Brown,Home Office,United States,Denver,Colorado,80201,West,P-16910,Furniture,Bookcases,Corner Shelf,1521.15,5,0.0,445.22
+459,ORD-2023-00459,2023-11-09,2023-11-12,First Class,C-1800,Cameron Taylor,Corporate,United States,New York City,New York,10001,East,P-17786,Furniture,Tables,Side Table,783.99,8,0.0,217.97
+460,ORD-2024-00460,2024-09-12,2024-09-14,First Class,C-1553,Morgan Moore,Consumer,United States,Denver,Colorado,80201,West,P-17259,Furniture,Furnishings,Wall Clock,3656.88,8,0.05,665.19
+461,ORD-2023-00461,2023-10-12,2023-10-18,Standard Class,C-1980,Jordan Davis,Home Office,United States,Charlotte,North Carolina,28202,South,P-18548,Furniture,Tables,Side Table,287.6,1,0.2,38.99
+462,ORD-2024-00462,2024-05-02,2024-05-07,First Class,C-1411,Jordan Anderson,Home Office,United States,Houston,Texas,77001,Central,P-10737,Furniture,Chairs,Mesh Task Chair,529.82,3,0.0,71.4
+463,ORD-2023-00463,2023-01-24,2023-01-27,First Class,C-1786,Taylor Brown,Consumer,United States,San Diego,California,92101,West,P-12526,Office Supplies,Paper,Premium Notepad,20.89,1,0.2,7.4
+464,ORD-2024-00464,2024-02-22,2024-02-28,Same Day,C-1964,Riley Wilson,Consumer,United States,Phoenix,Arizona,85001,West,P-10849,Furniture,Chairs,Mesh Task Chair,279.26,6,0.05,83.49
+465,ORD-2023-00465,2023-09-03,2023-09-08,Standard Class,C-1275,Robin Davis,Home Office,United States,Houston,Texas,77001,Central,P-19603,Technology,Accessories,Keyboard,3625.43,7,0.0,1441.99
+466,ORD-2023-00466,2023-04-14,2023-04-16,Same Day,C-1984,Taylor Davis,Home Office,United States,Columbus,Ohio,43004,East,P-17401,Technology,Accessories,Keyboard,1302.79,7,0.15,73.36
+467,ORD-2023-00467,2023-01-02,2023-01-06,First Class,C-1046,Riley Davis,Consumer,United States,New York City,New York,10001,East,P-18750,Technology,Machines,Laminator,836.02,3,0.0,279.81
+468,ORD-2023-00468,2023-03-13,2023-03-16,First Class,C-1770,Riley Miller,Home Office,United States,Jacksonville,Florida,32099,South,P-17417,Furniture,Furnishings,Decorative Vase,775.98,2,0.05,259.55
+469,ORD-2023-00469,2023-09-09,2023-09-15,Second Class,C-1423,Alex Smith,Home Office,United States,Phoenix,Arizona,85001,West,P-18011,Office Supplies,Storage,File Organizer,528.68,8,0.2,23.17
+470,ORD-2024-00470,2024-02-07,2024-02-12,Standard Class,C-1127,Jamie Brown,Corporate,United States,Seattle,Washington,98101,West,P-16069,Furniture,Chairs,Mesh Task Chair,184.99,1,0.3,36.79
+471,ORD-2023-00471,2023-07-17,2023-07-21,Second Class,C-1505,Sam Davis,Corporate,United States,Atlanta,Georgia,30301,South,P-10602,Furniture,Tables,Side Table,346.94,1,0.1,38.37
+472,ORD-2024-00472,2024-05-19,2024-05-25,Second Class,C-1066,Robin Thomas,Home Office,United States,Phoenix,Arizona,85001,West,P-12101,Technology,Accessories,Wireless Mouse,1488.43,4,0.3,244.25
+473,ORD-2023-00473,2023-03-08,2023-03-10,Same Day,C-1002,Robin Anderson,Corporate,United States,Charlotte,North Carolina,28202,South,P-10849,Office Supplies,Paper,Sticky Notes Pack,28.44,5,0.05,4.94
+474,ORD-2023-00474,2023-11-27,2023-12-01,Same Day,C-1323,Jamie Anderson,Consumer,United States,Denver,Colorado,80201,West,P-16420,Office Supplies,Storage,File Organizer,471.08,8,0.15,147.95
+475,ORD-2023-00475,2023-12-09,2023-12-10,Standard Class,C-1491,Robin Johnson,Corporate,United States,Houston,Texas,77001,Central,P-10393,Technology,Phones,Conference Phone,724.46,4,0.3,218.38
+476,ORD-2024-00476,2024-10-03,2024-10-06,Same Day,C-1782,Jordan Thomas,Consumer,United States,Jacksonville,Florida,32099,South,P-17314,Office Supplies,Paper,Copy Paper,574.53,8,0.05,134.54
+477,ORD-2023-00477,2023-05-08,2023-05-09,Standard Class,C-1104,Robin Moore,Home Office,United States,Jacksonville,Florida,32099,South,P-10914,Furniture,Chairs,Wooden Dining Chair,287.66,6,0.3,59.86
+478,ORD-2023-00478,2023-02-23,2023-02-26,Standard Class,C-1347,Jamie Thomas,Home Office,United States,Dallas,Texas,75201,Central,P-10425,Office Supplies,Art,Marker Set,476.96,7,0.05,120.54
+479,ORD-2024-00479,2024-06-13,2024-06-16,First Class,C-1363,Robin Anderson,Corporate,United States,San Diego,California,92101,West,P-17887,Technology,Accessories,Wireless Mouse,1439.9,2,0.0,509.97
+480,ORD-2024-00480,2024-09-27,2024-10-01,Second Class,C-1150,Cameron Anderson,Corporate,United States,Charlotte,North Carolina,28202,South,P-15057,Furniture,Tables,Office Desk,100.76,1,0.0,19.99
+481,ORD-2023-00481,2023-12-18,2023-12-21,Standard Class,C-1349,Morgan Davis,Consumer,United States,Jacksonville,Florida,32099,South,P-17794,Office Supplies,Binders,Lever Arch File,223.35,3,0.0,89.66
+482,ORD-2024-00482,2024-12-09,2024-12-13,Standard Class,C-1654,Avery Davis,Consumer,United States,Charlotte,North Carolina,28202,South,P-13772,Technology,Machines,Laminator,646.3,6,0.2,24.81
+483,ORD-2024-00483,2024-09-30,2024-10-02,Standard Class,C-1145,Riley Smith,Corporate,United States,San Diego,California,92101,West,P-17215,Furniture,Furnishings,Decorative Vase,960.1,6,0.3,371.25
+484,ORD-2024-00484,2024-10-08,2024-10-13,Second Class,C-1022,Morgan Brown,Consumer,United States,Houston,Texas,77001,Central,P-14289,Office Supplies,Binders,Ring Binder Pack,86.75,4,0.05,29.57
+485,ORD-2023-00485,2023-04-14,2023-04-15,Same Day,C-1899,Drew Thomas,Home Office,United States,Atlanta,Georgia,30301,South,P-11071,Technology,Accessories,Keyboard,450.59,2,0.1,50.3
+486,ORD-2023-00486,2023-05-28,2023-05-30,Second Class,C-1874,Cameron Thomas,Home Office,United States,Los Angeles,California,90001,West,P-14819,Furniture,Tables,Side Table,1115.93,7,0.3,337.01
+487,ORD-2023-00487,2023-06-02,2023-06-05,Standard Class,C-1171,Avery Thomas,Home Office,United States,Seattle,Washington,98101,West,P-16358,Furniture,Chairs,Mesh Task Chair,2249.24,5,0.05,770.22
+488,ORD-2024-00488,2024-10-22,2024-10-27,Same Day,C-1653,Casey Thomas,Home Office,United States,Seattle,Washington,98101,West,P-10599,Office Supplies,Art,Drawing Paper,274.77,8,0.05,44.79
+489,ORD-2023-00489,2023-08-13,2023-08-15,Standard Class,C-1302,Jordan Brown,Corporate,United States,Houston,Texas,77001,Central,P-18500,Office Supplies,Paper,Premium Notepad,131.14,4,0.1,15.04
+490,ORD-2023-00490,2023-08-24,2023-08-29,Same Day,C-1239,Alex Brown,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-11243,Furniture,Furnishings,Decorative Vase,1363.45,6,0.15,302.01
+491,ORD-2023-00491,2023-03-26,2023-03-29,First Class,C-1195,Casey Wilson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-19896,Technology,Phones,Cordless Office Phone,2047.41,4,0.0,627.58
+492,ORD-2024-00492,2024-07-10,2024-07-13,Second Class,C-1232,Taylor Moore,Home Office,United States,Chicago,Illinois,60601,Central,P-13438,Furniture,Bookcases,Metal Bookcase,2662.68,6,0.15,976.18
+493,ORD-2023-00493,2023-08-28,2023-09-02,Same Day,C-1873,Morgan Taylor,Home Office,United States,San Diego,California,92101,West,P-10493,Technology,Copiers,Compact Copier,1480.38,8,0.1,183.16
+494,ORD-2023-00494,2023-05-23,2023-05-28,First Class,C-1333,Jamie Anderson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-10380,Furniture,Bookcases,Corner Shelf,384.5,1,0.15,87.08
+495,ORD-2023-00495,2023-02-02,2023-02-04,First Class,C-1095,Cameron Taylor,Consumer,United States,Jacksonville,Florida,32099,South,P-11709,Furniture,Bookcases,Corner Shelf,833.98,7,0.15,279.6
+496,ORD-2024-00496,2024-07-20,2024-07-22,Standard Class,C-1377,Jordan Taylor,Home Office,United States,Columbus,Ohio,43004,East,P-10180,Furniture,Furnishings,Desk Lamp,201.75,3,0.05,65.41
+497,ORD-2023-00497,2023-12-01,2023-12-05,Same Day,C-1837,Morgan Wilson,Home Office,United States,Chicago,Illinois,60601,Central,P-17778,Office Supplies,Paper,Copy Paper,162.98,3,0.2,12.77
+498,ORD-2024-00498,2024-09-10,2024-09-15,First Class,C-1932,Morgan Anderson,Home Office,United States,Chicago,Illinois,60601,Central,P-18043,Office Supplies,Paper,Sticky Notes Pack,642.48,8,0.1,69.69
+499,ORD-2024-00499,2024-04-18,2024-04-23,Second Class,C-1183,Taylor Moore,Home Office,United States,San Diego,California,92101,West,P-17079,Furniture,Chairs,Wooden Dining Chair,2848.77,8,0.1,493.47
+500,ORD-2024-00500,2024-01-29,2024-02-04,Same Day,C-1421,Jordan Davis,Home Office,United States,San Diego,California,92101,West,P-11986,Furniture,Chairs,Wooden Dining Chair,466.5,1,0.05,102.86
+501,ORD-2023-00501,2023-03-20,2023-03-21,Same Day,C-1351,Sam Taylor,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16542,Technology,Machines,Document Scanner,3345.16,8,0.05,1264.34
+502,ORD-2023-00502,2023-07-19,2023-07-23,Same Day,C-1143,Drew Davis,Corporate,United States,Denver,Colorado,80201,West,P-14573,Furniture,Chairs,Wooden Dining Chair,710.26,2,0.3,154.85
+503,ORD-2023-00503,2023-06-15,2023-06-17,First Class,C-1182,Taylor Taylor,Consumer,United States,Denver,Colorado,80201,West,P-10564,Furniture,Chairs,Ergonomic Office Chair,1551.73,5,0.0,248.87
+504,ORD-2024-00504,2024-11-22,2024-11-27,Standard Class,C-1612,Casey Taylor,Consumer,United States,Atlanta,Georgia,30301,South,P-10797,Furniture,Furnishings,Decorative Vase,317.05,1,0.3,13.95
+505,ORD-2024-00505,2024-01-22,2024-01-24,Standard Class,C-1816,Jordan Davis,Home Office,United States,Seattle,Washington,98101,West,P-12750,Furniture,Bookcases,Wood Bookcase,173.04,4,0.0,24.4
+506,ORD-2023-00506,2023-06-21,2023-06-22,Standard Class,C-1365,Morgan Davis,Corporate,United States,Charlotte,North Carolina,28202,South,P-12844,Office Supplies,Binders,Presentation Binder,277.07,6,0.2,65.31
+507,ORD-2024-00507,2024-02-16,2024-02-22,First Class,C-1785,Morgan Moore,Home Office,United States,New York City,New York,10001,East,P-18185,Office Supplies,Binders,Presentation Binder,205.99,4,0.15,39.25
+508,ORD-2024-00508,2024-12-30,2025-01-04,Second Class,C-1650,Taylor Miller,Home Office,United States,Los Angeles,California,90001,West,P-15209,Technology,Accessories,Keyboard,603.56,2,0.2,19.1
+509,ORD-2024-00509,2024-11-13,2024-11-17,Standard Class,C-1316,Alex Thomas,Consumer,United States,Denver,Colorado,80201,West,P-17020,Furniture,Bookcases,Wood Bookcase,2027.61,8,0.15,334.0
+510,ORD-2023-00510,2023-09-07,2023-09-12,First Class,C-1137,Cameron Taylor,Corporate,United States,Seattle,Washington,98101,West,P-15202,Furniture,Chairs,Ergonomic Office Chair,957.56,6,0.15,329.05
+511,ORD-2023-00511,2023-02-10,2023-02-15,Same Day,C-1533,Morgan Davis,Corporate,United States,Columbus,Ohio,43004,East,P-13007,Office Supplies,Storage,File Organizer,69.53,4,0.3,0.83
+512,ORD-2024-00512,2024-10-06,2024-10-07,Standard Class,C-1436,Morgan Davis,Home Office,United States,San Diego,California,92101,West,P-17652,Furniture,Furnishings,Desk Lamp,1446.8,4,0.0,562.52
+513,ORD-2023-00513,2023-06-18,2023-06-24,First Class,C-1407,Avery Johnson,Corporate,United States,Phoenix,Arizona,85001,West,P-12748,Furniture,Tables,Conference Table,391.73,3,0.2,64.58
+514,ORD-2024-00514,2024-03-27,2024-03-31,Second Class,C-1263,Drew Brown,Corporate,United States,San Diego,California,92101,West,P-17596,Technology,Copiers,Multifunction Copier,929.31,8,0.0,103.9
+515,ORD-2024-00515,2024-04-09,2024-04-12,Same Day,C-1414,Sam Miller,Corporate,United States,Phoenix,Arizona,85001,West,P-16465,Office Supplies,Art,Marker Set,118.74,6,0.05,47.32
+516,ORD-2024-00516,2024-01-18,2024-01-22,First Class,C-1521,Jamie Wilson,Home Office,United States,Charlotte,North Carolina,28202,South,P-18005,Office Supplies,Storage,Storage Box,151.9,2,0.15,12.08
+517,ORD-2024-00517,2024-12-06,2024-12-09,Second Class,C-1267,Robin Smith,Home Office,United States,Columbus,Ohio,43004,East,P-17462,Technology,Phones,Conference Phone,443.3,7,0.15,42.3
+518,ORD-2023-00518,2023-05-31,2023-06-03,Same Day,C-1169,Drew Davis,Corporate,United States,Columbus,Ohio,43004,East,P-14143,Furniture,Tables,Office Desk,733.73,2,0.0,161.94
+519,ORD-2023-00519,2023-11-06,2023-11-11,First Class,C-1766,Riley Brown,Consumer,United States,Charlotte,North Carolina,28202,South,P-16520,Technology,Copiers,Compact Copier,2335.0,5,0.3,684.12
+520,ORD-2023-00520,2023-11-12,2023-11-13,Second Class,C-1720,Taylor Miller,Consumer,United States,Charlotte,North Carolina,28202,South,P-13244,Furniture,Furnishings,Desk Lamp,866.96,2,0.0,279.13
+521,ORD-2023-00521,2023-07-06,2023-07-11,Standard Class,C-1889,Jamie Taylor,Home Office,United States,San Diego,California,92101,West,P-12721,Furniture,Furnishings,Decorative Vase,526.24,4,0.05,175.01
+522,ORD-2023-00522,2023-10-28,2023-10-29,Standard Class,C-1099,Casey Smith,Consumer,United States,Los Angeles,California,90001,West,P-18557,Office Supplies,Binders,Presentation Binder,43.54,2,0.1,6.58
+523,ORD-2023-00523,2023-01-08,2023-01-12,Same Day,C-1387,Morgan Miller,Home Office,United States,Seattle,Washington,98101,West,P-10937,Technology,Machines,Document Scanner,4521.53,8,0.1,1276.52
+524,ORD-2023-00524,2023-12-05,2023-12-06,First Class,C-1462,Sam Davis,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-17785,Furniture,Furnishings,Decorative Vase,2279.69,7,0.3,666.81
+525,ORD-2024-00525,2024-02-28,2024-03-05,Same Day,C-1409,Morgan Thomas,Home Office,United States,Dallas,Texas,75201,Central,P-11333,Furniture,Chairs,Mesh Task Chair,2168.37,6,0.0,368.24
+526,ORD-2024-00526,2024-03-14,2024-03-18,Standard Class,C-1130,Sam Anderson,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-11426,Technology,Phones,Conference Phone,4968.99,7,0.1,420.43
+527,ORD-2024-00527,2024-11-20,2024-11-25,Same Day,C-1732,Jordan Johnson,Consumer,United States,Phoenix,Arizona,85001,West,P-12625,Office Supplies,Paper,Premium Notepad,42.02,2,0.15,4.8
+528,ORD-2023-00528,2023-12-01,2023-12-05,Standard Class,C-1814,Sam Taylor,Home Office,United States,Atlanta,Georgia,30301,South,P-15452,Office Supplies,Paper,Sticky Notes Pack,284.15,5,0.3,81.75
+529,ORD-2023-00529,2023-08-18,2023-08-23,Second Class,C-1265,Jamie Davis,Consumer,United States,Denver,Colorado,80201,West,P-14767,Technology,Phones,Conference Phone,3390.98,6,0.15,479.66
+530,ORD-2023-00530,2023-04-25,2023-04-26,Second Class,C-1867,Alex Thomas,Corporate,United States,Los Angeles,California,90001,West,P-16941,Office Supplies,Paper,Sticky Notes Pack,123.82,2,0.2,25.23
+531,ORD-2024-00531,2024-01-09,2024-01-15,Second Class,C-1615,Avery Taylor,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-12389,Furniture,Tables,Office Desk,2185.55,7,0.0,217.28
+532,ORD-2024-00532,2024-11-12,2024-11-18,Standard Class,C-1829,Sam Moore,Corporate,United States,Charlotte,North Carolina,28202,South,P-12501,Furniture,Bookcases,Metal Bookcase,987.08,2,0.1,109.49
+533,ORD-2023-00533,2023-08-04,2023-08-10,First Class,C-1432,Drew Moore,Home Office,United States,Denver,Colorado,80201,West,P-17756,Furniture,Chairs,Ergonomic Office Chair,1325.97,8,0.3,-3.39
+534,ORD-2024-00534,2024-02-05,2024-02-09,Same Day,C-1670,Alex Wilson,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-19456,Furniture,Bookcases,Metal Bookcase,1332.72,4,0.3,97.67
+535,ORD-2024-00535,2024-03-28,2024-04-03,Same Day,C-1973,Jordan Brown,Corporate,United States,Chicago,Illinois,60601,Central,P-12756,Office Supplies,Storage,File Organizer,79.14,4,0.05,21.91
+536,ORD-2023-00536,2023-02-27,2023-02-28,Standard Class,C-1121,Jamie Davis,Consumer,United States,Atlanta,Georgia,30301,South,P-16498,Office Supplies,Art,Marker Set,59.91,1,0.0,5.41
+537,ORD-2023-00537,2023-11-06,2023-11-12,Same Day,C-1376,Jamie Wilson,Consumer,United States,San Diego,California,92101,West,P-11966,Technology,Accessories,USB-C Hub,595.93,7,0.3,87.27
+538,ORD-2023-00538,2023-03-26,2023-03-27,First Class,C-1585,Sam Moore,Consumer,United States,Los Angeles,California,90001,West,P-11629,Office Supplies,Paper,Copy Paper,87.35,8,0.1,21.35
+539,ORD-2023-00539,2023-03-07,2023-03-13,Standard Class,C-1771,Cameron Anderson,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-11922,Technology,Accessories,Keyboard,628.51,1,0.15,133.02
+540,ORD-2024-00540,2024-09-05,2024-09-11,Standard Class,C-1518,Alex Johnson,Corporate,United States,Chicago,Illinois,60601,Central,P-15956,Furniture,Chairs,Mesh Task Chair,708.25,8,0.1,237.62
+541,ORD-2023-00541,2023-06-25,2023-06-29,First Class,C-1535,Cameron Taylor,Corporate,United States,Dallas,Texas,75201,Central,P-19931,Technology,Phones,Smartphone,3571.48,5,0.0,699.6
+542,ORD-2024-00542,2024-06-06,2024-06-08,First Class,C-1284,Drew Davis,Consumer,United States,Dallas,Texas,75201,Central,P-16914,Technology,Phones,Conference Phone,738.11,1,0.05,250.57
+543,ORD-2024-00543,2024-07-17,2024-07-20,First Class,C-1648,Morgan Johnson,Home Office,United States,Los Angeles,California,90001,West,P-13156,Office Supplies,Art,Drawing Paper,217.38,3,0.15,16.91
+544,ORD-2024-00544,2024-01-17,2024-01-22,Standard Class,C-1700,Jordan Anderson,Home Office,United States,Charlotte,North Carolina,28202,South,P-16664,Technology,Accessories,Keyboard,181.31,3,0.1,36.64
+545,ORD-2023-00545,2023-12-04,2023-12-10,Standard Class,C-1179,Jamie Johnson,Home Office,United States,Los Angeles,California,90001,West,P-15022,Furniture,Bookcases,Metal Bookcase,2291.69,5,0.05,618.33
+546,ORD-2024-00546,2024-05-16,2024-05-17,Same Day,C-1488,Taylor Miller,Home Office,United States,Jacksonville,Florida,32099,South,P-12090,Technology,Machines,Laminator,344.03,5,0.2,82.31
+547,ORD-2023-00547,2023-01-10,2023-01-16,Same Day,C-1723,Sam Davis,Corporate,United States,Phoenix,Arizona,85001,West,P-12999,Technology,Accessories,USB-C Hub,257.07,3,0.05,38.9
+548,ORD-2023-00548,2023-12-29,2024-01-02,First Class,C-1865,Casey Moore,Consumer,United States,San Diego,California,92101,West,P-11302,Technology,Machines,Document Scanner,4149.54,7,0.2,980.05
+549,ORD-2023-00549,2023-09-03,2023-09-04,Same Day,C-1509,Sam Brown,Home Office,United States,Los Angeles,California,90001,West,P-18722,Furniture,Chairs,Ergonomic Office Chair,2054.95,5,0.2,61.96
+550,ORD-2023-00550,2023-05-08,2023-05-12,Standard Class,C-1621,Drew Thomas,Corporate,United States,Charlotte,North Carolina,28202,South,P-12761,Furniture,Tables,Side Table,177.7,1,0.3,-3.1
+551,ORD-2024-00551,2024-06-20,2024-06-22,Standard Class,C-1297,Riley Davis,Corporate,United States,Columbus,Ohio,43004,East,P-17915,Furniture,Chairs,Wooden Dining Chair,520.67,3,0.2,142.74
+552,ORD-2023-00552,2023-09-29,2023-10-01,Standard Class,C-1630,Alex Miller,Corporate,United States,Phoenix,Arizona,85001,West,P-15382,Furniture,Furnishings,Desk Lamp,1051.74,5,0.3,-2.66
+553,ORD-2023-00553,2023-12-29,2023-12-30,Standard Class,C-1935,Taylor Moore,Corporate,United States,Phoenix,Arizona,85001,West,P-10113,Furniture,Bookcases,Corner Shelf,554.84,3,0.15,193.74
+554,ORD-2024-00554,2024-11-03,2024-11-06,Second Class,C-1143,Robin Taylor,Corporate,United States,Chicago,Illinois,60601,Central,P-17110,Furniture,Furnishings,Wall Clock,1202.66,6,0.1,341.25
+555,ORD-2024-00555,2024-01-03,2024-01-09,Standard Class,C-1431,Avery Wilson,Corporate,United States,New York City,New York,10001,East,P-19013,Furniture,Chairs,Ergonomic Office Chair,519.23,5,0.0,212.5
+556,ORD-2024-00556,2024-11-29,2024-12-05,Standard Class,C-1694,Robin Davis,Corporate,United States,San Diego,California,92101,West,P-17039,Furniture,Bookcases,Metal Bookcase,608.56,7,0.05,215.04
+557,ORD-2023-00557,2023-01-09,2023-01-13,Second Class,C-1682,Jordan Wilson,Corporate,United States,Jacksonville,Florida,32099,South,P-13250,Office Supplies,Storage,Desktop Drawer,202.45,8,0.0,49.84
+558,ORD-2024-00558,2024-12-24,2024-12-25,Second Class,C-1093,Alex Thomas,Consumer,United States,San Diego,California,92101,West,P-16231,Technology,Accessories,Wireless Mouse,795.58,3,0.05,276.15
+559,ORD-2024-00559,2024-06-21,2024-06-24,Same Day,C-1252,Casey Miller,Corporate,United States,San Antonio,Texas,78201,Central,P-10779,Technology,Accessories,Wireless Mouse,3037.11,6,0.15,872.88
+560,ORD-2023-00560,2023-02-11,2023-02-12,Standard Class,C-1099,Riley Wilson,Home Office,United States,Chicago,Illinois,60601,Central,P-10223,Furniture,Bookcases,Wood Bookcase,761.95,5,0.15,223.59
+561,ORD-2024-00561,2024-07-19,2024-07-21,Standard Class,C-1133,Jamie Johnson,Home Office,United States,Columbus,Ohio,43004,East,P-19860,Office Supplies,Storage,Storage Box,207.82,6,0.3,30.52
+562,ORD-2023-00562,2023-02-12,2023-02-17,Second Class,C-1044,Morgan Anderson,Consumer,United States,Los Angeles,California,90001,West,P-13140,Technology,Accessories,Wireless Mouse,2705.42,8,0.0,469.07
+563,ORD-2024-00563,2024-07-17,2024-07-23,Second Class,C-1613,Drew Smith,Corporate,United States,San Antonio,Texas,78201,Central,P-12112,Office Supplies,Storage,Desktop Drawer,461.06,8,0.3,69.04
+564,ORD-2023-00564,2023-02-16,2023-02-21,Same Day,C-1410,Jamie Anderson,Home Office,United States,Phoenix,Arizona,85001,West,P-14448,Furniture,Tables,Side Table,2306.32,7,0.15,713.37
+565,ORD-2023-00565,2023-07-08,2023-07-09,Standard Class,C-1175,Sam Wilson,Consumer,United States,Houston,Texas,77001,Central,P-10747,Furniture,Tables,Side Table,215.64,1,0.2,60.68
+566,ORD-2023-00566,2023-09-01,2023-09-04,First Class,C-1647,Jordan Smith,Home Office,United States,Dallas,Texas,75201,Central,P-16047,Furniture,Tables,Conference Table,1308.94,3,0.1,86.66
+567,ORD-2023-00567,2023-03-27,2023-04-02,First Class,C-1180,Riley Davis,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-10256,Technology,Machines,Laminator,2262.87,3,0.15,433.63
+568,ORD-2024-00568,2024-11-04,2024-11-09,Second Class,C-1456,Cameron Moore,Consumer,United States,Dallas,Texas,75201,Central,P-17109,Furniture,Furnishings,Decorative Vase,1265.84,5,0.3,362.99
+569,ORD-2023-00569,2023-06-01,2023-06-05,First Class,C-1166,Casey Smith,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-16458,Furniture,Furnishings,Desk Lamp,3458.25,8,0.05,315.05
+570,ORD-2024-00570,2024-09-14,2024-09-16,Standard Class,C-1386,Alex Thomas,Corporate,United States,Columbus,Ohio,43004,East,P-10339,Furniture,Tables,Office Desk,1791.09,7,0.05,297.92
+571,ORD-2023-00571,2023-01-14,2023-01-20,First Class,C-1873,Jordan Anderson,Home Office,United States,Los Angeles,California,90001,West,P-11392,Furniture,Tables,Office Desk,195.22,2,0.1,9.36
+572,ORD-2023-00572,2023-05-23,2023-05-27,Standard Class,C-1557,Alex Smith,Corporate,United States,Houston,Texas,77001,Central,P-11680,Technology,Copiers,Multifunction Copier,2293.72,5,0.1,688.2
+573,ORD-2024-00573,2024-03-01,2024-03-03,Same Day,C-1173,Robin Johnson,Consumer,United States,Dallas,Texas,75201,Central,P-13678,Furniture,Tables,Office Desk,793.81,4,0.15,44.21
+574,ORD-2023-00574,2023-10-16,2023-10-19,Second Class,C-1914,Robin Moore,Home Office,United States,Los Angeles,California,90001,West,P-14940,Furniture,Bookcases,Wood Bookcase,2977.36,6,0.0,713.48
+575,ORD-2023-00575,2023-10-21,2023-10-24,First Class,C-1151,Taylor Brown,Corporate,United States,Jacksonville,Florida,32099,South,P-17318,Furniture,Bookcases,Metal Bookcase,2443.61,6,0.1,920.27
+576,ORD-2024-00576,2024-05-04,2024-05-05,Same Day,C-1616,Jamie Taylor,Home Office,United States,Charlotte,North Carolina,28202,South,P-15463,Furniture,Furnishings,Decorative Vase,387.51,5,0.05,107.92
+577,ORD-2024-00577,2024-10-31,2024-11-02,Second Class,C-1719,Jamie Anderson,Consumer,United States,Chicago,Illinois,60601,Central,P-13853,Office Supplies,Art,Drawing Paper,318.67,8,0.2,72.83
+578,ORD-2023-00578,2023-01-03,2023-01-05,Same Day,C-1147,Taylor Wilson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16898,Furniture,Bookcases,Corner Shelf,3870.42,8,0.05,430.61
+579,ORD-2023-00579,2023-08-04,2023-08-06,Same Day,C-1857,Cameron Johnson,Home Office,United States,Houston,Texas,77001,Central,P-12591,Furniture,Tables,Office Desk,1051.97,3,0.15,400.85
+580,ORD-2023-00580,2023-05-31,2023-06-03,First Class,C-1481,Sam Anderson,Corporate,United States,New York City,New York,10001,East,P-15526,Furniture,Chairs,Ergonomic Office Chair,656.26,2,0.0,234.93
+581,ORD-2024-00581,2024-10-22,2024-10-28,First Class,C-1941,Jamie Taylor,Home Office,United States,San Diego,California,92101,West,P-18222,Furniture,Bookcases,Wood Bookcase,1466.39,3,0.0,364.95
+582,ORD-2024-00582,2024-12-27,2024-12-29,Standard Class,C-1836,Jamie Brown,Home Office,United States,Phoenix,Arizona,85001,West,P-17674,Office Supplies,Paper,Premium Notepad,137.27,2,0.2,35.68
+583,ORD-2023-00583,2023-11-17,2023-11-23,Standard Class,C-1245,Cameron Miller,Corporate,United States,San Diego,California,92101,West,P-12666,Technology,Copiers,Color Copier,634.48,3,0.0,243.1
+584,ORD-2023-00584,2023-04-20,2023-04-21,Same Day,C-1046,Alex Thomas,Consumer,United States,Dallas,Texas,75201,Central,P-15154,Furniture,Chairs,Wooden Dining Chair,444.44,4,0.2,147.19
+585,ORD-2023-00585,2023-11-13,2023-11-14,Standard Class,C-1514,Jamie Anderson,Consumer,United States,Los Angeles,California,90001,West,P-10388,Office Supplies,Storage,Desktop Drawer,239.07,4,0.1,40.09
+586,ORD-2024-00586,2024-01-27,2024-01-31,Second Class,C-1986,Morgan Brown,Home Office,United States,Jacksonville,Florida,32099,South,P-18459,Technology,Phones,Cordless Office Phone,1653.54,3,0.05,143.84
+587,ORD-2024-00587,2024-09-15,2024-09-21,Second Class,C-1213,Robin Moore,Home Office,United States,Charlotte,North Carolina,28202,South,P-19943,Technology,Machines,Document Scanner,2291.82,3,0.1,851.29
+588,ORD-2023-00588,2023-06-06,2023-06-11,Same Day,C-1321,Avery Johnson,Consumer,United States,Los Angeles,California,90001,West,P-14843,Technology,Copiers,Multifunction Copier,747.4,1,0.05,95.84
+589,ORD-2023-00589,2023-03-11,2023-03-14,Standard Class,C-1995,Avery Brown,Home Office,United States,Chicago,Illinois,60601,Central,P-17999,Technology,Machines,Document Scanner,531.08,2,0.0,137.6
+590,ORD-2024-00590,2024-01-08,2024-01-11,First Class,C-1898,Drew Taylor,Home Office,United States,New York City,New York,10001,East,P-10699,Office Supplies,Art,Drawing Paper,195.47,3,0.15,47.33
+591,ORD-2024-00591,2024-10-21,2024-10-22,Standard Class,C-1357,Jamie Taylor,Corporate,United States,Jacksonville,Florida,32099,South,P-17675,Technology,Accessories,USB-C Hub,171.25,1,0.05,47.6
+592,ORD-2024-00592,2024-07-01,2024-07-05,Same Day,C-1117,Avery Davis,Corporate,United States,Columbus,Ohio,43004,East,P-17447,Furniture,Chairs,Ergonomic Office Chair,732.07,2,0.15,179.22
+593,ORD-2024-00593,2024-07-12,2024-07-14,Second Class,C-1055,Jamie Taylor,Consumer,United States,New York City,New York,10001,East,P-10375,Office Supplies,Paper,Sticky Notes Pack,320.23,4,0.1,115.44
+594,ORD-2024-00594,2024-12-01,2024-12-05,Second Class,C-1685,Jamie Anderson,Corporate,United States,Seattle,Washington,98101,West,P-13015,Office Supplies,Storage,Storage Box,82.67,3,0.0,10.16
+595,ORD-2023-00595,2023-02-25,2023-02-26,First Class,C-1934,Sam Moore,Home Office,United States,Denver,Colorado,80201,West,P-19344,Office Supplies,Storage,Desktop Drawer,114.12,3,0.05,20.31
+596,ORD-2023-00596,2023-01-11,2023-01-16,Same Day,C-1956,Alex Brown,Consumer,United States,San Antonio,Texas,78201,Central,P-18182,Technology,Accessories,Wireless Mouse,1816.76,3,0.1,188.51
+597,ORD-2023-00597,2023-11-21,2023-11-22,Second Class,C-1430,Alex Davis,Home Office,United States,Denver,Colorado,80201,West,P-18947,Technology,Copiers,Color Copier,499.22,1,0.15,78.58
+598,ORD-2023-00598,2023-06-20,2023-06-25,Standard Class,C-1716,Casey Anderson,Corporate,United States,Seattle,Washington,98101,West,P-17471,Office Supplies,Paper,Premium Notepad,203.71,4,0.05,28.12
+599,ORD-2024-00599,2024-02-25,2024-02-28,First Class,C-1865,Jamie Moore,Home Office,United States,San Antonio,Texas,78201,Central,P-17167,Office Supplies,Art,Drawing Paper,260.75,6,0.0,60.51
+600,ORD-2023-00600,2023-10-18,2023-10-24,Same Day,C-1515,Drew Johnson,Home Office,United States,Columbus,Ohio,43004,East,P-10534,Technology,Phones,Smartphone,793.29,2,0.0,199.29
+601,ORD-2023-00601,2023-10-24,2023-10-28,Standard Class,C-1962,Jamie Moore,Corporate,United States,Columbus,Ohio,43004,East,P-13668,Furniture,Tables,Conference Table,949.99,7,0.0,86.46
+602,ORD-2023-00602,2023-10-18,2023-10-21,First Class,C-1343,Riley Anderson,Consumer,United States,Dallas,Texas,75201,Central,P-19374,Technology,Machines,Document Scanner,1957.29,7,0.3,721.49
+603,ORD-2023-00603,2023-09-05,2023-09-10,First Class,C-1529,Taylor Moore,Consumer,United States,San Antonio,Texas,78201,Central,P-17166,Office Supplies,Paper,Sticky Notes Pack,375.87,7,0.0,76.55
+604,ORD-2023-00604,2023-04-12,2023-04-18,Standard Class,C-1643,Alex Moore,Home Office,United States,Houston,Texas,77001,Central,P-12507,Furniture,Chairs,Mesh Task Chair,2484.71,7,0.3,672.34
+605,ORD-2024-00605,2024-09-24,2024-09-30,First Class,C-1198,Morgan Davis,Home Office,United States,New York City,New York,10001,East,P-14018,Technology,Phones,Conference Phone,3030.43,7,0.0,622.12
+606,ORD-2024-00606,2024-01-23,2024-01-26,Standard Class,C-1145,Cameron Johnson,Corporate,United States,Charlotte,North Carolina,28202,South,P-14292,Technology,Phones,Cordless Office Phone,1026.66,2,0.05,381.71
+607,ORD-2023-00607,2023-07-04,2023-07-05,Same Day,C-1911,Morgan Moore,Corporate,United States,Atlanta,Georgia,30301,South,P-17387,Furniture,Furnishings,Wall Clock,295.28,4,0.15,61.04
+608,ORD-2023-00608,2023-06-14,2023-06-16,First Class,C-1948,Taylor Anderson,Consumer,United States,Seattle,Washington,98101,West,P-13159,Office Supplies,Binders,Ring Binder Pack,89.46,1,0.0,18.9
+609,ORD-2023-00609,2023-01-31,2023-02-05,First Class,C-1493,Taylor Wilson,Consumer,United States,Jacksonville,Florida,32099,South,P-11506,Furniture,Tables,Office Desk,2986.59,6,0.0,1169.64
+610,ORD-2024-00610,2024-12-26,2024-12-31,Same Day,C-1105,Sam Wilson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-19626,Technology,Machines,Document Scanner,1428.42,8,0.15,442.99
+611,ORD-2023-00611,2023-06-19,2023-06-21,First Class,C-1382,Morgan Thomas,Home Office,United States,Phoenix,Arizona,85001,West,P-11052,Technology,Copiers,Color Copier,2159.2,8,0.15,752.09
+612,ORD-2023-00612,2023-06-21,2023-06-22,First Class,C-1439,Jordan Brown,Consumer,United States,San Diego,California,92101,West,P-15861,Technology,Machines,Laminator,5402.71,7,0.1,1165.31
+613,ORD-2023-00613,2023-03-16,2023-03-18,Standard Class,C-1394,Riley Davis,Corporate,United States,Houston,Texas,77001,Central,P-19859,Technology,Machines,Document Scanner,146.67,3,0.1,41.35
+614,ORD-2024-00614,2024-06-23,2024-06-25,Same Day,C-1510,Morgan Smith,Consumer,United States,Houston,Texas,77001,Central,P-14496,Furniture,Bookcases,Corner Shelf,791.56,2,0.2,213.36
+615,ORD-2023-00615,2023-05-03,2023-05-04,First Class,C-1134,Alex Taylor,Corporate,United States,San Antonio,Texas,78201,Central,P-10606,Office Supplies,Paper,Sticky Notes Pack,257.14,6,0.2,31.17
+616,ORD-2024-00616,2024-06-30,2024-07-05,Standard Class,C-1569,Riley Moore,Corporate,United States,Atlanta,Georgia,30301,South,P-18090,Furniture,Bookcases,Corner Shelf,277.0,1,0.0,87.99
+617,ORD-2023-00617,2023-02-18,2023-02-22,Second Class,C-1174,Riley Moore,Consumer,United States,Jacksonville,Florida,32099,South,P-13131,Office Supplies,Art,Sketch Pens,23.1,2,0.1,2.88
+618,ORD-2024-00618,2024-01-13,2024-01-18,Second Class,C-1947,Jamie Wilson,Consumer,United States,Charlotte,North Carolina,28202,South,P-19559,Furniture,Chairs,Wooden Dining Chair,59.72,1,0.0,11.11
+619,ORD-2023-00619,2023-05-03,2023-05-05,Same Day,C-1231,Casey Miller,Consumer,United States,San Diego,California,92101,West,P-14322,Office Supplies,Paper,Sticky Notes Pack,71.17,7,0.3,8.83
+620,ORD-2023-00620,2023-10-31,2023-11-06,Second Class,C-1479,Morgan Smith,Corporate,United States,Seattle,Washington,98101,West,P-13078,Furniture,Bookcases,Corner Shelf,1031.17,4,0.3,322.26
+621,ORD-2023-00621,2023-04-18,2023-04-21,Second Class,C-1798,Avery Thomas,Corporate,United States,San Diego,California,92101,West,P-13079,Furniture,Bookcases,Metal Bookcase,640.13,8,0.3,177.59
+622,ORD-2023-00622,2023-10-12,2023-10-16,Same Day,C-1677,Casey Smith,Home Office,United States,Los Angeles,California,90001,West,P-17416,Furniture,Bookcases,Corner Shelf,517.54,2,0.05,207.69
+623,ORD-2023-00623,2023-09-29,2023-09-30,Same Day,C-1749,Jordan Smith,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-13177,Technology,Phones,Cordless Office Phone,3187.19,7,0.05,1249.88
+624,ORD-2023-00624,2023-07-13,2023-07-17,First Class,C-1244,Alex Smith,Consumer,United States,Phoenix,Arizona,85001,West,P-18718,Furniture,Bookcases,Corner Shelf,1653.03,8,0.2,96.83
+625,ORD-2023-00625,2023-10-10,2023-10-12,First Class,C-1722,Morgan Miller,Home Office,United States,Los Angeles,California,90001,West,P-14718,Technology,Copiers,Color Copier,4454.73,7,0.0,1121.0
+626,ORD-2023-00626,2023-01-04,2023-01-05,Same Day,C-1438,Taylor Smith,Corporate,United States,Charlotte,North Carolina,28202,South,P-10341,Furniture,Furnishings,Decorative Vase,552.61,5,0.3,128.1
+627,ORD-2023-00627,2023-09-28,2023-09-29,Second Class,C-1537,Cameron Wilson,Home Office,United States,Chicago,Illinois,60601,Central,P-12741,Furniture,Chairs,Mesh Task Chair,1710.17,6,0.15,555.49
+628,ORD-2023-00628,2023-05-31,2023-06-01,First Class,C-1308,Avery Smith,Home Office,United States,Seattle,Washington,98101,West,P-15467,Furniture,Bookcases,Corner Shelf,1467.22,6,0.15,243.75
+629,ORD-2024-00629,2024-06-14,2024-06-20,Same Day,C-1031,Taylor Miller,Consumer,United States,Atlanta,Georgia,30301,South,P-19463,Technology,Copiers,Multifunction Copier,600.09,5,0.3,136.44
+630,ORD-2024-00630,2024-12-13,2024-12-17,Second Class,C-1271,Drew Taylor,Home Office,United States,Charlotte,North Carolina,28202,South,P-15715,Office Supplies,Paper,Sticky Notes Pack,69.33,2,0.05,21.55
+631,ORD-2023-00631,2023-12-06,2023-12-10,First Class,C-1295,Avery Thomas,Consumer,United States,Atlanta,Georgia,30301,South,P-10136,Technology,Copiers,Color Copier,1607.87,5,0.05,320.3
+632,ORD-2024-00632,2024-12-02,2024-12-04,Second Class,C-1289,Avery Smith,Home Office,United States,San Diego,California,92101,West,P-12022,Office Supplies,Paper,Sticky Notes Pack,71.94,5,0.2,25.71
+633,ORD-2024-00633,2024-05-15,2024-05-18,Standard Class,C-1730,Drew Brown,Corporate,United States,New York City,New York,10001,East,P-12337,Furniture,Furnishings,Wall Clock,164.49,1,0.0,21.04
+634,ORD-2023-00634,2023-07-21,2023-07-25,First Class,C-1611,Jordan Wilson,Corporate,United States,Charlotte,North Carolina,28202,South,P-12839,Technology,Phones,Cordless Office Phone,2956.05,4,0.0,601.27
+635,ORD-2024-00635,2024-03-22,2024-03-28,Second Class,C-1384,Robin Taylor,Corporate,United States,Jacksonville,Florida,32099,South,P-11573,Office Supplies,Paper,Sticky Notes Pack,186.01,4,0.1,67.16
+636,ORD-2024-00636,2024-06-23,2024-06-27,Standard Class,C-1773,Alex Moore,Consumer,United States,Chicago,Illinois,60601,Central,P-14954,Technology,Machines,Laminator,4421.89,6,0.15,885.5
+637,ORD-2023-00637,2023-09-06,2023-09-11,Standard Class,C-1086,Drew Taylor,Consumer,United States,Seattle,Washington,98101,West,P-14426,Technology,Machines,Laser Printer,1947.58,5,0.0,814.04
+638,ORD-2024-00638,2024-10-27,2024-10-28,Second Class,C-1575,Alex Davis,Home Office,United States,Denver,Colorado,80201,West,P-18115,Office Supplies,Binders,Presentation Binder,51.71,8,0.3,4.3
+639,ORD-2023-00639,2023-08-17,2023-08-23,Standard Class,C-1532,Alex Brown,Consumer,United States,Chicago,Illinois,60601,Central,P-14050,Technology,Accessories,Keyboard,1608.73,5,0.3,231.84
+640,ORD-2023-00640,2023-04-17,2023-04-21,Same Day,C-1879,Casey Thomas,Home Office,United States,Houston,Texas,77001,Central,P-12018,Furniture,Furnishings,Wall Clock,189.46,1,0.0,64.44
+641,ORD-2023-00641,2023-05-30,2023-06-05,Same Day,C-1376,Jordan Thomas,Home Office,United States,San Antonio,Texas,78201,Central,P-14508,Furniture,Tables,Office Desk,1134.03,4,0.05,279.62
+642,ORD-2024-00642,2024-01-31,2024-02-06,Same Day,C-1043,Robin Thomas,Corporate,United States,San Antonio,Texas,78201,Central,P-12282,Furniture,Furnishings,Wall Clock,328.54,7,0.05,133.37
+643,ORD-2024-00643,2024-04-14,2024-04-17,First Class,C-1470,Robin Thomas,Home Office,United States,San Diego,California,92101,West,P-12294,Furniture,Tables,Conference Table,1799.33,4,0.1,621.44
+644,ORD-2024-00644,2024-11-05,2024-11-08,First Class,C-1132,Robin Anderson,Home Office,United States,Phoenix,Arizona,85001,West,P-15309,Office Supplies,Binders,Lever Arch File,381.5,8,0.15,52.45
+645,ORD-2024-00645,2024-08-17,2024-08-20,Second Class,C-1790,Avery Miller,Home Office,United States,Jacksonville,Florida,32099,South,P-13876,Technology,Copiers,Multifunction Copier,127.54,1,0.0,48.96
+646,ORD-2023-00646,2023-06-28,2023-07-04,Second Class,C-1328,Robin Smith,Consumer,United States,Los Angeles,California,90001,West,P-17364,Office Supplies,Art,Marker Set,5.77,1,0.2,1.29
+647,ORD-2023-00647,2023-05-17,2023-05-23,Standard Class,C-1644,Morgan Johnson,Home Office,United States,San Antonio,Texas,78201,Central,P-11576,Technology,Accessories,Wireless Mouse,922.33,5,0.15,283.31
+648,ORD-2023-00648,2023-02-04,2023-02-06,Same Day,C-1512,Morgan Thomas,Corporate,United States,Houston,Texas,77001,Central,P-15840,Furniture,Bookcases,Metal Bookcase,234.78,2,0.1,40.92
+649,ORD-2024-00649,2024-07-26,2024-07-28,First Class,C-1023,Alex Thomas,Consumer,United States,Jacksonville,Florida,32099,South,P-14749,Furniture,Furnishings,Wall Clock,2296.79,7,0.0,885.85
+650,ORD-2023-00650,2023-09-15,2023-09-19,Standard Class,C-1559,Jamie Thomas,Home Office,United States,Atlanta,Georgia,30301,South,P-11816,Technology,Machines,Laser Printer,2091.1,3,0.1,158.26
+651,ORD-2024-00651,2024-04-27,2024-04-30,Standard Class,C-1241,Sam Miller,Corporate,United States,Jacksonville,Florida,32099,South,P-11194,Technology,Phones,Smartphone,3564.13,6,0.15,1172.31
+652,ORD-2024-00652,2024-07-31,2024-08-05,Standard Class,C-1036,Casey Smith,Corporate,United States,Seattle,Washington,98101,West,P-18316,Technology,Phones,Cordless Office Phone,193.64,2,0.15,32.5
+653,ORD-2024-00653,2024-10-27,2024-10-30,Same Day,C-1053,Jamie Smith,Corporate,United States,Houston,Texas,77001,Central,P-16180,Office Supplies,Art,Sketch Pens,25.07,4,0.0,8.86
+654,ORD-2023-00654,2023-05-09,2023-05-13,Second Class,C-1237,Jamie Smith,Consumer,United States,Charlotte,North Carolina,28202,South,P-19643,Technology,Copiers,Compact Copier,2655.2,3,0.0,783.23
+655,ORD-2023-00655,2023-08-21,2023-08-25,First Class,C-1132,Robin Davis,Home Office,United States,New York City,New York,10001,East,P-16517,Technology,Phones,Smartphone,797.63,4,0.0,323.15
+656,ORD-2024-00656,2024-11-04,2024-11-05,First Class,C-1798,Avery Wilson,Home Office,United States,San Diego,California,92101,West,P-14795,Technology,Phones,Smartphone,2961.91,5,0.2,102.75
+657,ORD-2024-00657,2024-10-31,2024-11-02,Second Class,C-1312,Taylor Anderson,Home Office,United States,Denver,Colorado,80201,West,P-19059,Technology,Machines,Document Scanner,1715.46,2,0.0,436.91
+658,ORD-2023-00658,2023-05-06,2023-05-09,Same Day,C-1307,Casey Wilson,Consumer,United States,Houston,Texas,77001,Central,P-10978,Technology,Accessories,Wireless Mouse,2407.59,4,0.3,710.11
+659,ORD-2024-00659,2024-09-16,2024-09-20,First Class,C-1959,Casey Smith,Consumer,United States,Phoenix,Arizona,85001,West,P-19973,Office Supplies,Binders,Presentation Binder,129.07,7,0.15,33.0
+660,ORD-2023-00660,2023-12-11,2023-12-14,Same Day,C-1975,Alex Johnson,Home Office,United States,Seattle,Washington,98101,West,P-14709,Technology,Accessories,Wireless Mouse,1724.33,6,0.3,111.81
+661,ORD-2024-00661,2024-07-01,2024-07-05,Second Class,C-1789,Casey Johnson,Home Office,United States,Denver,Colorado,80201,West,P-14846,Office Supplies,Storage,File Organizer,496.95,7,0.15,177.84
+662,ORD-2024-00662,2024-08-07,2024-08-11,First Class,C-1867,Robin Miller,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-17271,Furniture,Bookcases,Metal Bookcase,574.05,5,0.3,202.97
+663,ORD-2023-00663,2023-01-18,2023-01-22,First Class,C-1976,Cameron Anderson,Consumer,United States,San Diego,California,92101,West,P-17216,Furniture,Furnishings,Desk Lamp,1853.53,6,0.15,377.69
+664,ORD-2023-00664,2023-09-22,2023-09-25,Same Day,C-1593,Taylor Anderson,Corporate,United States,Chicago,Illinois,60601,Central,P-10687,Office Supplies,Art,Marker Set,220.99,4,0.3,53.51
+665,ORD-2023-00665,2023-08-22,2023-08-23,Same Day,C-1115,Jordan Johnson,Home Office,United States,Dallas,Texas,75201,Central,P-11268,Technology,Machines,Document Scanner,354.95,1,0.3,124.28
+666,ORD-2023-00666,2023-07-28,2023-07-31,First Class,C-1481,Riley Moore,Corporate,United States,Houston,Texas,77001,Central,P-10510,Technology,Machines,Laminator,1171.33,7,0.0,361.91
+667,ORD-2024-00667,2024-01-13,2024-01-14,Second Class,C-1387,Cameron Miller,Home Office,United States,Chicago,Illinois,60601,Central,P-10534,Office Supplies,Paper,Sticky Notes Pack,73.49,1,0.0,11.35
+668,ORD-2023-00668,2023-06-03,2023-06-07,Same Day,C-1675,Drew Smith,Home Office,United States,Columbus,Ohio,43004,East,P-18525,Technology,Phones,Smartphone,1643.97,4,0.2,339.54
+669,ORD-2023-00669,2023-11-21,2023-11-24,Same Day,C-1750,Sam Davis,Corporate,United States,San Diego,California,92101,West,P-15929,Furniture,Bookcases,Wood Bookcase,2544.98,6,0.05,740.45
+670,ORD-2023-00670,2023-12-27,2024-01-01,Same Day,C-1690,Drew Davis,Home Office,United States,Los Angeles,California,90001,West,P-12263,Technology,Phones,Cordless Office Phone,1545.26,8,0.2,76.44
+671,ORD-2023-00671,2023-09-24,2023-09-27,Standard Class,C-1170,Taylor Taylor,Consumer,United States,Jacksonville,Florida,32099,South,P-16858,Office Supplies,Storage,File Organizer,150.55,2,0.15,22.48
+672,ORD-2024-00672,2024-07-21,2024-07-27,First Class,C-1130,Jamie Moore,Corporate,United States,Phoenix,Arizona,85001,West,P-19124,Office Supplies,Binders,Ring Binder Pack,15.6,1,0.15,3.15
+673,ORD-2024-00673,2024-12-30,2025-01-02,First Class,C-1775,Avery Moore,Corporate,United States,Houston,Texas,77001,Central,P-12205,Furniture,Bookcases,Metal Bookcase,81.62,2,0.3,15.87
+674,ORD-2023-00674,2023-07-07,2023-07-13,First Class,C-1967,Sam Thomas,Consumer,United States,Charlotte,North Carolina,28202,South,P-13805,Technology,Phones,Smartphone,346.21,1,0.2,96.48
+675,ORD-2024-00675,2024-05-20,2024-05-23,Same Day,C-1531,Sam Davis,Corporate,United States,Phoenix,Arizona,85001,West,P-19423,Furniture,Furnishings,Wall Clock,1015.25,6,0.15,91.04
+676,ORD-2024-00676,2024-09-22,2024-09-25,Standard Class,C-1946,Casey Thomas,Consumer,United States,Atlanta,Georgia,30301,South,P-14565,Furniture,Bookcases,Metal Bookcase,549.72,3,0.0,199.24
+677,ORD-2023-00677,2023-04-09,2023-04-11,Same Day,C-1749,Casey Thomas,Corporate,United States,Chicago,Illinois,60601,Central,P-18534,Technology,Accessories,Wireless Mouse,370.04,1,0.2,34.97
+678,ORD-2024-00678,2024-04-09,2024-04-12,Second Class,C-1744,Riley Johnson,Consumer,United States,Chicago,Illinois,60601,Central,P-15359,Furniture,Chairs,Wooden Dining Chair,1014.32,7,0.15,152.28
+679,ORD-2024-00679,2024-06-03,2024-06-06,Second Class,C-1861,Drew Miller,Home Office,United States,Chicago,Illinois,60601,Central,P-10583,Office Supplies,Art,Drawing Paper,113.03,2,0.3,31.85
+680,ORD-2024-00680,2024-10-04,2024-10-05,Second Class,C-1650,Casey Brown,Consumer,United States,Columbus,Ohio,43004,East,P-18459,Furniture,Tables,Side Table,2538.8,7,0.05,318.49
+681,ORD-2023-00681,2023-08-08,2023-08-09,Same Day,C-1543,Robin Miller,Home Office,United States,Denver,Colorado,80201,West,P-12950,Office Supplies,Binders,Presentation Binder,111.89,4,0.3,22.31
+682,ORD-2023-00682,2023-11-04,2023-11-06,Same Day,C-1333,Casey Moore,Consumer,United States,Atlanta,Georgia,30301,South,P-16960,Office Supplies,Art,Sketch Pens,254.03,7,0.2,76.24
+683,ORD-2023-00683,2023-06-30,2023-07-04,Standard Class,C-1297,Robin Davis,Corporate,United States,Los Angeles,California,90001,West,P-18314,Office Supplies,Binders,Presentation Binder,391.35,7,0.3,12.96
+684,ORD-2024-00684,2024-02-23,2024-02-24,First Class,C-1651,Sam Davis,Consumer,United States,Houston,Texas,77001,Central,P-15054,Technology,Machines,Document Scanner,1967.94,6,0.15,158.83
+685,ORD-2024-00685,2024-02-24,2024-02-26,Same Day,C-1092,Sam Smith,Home Office,United States,San Diego,California,92101,West,P-15460,Technology,Accessories,USB-C Hub,1588.14,4,0.3,459.59
+686,ORD-2023-00686,2023-12-28,2024-01-02,First Class,C-1339,Casey Brown,Corporate,United States,Atlanta,Georgia,30301,South,P-13532,Furniture,Chairs,Mesh Task Chair,1118.77,4,0.1,280.14
+687,ORD-2023-00687,2023-09-12,2023-09-13,Standard Class,C-1278,Sam Davis,Home Office,United States,Dallas,Texas,75201,Central,P-12025,Furniture,Chairs,Mesh Task Chair,383.9,2,0.2,108.03
+688,ORD-2024-00688,2024-01-22,2024-01-28,Second Class,C-1097,Sam Anderson,Home Office,United States,Denver,Colorado,80201,West,P-19636,Office Supplies,Paper,Sticky Notes Pack,236.94,5,0.0,40.49
+689,ORD-2024-00689,2024-02-05,2024-02-07,Same Day,C-1298,Cameron Taylor,Corporate,United States,Seattle,Washington,98101,West,P-11524,Technology,Machines,Document Scanner,2449.24,7,0.2,730.51
+690,ORD-2024-00690,2024-02-21,2024-02-26,Second Class,C-1591,Jordan Taylor,Consumer,United States,Houston,Texas,77001,Central,P-16510,Office Supplies,Art,Sketch Pens,158.93,4,0.15,39.66
+691,ORD-2023-00691,2023-08-26,2023-08-30,Second Class,C-1085,Morgan Taylor,Consumer,United States,Seattle,Washington,98101,West,P-16605,Office Supplies,Art,Drawing Paper,22.91,2,0.3,6.93
+692,ORD-2024-00692,2024-04-29,2024-05-04,Standard Class,C-1274,Cameron Moore,Home Office,United States,Jacksonville,Florida,32099,South,P-13427,Technology,Accessories,Wireless Mouse,5460.09,8,0.1,2039.19
+693,ORD-2024-00693,2024-07-29,2024-08-02,Standard Class,C-1384,Jordan Moore,Consumer,United States,Seattle,Washington,98101,West,P-10223,Technology,Copiers,Color Copier,1869.7,4,0.1,248.39
+694,ORD-2024-00694,2024-06-16,2024-06-22,Same Day,C-1408,Sam Anderson,Consumer,United States,Chicago,Illinois,60601,Central,P-14861,Furniture,Tables,Office Desk,440.94,8,0.0,64.79
+695,ORD-2024-00695,2024-03-21,2024-03-24,First Class,C-1483,Cameron Miller,Corporate,United States,Los Angeles,California,90001,West,P-13450,Technology,Machines,Laminator,897.04,6,0.2,227.29
+696,ORD-2023-00696,2023-12-05,2023-12-11,Second Class,C-1710,Sam Davis,Consumer,United States,Atlanta,Georgia,30301,South,P-18810,Technology,Accessories,Wireless Mouse,3578.18,8,0.0,294.39
+697,ORD-2023-00697,2023-12-05,2023-12-06,Same Day,C-1598,Casey Wilson,Home Office,United States,San Diego,California,92101,West,P-15009,Furniture,Furnishings,Decorative Vase,646.45,3,0.0,133.3
+698,ORD-2024-00698,2024-10-01,2024-10-05,First Class,C-1589,Cameron Moore,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-19908,Office Supplies,Paper,Copy Paper,84.24,3,0.0,32.45
+699,ORD-2024-00699,2024-09-22,2024-09-28,Standard Class,C-1917,Alex Miller,Consumer,United States,Phoenix,Arizona,85001,West,P-12244,Office Supplies,Paper,Copy Paper,11.26,1,0.05,4.08
+700,ORD-2024-00700,2024-03-26,2024-03-30,First Class,C-1543,Riley Wilson,Consumer,United States,Dallas,Texas,75201,Central,P-19918,Technology,Copiers,Color Copier,1524.9,5,0.2,133.32
+701,ORD-2023-00701,2023-08-08,2023-08-10,Second Class,C-1025,Jamie Miller,Corporate,United States,Denver,Colorado,80201,West,P-17636,Technology,Machines,Laminator,1834.89,3,0.15,261.81
+702,ORD-2024-00702,2024-11-17,2024-11-20,First Class,C-1336,Morgan Smith,Consumer,United States,Seattle,Washington,98101,West,P-16043,Technology,Copiers,Multifunction Copier,3046.74,4,0.15,973.32
+703,ORD-2023-00703,2023-09-17,2023-09-22,Same Day,C-1622,Cameron Smith,Home Office,United States,Atlanta,Georgia,30301,South,P-17446,Furniture,Bookcases,Wood Bookcase,985.42,5,0.3,234.84
+704,ORD-2023-00704,2023-06-27,2023-07-01,Standard Class,C-1057,Jordan Moore,Corporate,United States,San Diego,California,92101,West,P-11021,Technology,Phones,Smartphone,3889.93,6,0.0,1399.8
+705,ORD-2023-00705,2023-04-10,2023-04-15,Standard Class,C-1963,Cameron Miller,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16605,Office Supplies,Paper,Sticky Notes Pack,69.25,1,0.1,9.5
+706,ORD-2024-00706,2024-11-14,2024-11-20,Standard Class,C-1318,Jamie Brown,Corporate,United States,San Antonio,Texas,78201,Central,P-19184,Furniture,Chairs,Ergonomic Office Chair,361.87,3,0.3,40.09
+707,ORD-2023-00707,2023-05-01,2023-05-04,Standard Class,C-1222,Alex Brown,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-16136,Office Supplies,Binders,Lever Arch File,94.31,8,0.0,33.66
+708,ORD-2023-00708,2023-03-25,2023-03-31,First Class,C-1423,Taylor Thomas,Consumer,United States,San Diego,California,92101,West,P-13084,Furniture,Bookcases,Corner Shelf,1187.91,4,0.3,155.97
+709,ORD-2023-00709,2023-07-24,2023-07-26,Standard Class,C-1972,Robin Brown,Home Office,United States,Phoenix,Arizona,85001,West,P-16318,Office Supplies,Storage,Storage Box,248.71,8,0.1,32.11
+710,ORD-2024-00710,2024-07-04,2024-07-09,First Class,C-1223,Drew Davis,Corporate,United States,Chicago,Illinois,60601,Central,P-14273,Furniture,Furnishings,Wall Clock,1003.31,5,0.05,158.15
+711,ORD-2023-00711,2023-04-29,2023-05-04,First Class,C-1890,Sam Johnson,Consumer,United States,New York City,New York,10001,East,P-12600,Technology,Accessories,Keyboard,938.69,3,0.15,190.71
+712,ORD-2024-00712,2024-05-01,2024-05-04,Same Day,C-1748,Cameron Thomas,Corporate,United States,San Antonio,Texas,78201,Central,P-17759,Office Supplies,Binders,Ring Binder Pack,275.52,6,0.1,65.89
+713,ORD-2023-00713,2023-09-07,2023-09-10,Same Day,C-1436,Drew Johnson,Corporate,United States,Denver,Colorado,80201,West,P-19461,Technology,Machines,Laminator,4462.52,6,0.15,297.23
+714,ORD-2024-00714,2024-08-30,2024-08-31,First Class,C-1469,Casey Brown,Corporate,United States,San Antonio,Texas,78201,Central,P-12708,Furniture,Tables,Conference Table,1351.05,4,0.2,7.71
+715,ORD-2023-00715,2023-01-01,2023-01-07,First Class,C-1005,Robin Anderson,Corporate,United States,San Diego,California,92101,West,P-12610,Furniture,Tables,Office Desk,343.77,5,0.1,127.46
+716,ORD-2023-00716,2023-04-13,2023-04-17,Second Class,C-1409,Taylor Miller,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-14639,Technology,Copiers,Compact Copier,2205.99,4,0.15,310.01
+717,ORD-2024-00717,2024-11-21,2024-11-27,First Class,C-1348,Morgan Miller,Home Office,United States,Denver,Colorado,80201,West,P-10026,Office Supplies,Art,Drawing Paper,121.82,2,0.1,38.17
+718,ORD-2024-00718,2024-09-05,2024-09-09,First Class,C-1396,Taylor Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-17875,Furniture,Tables,Office Desk,439.19,8,0.05,123.53
+719,ORD-2023-00719,2023-09-25,2023-09-29,First Class,C-1131,Alex Brown,Home Office,United States,New York City,New York,10001,East,P-18306,Furniture,Tables,Conference Table,765.35,2,0.15,123.05
+720,ORD-2024-00720,2024-12-03,2024-12-07,First Class,C-1799,Avery Anderson,Corporate,United States,San Antonio,Texas,78201,Central,P-15489,Furniture,Furnishings,Decorative Vase,2571.89,7,0.15,405.61
+721,ORD-2024-00721,2024-07-01,2024-07-04,Same Day,C-1445,Drew Thomas,Consumer,United States,Denver,Colorado,80201,West,P-17614,Furniture,Tables,Conference Table,373.4,7,0.3,45.69
+722,ORD-2023-00722,2023-02-10,2023-02-11,Second Class,C-1300,Drew Wilson,Corporate,United States,Phoenix,Arizona,85001,West,P-16833,Office Supplies,Art,Sketch Pens,20.56,1,0.2,4.97
+723,ORD-2024-00723,2024-04-02,2024-04-05,Same Day,C-1441,Taylor Brown,Corporate,United States,New York City,New York,10001,East,P-15658,Office Supplies,Binders,Lever Arch File,89.44,2,0.1,29.67
+724,ORD-2024-00724,2024-12-06,2024-12-11,Standard Class,C-1345,Jamie Anderson,Home Office,United States,San Diego,California,92101,West,P-14947,Furniture,Furnishings,Desk Lamp,408.58,2,0.1,66.3
+725,ORD-2024-00725,2024-02-15,2024-02-16,Standard Class,C-1383,Drew Davis,Home Office,United States,San Antonio,Texas,78201,Central,P-17748,Furniture,Bookcases,Corner Shelf,904.5,2,0.15,31.12
+726,ORD-2024-00726,2024-03-23,2024-03-26,First Class,C-1273,Jamie Brown,Corporate,United States,Houston,Texas,77001,Central,P-19815,Technology,Accessories,Keyboard,230.88,1,0.2,88.61
+727,ORD-2024-00727,2024-10-12,2024-10-15,First Class,C-1554,Cameron Moore,Corporate,United States,Seattle,Washington,98101,West,P-17792,Furniture,Tables,Office Desk,141.52,1,0.3,8.64
+728,ORD-2024-00728,2024-07-25,2024-07-26,Same Day,C-1033,Jamie Wilson,Home Office,United States,Atlanta,Georgia,30301,South,P-19360,Office Supplies,Storage,Desktop Drawer,395.12,6,0.15,85.0
+729,ORD-2024-00729,2024-10-08,2024-10-12,Second Class,C-1639,Alex Brown,Corporate,United States,Los Angeles,California,90001,West,P-19255,Technology,Machines,Laser Printer,824.62,4,0.3,174.79
+730,ORD-2024-00730,2024-03-01,2024-03-02,First Class,C-1182,Jordan Thomas,Consumer,United States,San Antonio,Texas,78201,Central,P-16571,Office Supplies,Art,Marker Set,314.79,7,0.2,110.73
+731,ORD-2024-00731,2024-02-23,2024-02-26,Same Day,C-1230,Robin Miller,Corporate,United States,Dallas,Texas,75201,Central,P-18107,Furniture,Furnishings,Decorative Vase,1943.13,5,0.1,299.85
+732,ORD-2024-00732,2024-04-20,2024-04-23,Same Day,C-1997,Jordan Moore,Corporate,United States,Seattle,Washington,98101,West,P-16722,Office Supplies,Paper,Copy Paper,474.82,7,0.1,77.39
+733,ORD-2024-00733,2024-10-13,2024-10-14,Standard Class,C-1974,Robin Taylor,Corporate,United States,Houston,Texas,77001,Central,P-10372,Technology,Accessories,Wireless Mouse,103.24,2,0.2,18.69
+734,ORD-2024-00734,2024-09-07,2024-09-13,Standard Class,C-1915,Taylor Wilson,Consumer,United States,Charlotte,North Carolina,28202,South,P-13391,Office Supplies,Paper,Copy Paper,176.98,8,0.1,28.43
+735,ORD-2024-00735,2024-04-17,2024-04-21,Same Day,C-1739,Taylor Davis,Consumer,United States,Jacksonville,Florida,32099,South,P-10112,Furniture,Furnishings,Desk Lamp,746.16,3,0.15,182.11
+736,ORD-2023-00736,2023-02-03,2023-02-09,Standard Class,C-1449,Cameron Anderson,Corporate,United States,Charlotte,North Carolina,28202,South,P-10979,Technology,Copiers,Compact Copier,1817.81,8,0.15,282.15
+737,ORD-2024-00737,2024-02-12,2024-02-18,First Class,C-1422,Jordan Brown,Home Office,United States,Phoenix,Arizona,85001,West,P-15567,Furniture,Bookcases,Metal Bookcase,2995.56,8,0.15,350.06
+738,ORD-2023-00738,2023-09-06,2023-09-10,Same Day,C-1338,Riley Wilson,Corporate,United States,Chicago,Illinois,60601,Central,P-14225,Furniture,Bookcases,Wood Bookcase,1647.51,6,0.3,90.06
+739,ORD-2023-00739,2023-10-09,2023-10-14,First Class,C-1486,Taylor Thomas,Home Office,United States,Jacksonville,Florida,32099,South,P-17206,Furniture,Tables,Office Desk,744.13,5,0.0,238.86
+740,ORD-2023-00740,2023-10-29,2023-10-31,First Class,C-1738,Alex Wilson,Home Office,United States,Columbus,Ohio,43004,East,P-18467,Technology,Accessories,Wireless Mouse,3283.28,5,0.15,653.09
+741,ORD-2024-00741,2024-05-03,2024-05-08,Same Day,C-1179,Taylor Anderson,Corporate,United States,San Antonio,Texas,78201,Central,P-16223,Furniture,Bookcases,Corner Shelf,1137.83,3,0.2,81.69
+742,ORD-2024-00742,2024-11-15,2024-11-16,Standard Class,C-1860,Avery Taylor,Home Office,United States,New York City,New York,10001,East,P-18587,Office Supplies,Paper,Premium Notepad,214.1,4,0.05,79.41
+743,ORD-2023-00743,2023-08-22,2023-08-28,Standard Class,C-1993,Sam Anderson,Consumer,United States,Atlanta,Georgia,30301,South,P-17317,Furniture,Bookcases,Corner Shelf,303.96,1,0.15,79.7
+744,ORD-2024-00744,2024-06-19,2024-06-21,First Class,C-1093,Cameron Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-13113,Furniture,Bookcases,Corner Shelf,1086.14,3,0.3,138.44
+745,ORD-2023-00745,2023-03-07,2023-03-09,Standard Class,C-1201,Alex Miller,Corporate,United States,Charlotte,North Carolina,28202,South,P-11907,Technology,Machines,Laser Printer,1721.69,4,0.05,630.41
+746,ORD-2023-00746,2023-03-27,2023-03-31,Same Day,C-1000,Avery Davis,Corporate,United States,San Diego,California,92101,West,P-16671,Furniture,Chairs,Mesh Task Chair,914.96,4,0.2,90.95
+747,ORD-2023-00747,2023-10-05,2023-10-09,First Class,C-1640,Robin Anderson,Corporate,United States,Jacksonville,Florida,32099,South,P-11826,Technology,Accessories,Keyboard,1733.7,8,0.2,338.38
+748,ORD-2023-00748,2023-07-06,2023-07-10,Second Class,C-1198,Avery Miller,Consumer,United States,Seattle,Washington,98101,West,P-13797,Furniture,Bookcases,Corner Shelf,809.28,8,0.15,204.62
+749,ORD-2023-00749,2023-11-11,2023-11-16,Second Class,C-1872,Morgan Moore,Consumer,United States,Houston,Texas,77001,Central,P-19996,Office Supplies,Storage,Storage Box,670.16,8,0.0,128.37
+750,ORD-2023-00750,2023-06-10,2023-06-13,First Class,C-1744,Taylor Wilson,Corporate,United States,Columbus,Ohio,43004,East,P-15166,Technology,Copiers,Compact Copier,2197.87,7,0.3,147.26
+751,ORD-2023-00751,2023-11-12,2023-11-16,Second Class,C-1213,Casey Smith,Home Office,United States,San Diego,California,92101,West,P-14193,Technology,Copiers,Color Copier,507.58,1,0.15,169.25
+752,ORD-2024-00752,2024-01-18,2024-01-19,Second Class,C-1164,Jordan Johnson,Corporate,United States,Phoenix,Arizona,85001,West,P-17859,Office Supplies,Art,Sketch Pens,101.53,6,0.2,17.16
+753,ORD-2024-00753,2024-08-30,2024-09-03,First Class,C-1448,Casey Anderson,Corporate,United States,Charlotte,North Carolina,28202,South,P-11819,Furniture,Furnishings,Decorative Vase,1362.48,8,0.05,503.19
+754,ORD-2023-00754,2023-05-18,2023-05-24,First Class,C-1570,Riley Thomas,Home Office,United States,San Diego,California,92101,West,P-14774,Furniture,Bookcases,Corner Shelf,3225.81,7,0.05,697.76
+755,ORD-2023-00755,2023-01-23,2023-01-25,First Class,C-1618,Robin Wilson,Home Office,United States,Charlotte,North Carolina,28202,South,P-10379,Furniture,Bookcases,Metal Bookcase,2747.14,8,0.3,544.92
+756,ORD-2023-00756,2023-05-03,2023-05-09,First Class,C-1809,Alex Anderson,Home Office,United States,Chicago,Illinois,60601,Central,P-18061,Office Supplies,Art,Sketch Pens,73.48,8,0.0,21.53
+757,ORD-2024-00757,2024-08-11,2024-08-14,Same Day,C-1624,Jordan Thomas,Home Office,United States,Phoenix,Arizona,85001,West,P-13127,Technology,Phones,Conference Phone,225.67,2,0.2,70.02
+758,ORD-2023-00758,2023-03-16,2023-03-22,Standard Class,C-1411,Sam Moore,Home Office,United States,Seattle,Washington,98101,West,P-14813,Office Supplies,Storage,Desktop Drawer,181.53,8,0.3,26.64
+759,ORD-2024-00759,2024-09-30,2024-10-04,First Class,C-1914,Robin Davis,Home Office,United States,New York City,New York,10001,East,P-19451,Furniture,Chairs,Ergonomic Office Chair,573.77,6,0.15,66.56
+760,ORD-2023-00760,2023-07-13,2023-07-15,First Class,C-1950,Jordan Miller,Consumer,United States,Chicago,Illinois,60601,Central,P-13421,Furniture,Bookcases,Wood Bookcase,619.42,2,0.0,233.34
+761,ORD-2023-00761,2023-11-07,2023-11-09,Second Class,C-1389,Alex Taylor,Consumer,United States,Houston,Texas,77001,Central,P-17320,Office Supplies,Storage,File Organizer,286.12,4,0.1,95.84
+762,ORD-2024-00762,2024-02-13,2024-02-15,Same Day,C-1758,Morgan Johnson,Home Office,United States,San Diego,California,92101,West,P-15871,Furniture,Furnishings,Decorative Vase,1068.32,2,0.0,261.09
+763,ORD-2023-00763,2023-11-21,2023-11-25,First Class,C-1369,Jamie Johnson,Corporate,United States,Charlotte,North Carolina,28202,South,P-11069,Furniture,Tables,Office Desk,849.0,6,0.15,305.94
+764,ORD-2024-00764,2024-10-29,2024-11-01,Standard Class,C-1131,Morgan Brown,Home Office,United States,San Antonio,Texas,78201,Central,P-12551,Furniture,Chairs,Mesh Task Chair,256.82,7,0.15,25.05
+765,ORD-2024-00765,2024-12-12,2024-12-16,Second Class,C-1373,Drew Brown,Consumer,United States,Chicago,Illinois,60601,Central,P-12660,Furniture,Chairs,Mesh Task Chair,1051.09,4,0.3,334.62
+766,ORD-2024-00766,2024-05-24,2024-05-26,Same Day,C-1047,Sam Brown,Home Office,United States,New York City,New York,10001,East,P-16177,Office Supplies,Art,Drawing Paper,34.83,6,0.1,13.37
+767,ORD-2024-00767,2024-09-04,2024-09-10,Same Day,C-1137,Avery Moore,Home Office,United States,Seattle,Washington,98101,West,P-10011,Technology,Accessories,Wireless Mouse,808.0,2,0.0,321.14
+768,ORD-2024-00768,2024-05-02,2024-05-06,Second Class,C-1824,Taylor Davis,Consumer,United States,Phoenix,Arizona,85001,West,P-13695,Office Supplies,Paper,Premium Notepad,58.99,6,0.2,4.57
+769,ORD-2023-00769,2023-03-26,2023-04-01,First Class,C-1778,Robin Thomas,Consumer,United States,Columbus,Ohio,43004,East,P-15373,Furniture,Furnishings,Wall Clock,287.86,2,0.05,82.39
+770,ORD-2024-00770,2024-01-19,2024-01-25,Same Day,C-1330,Morgan Brown,Consumer,United States,San Antonio,Texas,78201,Central,P-19373,Furniture,Chairs,Mesh Task Chair,292.67,7,0.3,98.87
+771,ORD-2024-00771,2024-05-10,2024-05-13,Second Class,C-1261,Riley Miller,Corporate,United States,San Diego,California,92101,West,P-17984,Furniture,Furnishings,Wall Clock,1206.92,4,0.15,325.49
+772,ORD-2024-00772,2024-07-16,2024-07-20,Same Day,C-1849,Jordan Davis,Consumer,United States,Seattle,Washington,98101,West,P-11970,Technology,Phones,Conference Phone,1966.42,6,0.2,694.79
+773,ORD-2024-00773,2024-12-30,2025-01-02,Second Class,C-1860,Drew Davis,Home Office,United States,Dallas,Texas,75201,Central,P-13634,Furniture,Bookcases,Metal Bookcase,2175.65,8,0.15,141.51
+774,ORD-2023-00774,2023-01-18,2023-01-20,First Class,C-1162,Drew Brown,Consumer,United States,Seattle,Washington,98101,West,P-12713,Technology,Machines,Laminator,1750.13,3,0.2,456.03
+775,ORD-2024-00775,2024-10-11,2024-10-16,Same Day,C-1329,Jamie Taylor,Consumer,United States,Columbus,Ohio,43004,East,P-14915,Furniture,Tables,Side Table,1186.27,7,0.05,354.01
+776,ORD-2023-00776,2023-03-18,2023-03-21,Second Class,C-1661,Morgan Moore,Corporate,United States,New York City,New York,10001,East,P-16406,Technology,Machines,Laser Printer,912.39,2,0.0,333.49
+777,ORD-2023-00777,2023-07-18,2023-07-20,First Class,C-1778,Avery Brown,Corporate,United States,Jacksonville,Florida,32099,South,P-10176,Office Supplies,Binders,Ring Binder Pack,69.44,5,0.05,6.34
+778,ORD-2023-00778,2023-05-01,2023-05-06,First Class,C-1972,Jordan Miller,Consumer,United States,Columbus,Ohio,43004,East,P-16250,Office Supplies,Binders,Lever Arch File,225.71,8,0.05,34.86
+779,ORD-2023-00779,2023-09-19,2023-09-20,First Class,C-1247,Sam Thomas,Home Office,United States,Denver,Colorado,80201,West,P-18102,Technology,Copiers,Color Copier,1456.31,3,0.3,440.98
+780,ORD-2024-00780,2024-12-19,2024-12-23,First Class,C-1085,Robin Wilson,Consumer,United States,Denver,Colorado,80201,West,P-11656,Office Supplies,Binders,Lever Arch File,120.58,2,0.1,21.8
+781,ORD-2024-00781,2024-05-12,2024-05-14,Same Day,C-1043,Cameron Moore,Home Office,United States,Charlotte,North Carolina,28202,South,P-11766,Technology,Copiers,Multifunction Copier,3682.12,7,0.3,590.72
+782,ORD-2024-00782,2024-10-20,2024-10-21,Same Day,C-1872,Alex Miller,Corporate,United States,Jacksonville,Florida,32099,South,P-19393,Technology,Phones,Smartphone,2020.51,4,0.1,217.54
+783,ORD-2024-00783,2024-06-19,2024-06-20,First Class,C-1367,Alex Taylor,Home Office,United States,Denver,Colorado,80201,West,P-15636,Office Supplies,Art,Drawing Paper,5.77,1,0.05,2.11
+784,ORD-2023-00784,2023-09-12,2023-09-15,Same Day,C-1771,Drew Miller,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-12818,Office Supplies,Binders,Presentation Binder,149.14,8,0.3,35.48
+785,ORD-2024-00785,2024-05-26,2024-05-27,Same Day,C-1207,Avery Brown,Corporate,United States,Denver,Colorado,80201,West,P-17953,Office Supplies,Storage,Storage Box,45.76,4,0.1,8.31
+786,ORD-2023-00786,2023-12-12,2023-12-16,Second Class,C-1407,Drew Anderson,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-11244,Office Supplies,Paper,Copy Paper,324.23,6,0.0,58.98
+787,ORD-2023-00787,2023-04-06,2023-04-07,Standard Class,C-1331,Sam Wilson,Consumer,United States,Houston,Texas,77001,Central,P-17250,Technology,Copiers,Color Copier,333.36,3,0.3,56.77
+788,ORD-2023-00788,2023-02-11,2023-02-13,Second Class,C-1012,Robin Davis,Corporate,United States,Denver,Colorado,80201,West,P-13992,Technology,Accessories,USB-C Hub,4428.45,5,0.0,1490.53
+789,ORD-2024-00789,2024-09-18,2024-09-22,First Class,C-1822,Jamie Wilson,Corporate,United States,New York City,New York,10001,East,P-17066,Office Supplies,Art,Drawing Paper,165.23,4,0.15,26.76
+790,ORD-2024-00790,2024-01-09,2024-01-11,First Class,C-1107,Drew Taylor,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-13732,Office Supplies,Storage,File Organizer,239.81,3,0.1,53.35
+791,ORD-2023-00791,2023-12-23,2023-12-29,Same Day,C-1572,Taylor Smith,Home Office,United States,Charlotte,North Carolina,28202,South,P-10942,Technology,Accessories,Keyboard,1677.52,5,0.2,326.3
+792,ORD-2023-00792,2023-12-22,2023-12-26,Same Day,C-1721,Cameron Taylor,Consumer,United States,Atlanta,Georgia,30301,South,P-16492,Technology,Accessories,Wireless Mouse,1562.82,6,0.0,180.01
+793,ORD-2024-00793,2024-11-08,2024-11-12,Standard Class,C-1994,Cameron Miller,Home Office,United States,Houston,Texas,77001,Central,P-10867,Office Supplies,Storage,Desktop Drawer,152.59,4,0.2,10.81
+794,ORD-2024-00794,2024-01-02,2024-01-07,Standard Class,C-1664,Taylor Brown,Corporate,United States,Charlotte,North Carolina,28202,South,P-11957,Furniture,Chairs,Mesh Task Chair,396.9,2,0.2,5.05
+795,ORD-2023-00795,2023-04-02,2023-04-03,Same Day,C-1092,Jamie Wilson,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-14268,Office Supplies,Art,Sketch Pens,376.64,7,0.3,100.02
+796,ORD-2023-00796,2023-07-25,2023-07-27,Second Class,C-1001,Riley Johnson,Home Office,United States,San Antonio,Texas,78201,Central,P-10206,Office Supplies,Binders,Presentation Binder,46.04,8,0.0,3.96
+797,ORD-2023-00797,2023-12-01,2023-12-05,Second Class,C-1614,Riley Johnson,Corporate,United States,New York City,New York,10001,East,P-19404,Office Supplies,Binders,Lever Arch File,121.26,6,0.0,43.43
+798,ORD-2024-00798,2024-03-27,2024-04-02,Standard Class,C-1357,Casey Wilson,Home Office,United States,Chicago,Illinois,60601,Central,P-12955,Furniture,Tables,Conference Table,43.98,1,0.2,1.04
+799,ORD-2024-00799,2024-06-14,2024-06-16,Standard Class,C-1346,Avery Johnson,Consumer,United States,Jacksonville,Florida,32099,South,P-15991,Furniture,Furnishings,Desk Lamp,1221.12,3,0.2,227.7
+800,ORD-2023-00800,2023-09-03,2023-09-07,Standard Class,C-1679,Cameron Johnson,Home Office,United States,Chicago,Illinois,60601,Central,P-15251,Furniture,Furnishings,Desk Lamp,3042.33,6,0.0,336.83
+801,ORD-2024-00801,2024-06-23,2024-06-28,Standard Class,C-1502,Jamie Moore,Consumer,United States,Atlanta,Georgia,30301,South,P-18048,Technology,Copiers,Compact Copier,771.57,4,0.1,57.12
+802,ORD-2023-00802,2023-11-26,2023-12-01,Second Class,C-1656,Casey Thomas,Corporate,United States,Los Angeles,California,90001,West,P-10785,Office Supplies,Art,Sketch Pens,461.56,8,0.1,167.41
+803,ORD-2023-00803,2023-01-29,2023-01-30,First Class,C-1697,Taylor Anderson,Home Office,United States,Dallas,Texas,75201,Central,P-10732,Office Supplies,Art,Marker Set,359.92,6,0.2,40.39
+804,ORD-2023-00804,2023-08-08,2023-08-09,Standard Class,C-1946,Jamie Davis,Corporate,United States,Atlanta,Georgia,30301,South,P-10077,Office Supplies,Paper,Copy Paper,279.56,6,0.0,59.15
+805,ORD-2023-00805,2023-09-04,2023-09-10,First Class,C-1209,Casey Moore,Home Office,United States,Atlanta,Georgia,30301,South,P-14466,Office Supplies,Paper,Premium Notepad,138.85,4,0.1,25.64
+806,ORD-2024-00806,2024-12-07,2024-12-08,Second Class,C-1678,Sam Taylor,Home Office,United States,San Antonio,Texas,78201,Central,P-13653,Office Supplies,Art,Sketch Pens,218.44,5,0.05,42.61
+807,ORD-2024-00807,2024-10-14,2024-10-15,First Class,C-1549,Sam Moore,Corporate,United States,Los Angeles,California,90001,West,P-14664,Furniture,Tables,Conference Table,591.9,2,0.05,45.98
+808,ORD-2024-00808,2024-08-06,2024-08-09,Second Class,C-1038,Jordan Johnson,Corporate,United States,Denver,Colorado,80201,West,P-13022,Furniture,Chairs,Wooden Dining Chair,1282.78,4,0.0,104.56
+809,ORD-2024-00809,2024-12-11,2024-12-12,First Class,C-1044,Morgan Davis,Home Office,United States,Los Angeles,California,90001,West,P-10232,Furniture,Furnishings,Decorative Vase,2117.77,6,0.15,324.4
+810,ORD-2023-00810,2023-12-16,2023-12-19,First Class,C-1673,Robin Davis,Home Office,United States,Chicago,Illinois,60601,Central,P-17190,Furniture,Bookcases,Metal Bookcase,179.37,4,0.3,34.88
+811,ORD-2024-00811,2024-03-27,2024-03-28,Second Class,C-1741,Alex Thomas,Corporate,United States,New York City,New York,10001,East,P-16068,Furniture,Bookcases,Corner Shelf,902.79,3,0.05,346.48
+812,ORD-2023-00812,2023-05-27,2023-05-28,Standard Class,C-1020,Robin Smith,Home Office,United States,New York City,New York,10001,East,P-17805,Technology,Accessories,Wireless Mouse,4915.64,7,0.0,1864.61
+813,ORD-2024-00813,2024-08-08,2024-08-14,Same Day,C-1941,Robin Taylor,Consumer,United States,Atlanta,Georgia,30301,South,P-17441,Office Supplies,Storage,Storage Box,145.42,7,0.15,39.05
+814,ORD-2024-00814,2024-01-04,2024-01-06,Same Day,C-1420,Taylor Smith,Home Office,United States,Dallas,Texas,75201,Central,P-18871,Furniture,Bookcases,Corner Shelf,1401.37,3,0.15,498.32
+815,ORD-2023-00815,2023-08-21,2023-08-25,Same Day,C-1136,Riley Miller,Home Office,United States,Denver,Colorado,80201,West,P-18682,Furniture,Bookcases,Wood Bookcase,2915.89,7,0.15,165.79
+816,ORD-2023-00816,2023-09-09,2023-09-11,First Class,C-1218,Jamie Miller,Corporate,United States,Houston,Texas,77001,Central,P-12315,Technology,Accessories,USB-C Hub,2281.45,4,0.3,281.51
+817,ORD-2023-00817,2023-04-22,2023-04-27,Same Day,C-1024,Jamie Brown,Home Office,United States,San Diego,California,92101,West,P-13382,Technology,Copiers,Color Copier,5641.2,7,0.0,1104.09
+818,ORD-2024-00818,2024-08-04,2024-08-10,Same Day,C-1323,Sam Brown,Home Office,United States,San Antonio,Texas,78201,Central,P-18693,Furniture,Bookcases,Corner Shelf,508.13,3,0.3,102.11
+819,ORD-2024-00819,2024-10-05,2024-10-06,Second Class,C-1980,Riley Davis,Consumer,United States,Charlotte,North Carolina,28202,South,P-15039,Technology,Phones,Smartphone,180.21,2,0.0,23.45
+820,ORD-2023-00820,2023-03-09,2023-03-12,Same Day,C-1121,Taylor Brown,Home Office,United States,Denver,Colorado,80201,West,P-16712,Technology,Machines,Laminator,2069.04,8,0.15,256.18
+821,ORD-2024-00821,2024-07-29,2024-08-03,Second Class,C-1901,Jordan Smith,Corporate,United States,Chicago,Illinois,60601,Central,P-17746,Technology,Copiers,Compact Copier,496.73,5,0.3,-13.36
+822,ORD-2024-00822,2024-05-03,2024-05-05,Standard Class,C-1181,Jordan Miller,Consumer,United States,San Antonio,Texas,78201,Central,P-14916,Furniture,Bookcases,Metal Bookcase,1263.28,3,0.15,209.45
+823,ORD-2024-00823,2024-02-08,2024-02-10,Same Day,C-1173,Alex Thomas,Corporate,United States,Columbus,Ohio,43004,East,P-14140,Furniture,Tables,Side Table,2167.43,6,0.1,383.78
+824,ORD-2024-00824,2024-06-09,2024-06-12,Same Day,C-1675,Alex Wilson,Consumer,United States,Houston,Texas,77001,Central,P-15454,Technology,Phones,Cordless Office Phone,1750.89,6,0.05,446.1
+825,ORD-2023-00825,2023-02-02,2023-02-04,First Class,C-1375,Sam Moore,Home Office,United States,Dallas,Texas,75201,Central,P-16955,Technology,Phones,Conference Phone,332.92,1,0.1,124.6
+826,ORD-2024-00826,2024-12-25,2024-12-28,Standard Class,C-1023,Robin Miller,Consumer,United States,San Antonio,Texas,78201,Central,P-11753,Furniture,Bookcases,Corner Shelf,537.38,5,0.2,107.48
+827,ORD-2023-00827,2023-03-18,2023-03-20,Second Class,C-1596,Cameron Johnson,Home Office,United States,Houston,Texas,77001,Central,P-17549,Office Supplies,Binders,Ring Binder Pack,19.32,4,0.0,2.81
+828,ORD-2023-00828,2023-12-05,2023-12-11,Second Class,C-1051,Jamie Davis,Home Office,United States,Columbus,Ohio,43004,East,P-11301,Furniture,Chairs,Ergonomic Office Chair,1447.15,3,0.05,244.84
+829,ORD-2023-00829,2023-11-25,2023-12-01,Second Class,C-1519,Alex Taylor,Consumer,United States,San Antonio,Texas,78201,Central,P-11303,Technology,Accessories,Keyboard,571.44,4,0.3,126.32
+830,ORD-2023-00830,2023-07-22,2023-07-25,First Class,C-1615,Jamie Thomas,Corporate,United States,Chicago,Illinois,60601,Central,P-18301,Furniture,Tables,Side Table,598.16,2,0.3,65.17
+831,ORD-2023-00831,2023-10-20,2023-10-22,Same Day,C-1352,Alex Johnson,Home Office,United States,Columbus,Ohio,43004,East,P-10989,Office Supplies,Storage,Desktop Drawer,257.88,4,0.2,75.56
+832,ORD-2024-00832,2024-03-16,2024-03-17,First Class,C-1744,Jordan Thomas,Corporate,United States,Jacksonville,Florida,32099,South,P-17385,Technology,Copiers,Multifunction Copier,637.32,2,0.1,98.59
+833,ORD-2024-00833,2024-05-06,2024-05-09,First Class,C-1945,Avery Taylor,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-17596,Office Supplies,Storage,Desktop Drawer,97.75,6,0.2,35.27
+834,ORD-2024-00834,2024-04-20,2024-04-24,First Class,C-1014,Taylor Moore,Corporate,United States,Denver,Colorado,80201,West,P-12830,Furniture,Tables,Side Table,3118.17,7,0.15,715.98
+835,ORD-2024-00835,2024-08-30,2024-09-01,Second Class,C-1194,Drew Wilson,Corporate,United States,Chicago,Illinois,60601,Central,P-19942,Furniture,Chairs,Ergonomic Office Chair,667.58,7,0.15,170.7
+836,ORD-2024-00836,2024-05-26,2024-05-30,Same Day,C-1822,Morgan Anderson,Consumer,United States,Charlotte,North Carolina,28202,South,P-16821,Office Supplies,Paper,Premium Notepad,8.78,1,0.1,2.09
+837,ORD-2023-00837,2023-01-14,2023-01-17,First Class,C-1578,Riley Brown,Corporate,United States,San Diego,California,92101,West,P-11034,Technology,Accessories,Keyboard,1950.35,5,0.3,339.57
+838,ORD-2024-00838,2024-04-02,2024-04-05,First Class,C-1591,Casey Anderson,Corporate,United States,New York City,New York,10001,East,P-13184,Office Supplies,Paper,Copy Paper,331.72,6,0.3,-7.78
+839,ORD-2023-00839,2023-05-11,2023-05-14,First Class,C-1083,Taylor Thomas,Home Office,United States,Atlanta,Georgia,30301,South,P-18043,Technology,Accessories,USB-C Hub,234.02,4,0.05,56.07
+840,ORD-2024-00840,2024-09-09,2024-09-15,Standard Class,C-1335,Morgan Davis,Corporate,United States,San Diego,California,92101,West,P-17906,Office Supplies,Binders,Presentation Binder,184.56,7,0.05,23.2
+841,ORD-2023-00841,2023-05-30,2023-06-02,First Class,C-1254,Morgan Anderson,Corporate,United States,Dallas,Texas,75201,Central,P-16930,Office Supplies,Art,Sketch Pens,233.63,4,0.3,66.15
+842,ORD-2023-00842,2023-01-12,2023-01-15,Same Day,C-1568,Taylor Taylor,Consumer,United States,Charlotte,North Carolina,28202,South,P-19729,Office Supplies,Paper,Copy Paper,296.91,5,0.0,87.49
+843,ORD-2023-00843,2023-11-18,2023-11-19,Same Day,C-1377,Alex Miller,Consumer,United States,San Diego,California,92101,West,P-15165,Office Supplies,Art,Sketch Pens,79.77,4,0.3,22.21
+844,ORD-2024-00844,2024-01-20,2024-01-25,Standard Class,C-1740,Cameron Smith,Home Office,United States,Denver,Colorado,80201,West,P-12160,Furniture,Furnishings,Decorative Vase,646.01,6,0.15,109.28
+845,ORD-2023-00845,2023-03-07,2023-03-08,Same Day,C-1558,Jordan Taylor,Consumer,United States,San Diego,California,92101,West,P-18596,Furniture,Tables,Office Desk,327.67,3,0.3,75.92
+846,ORD-2024-00846,2024-10-19,2024-10-23,Standard Class,C-1053,Robin Anderson,Home Office,United States,San Antonio,Texas,78201,Central,P-13694,Technology,Accessories,USB-C Hub,1566.11,2,0.05,504.53
+847,ORD-2023-00847,2023-02-13,2023-02-14,Standard Class,C-1685,Casey Taylor,Home Office,United States,San Diego,California,92101,West,P-16798,Furniture,Tables,Office Desk,478.85,3,0.2,110.0
+848,ORD-2023-00848,2023-03-11,2023-03-12,Second Class,C-1155,Taylor Moore,Home Office,United States,Dallas,Texas,75201,Central,P-10120,Furniture,Chairs,Ergonomic Office Chair,921.93,4,0.2,59.56
+849,ORD-2024-00849,2024-10-04,2024-10-10,Standard Class,C-1666,Casey Moore,Corporate,United States,Atlanta,Georgia,30301,South,P-17399,Technology,Machines,Document Scanner,3311.12,6,0.2,990.56
+850,ORD-2024-00850,2024-04-01,2024-04-06,Second Class,C-1907,Cameron Wilson,Home Office,United States,New York City,New York,10001,East,P-14970,Technology,Copiers,Multifunction Copier,2040.32,3,0.0,250.47
+851,ORD-2024-00851,2024-04-19,2024-04-20,First Class,C-1468,Avery Moore,Corporate,United States,Philadelphia,Pennsylvania,19103,East,P-19860,Technology,Accessories,USB-C Hub,1092.7,5,0.05,379.87
+852,ORD-2023-00852,2023-06-19,2023-06-23,First Class,C-1455,Casey Smith,Corporate,United States,Seattle,Washington,98101,West,P-19307,Office Supplies,Storage,Storage Box,320.24,4,0.0,67.07
+853,ORD-2023-00853,2023-04-10,2023-04-11,First Class,C-1145,Alex Johnson,Corporate,United States,Chicago,Illinois,60601,Central,P-17486,Office Supplies,Paper,Sticky Notes Pack,122.61,4,0.15,20.49
+854,ORD-2023-00854,2023-07-29,2023-07-30,Standard Class,C-1719,Casey Wilson,Home Office,United States,Atlanta,Georgia,30301,South,P-17859,Technology,Phones,Cordless Office Phone,1302.7,3,0.0,154.51
+855,ORD-2024-00855,2024-12-09,2024-12-11,First Class,C-1726,Alex Johnson,Corporate,United States,Los Angeles,California,90001,West,P-17850,Furniture,Chairs,Wooden Dining Chair,378.97,7,0.0,136.62
+856,ORD-2023-00856,2023-10-01,2023-10-02,Same Day,C-1810,Jamie Anderson,Consumer,United States,Houston,Texas,77001,Central,P-10774,Technology,Machines,Laser Printer,1682.54,4,0.3,8.9
+857,ORD-2024-00857,2024-01-08,2024-01-09,Same Day,C-1178,Sam Miller,Home Office,United States,Phoenix,Arizona,85001,West,P-16582,Technology,Machines,Document Scanner,2319.6,8,0.2,469.61
+858,ORD-2024-00858,2024-04-23,2024-04-26,Same Day,C-1461,Riley Miller,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-12691,Office Supplies,Paper,Sticky Notes Pack,195.93,8,0.3,18.1
+859,ORD-2023-00859,2023-02-13,2023-02-16,Standard Class,C-1843,Morgan Moore,Corporate,United States,Atlanta,Georgia,30301,South,P-11833,Technology,Accessories,USB-C Hub,3708.91,6,0.2,506.41
+860,ORD-2024-00860,2024-07-11,2024-07-12,Standard Class,C-1333,Riley Taylor,Home Office,United States,Dallas,Texas,75201,Central,P-16116,Technology,Phones,Conference Phone,167.24,1,0.1,51.52
+861,ORD-2024-00861,2024-02-09,2024-02-14,Standard Class,C-1914,Sam Davis,Home Office,United States,Dallas,Texas,75201,Central,P-11766,Technology,Copiers,Multifunction Copier,571.18,6,0.3,71.17
+862,ORD-2023-00862,2023-05-28,2023-05-29,Standard Class,C-1212,Alex Wilson,Consumer,United States,San Diego,California,92101,West,P-11168,Technology,Machines,Laser Printer,803.77,7,0.1,106.3
+863,ORD-2023-00863,2023-09-17,2023-09-21,Standard Class,C-1695,Cameron Taylor,Corporate,United States,Los Angeles,California,90001,West,P-10516,Furniture,Furnishings,Wall Clock,2760.64,7,0.0,963.82
+864,ORD-2023-00864,2023-11-24,2023-11-27,Standard Class,C-1389,Robin Taylor,Consumer,United States,San Diego,California,92101,West,P-17986,Furniture,Bookcases,Corner Shelf,2874.72,8,0.15,457.5
+865,ORD-2023-00865,2023-03-30,2023-04-03,Standard Class,C-1330,Cameron Taylor,Corporate,United States,Seattle,Washington,98101,West,P-19054,Office Supplies,Binders,Ring Binder Pack,163.22,4,0.3,36.79
+866,ORD-2024-00866,2024-12-21,2024-12-25,Same Day,C-1281,Drew Brown,Home Office,United States,Seattle,Washington,98101,West,P-19257,Furniture,Furnishings,Desk Lamp,70.78,1,0.3,1.79
+867,ORD-2024-00867,2024-07-02,2024-07-08,Same Day,C-1112,Cameron Miller,Home Office,United States,San Antonio,Texas,78201,Central,P-12536,Technology,Phones,Cordless Office Phone,603.72,2,0.3,57.72
+868,ORD-2023-00868,2023-03-20,2023-03-22,First Class,C-1886,Taylor Davis,Home Office,United States,Denver,Colorado,80201,West,P-19561,Office Supplies,Art,Marker Set,62.38,1,0.15,8.74
+869,ORD-2024-00869,2024-05-20,2024-05-22,Same Day,C-1021,Avery Miller,Home Office,United States,Denver,Colorado,80201,West,P-18604,Technology,Copiers,Compact Copier,1763.74,2,0.0,377.85
+870,ORD-2024-00870,2024-12-11,2024-12-14,Same Day,C-1410,Robin Miller,Home Office,United States,Atlanta,Georgia,30301,South,P-13985,Technology,Phones,Cordless Office Phone,3248.23,8,0.0,1292.28
+871,ORD-2023-00871,2023-05-21,2023-05-22,Same Day,C-1118,Robin Brown,Home Office,United States,Atlanta,Georgia,30301,South,P-10651,Furniture,Tables,Office Desk,286.03,3,0.3,43.0
+872,ORD-2023-00872,2023-07-27,2023-07-29,First Class,C-1901,Drew Smith,Consumer,United States,Houston,Texas,77001,Central,P-15235,Office Supplies,Paper,Sticky Notes Pack,335.14,7,0.0,80.99
+873,ORD-2023-00873,2023-09-07,2023-09-11,Second Class,C-1878,Jordan Brown,Home Office,United States,Atlanta,Georgia,30301,South,P-12382,Furniture,Tables,Side Table,1914.53,8,0.15,308.66
+874,ORD-2023-00874,2023-03-11,2023-03-15,Same Day,C-1043,Jamie Smith,Corporate,United States,Denver,Colorado,80201,West,P-16465,Technology,Phones,Conference Phone,1652.74,3,0.05,135.07
+875,ORD-2023-00875,2023-07-17,2023-07-23,Second Class,C-1247,Drew Moore,Home Office,United States,New York City,New York,10001,East,P-18540,Technology,Machines,Document Scanner,5253.88,8,0.2,896.09
+876,ORD-2024-00876,2024-05-24,2024-05-25,Same Day,C-1665,Jamie Wilson,Corporate,United States,Phoenix,Arizona,85001,West,P-14972,Office Supplies,Binders,Presentation Binder,129.09,2,0.2,20.15
+877,ORD-2024-00877,2024-07-02,2024-07-07,Second Class,C-1480,Cameron Thomas,Corporate,United States,Denver,Colorado,80201,West,P-11490,Office Supplies,Storage,Desktop Drawer,518.14,8,0.15,92.6
+878,ORD-2024-00878,2024-05-16,2024-05-19,Second Class,C-1356,Morgan Thomas,Corporate,United States,Charlotte,North Carolina,28202,South,P-13143,Technology,Phones,Cordless Office Phone,1079.12,5,0.1,90.14
+879,ORD-2023-00879,2023-12-10,2023-12-15,Second Class,C-1703,Sam Wilson,Home Office,United States,Denver,Colorado,80201,West,P-15922,Technology,Copiers,Color Copier,2807.63,5,0.2,245.56
+880,ORD-2024-00880,2024-07-09,2024-07-14,Same Day,C-1383,Riley Brown,Consumer,United States,Charlotte,North Carolina,28202,South,P-16416,Office Supplies,Paper,Premium Notepad,238.05,3,0.0,83.33
+881,ORD-2023-00881,2023-10-05,2023-10-10,First Class,C-1950,Jordan Davis,Corporate,United States,San Diego,California,92101,West,P-17450,Office Supplies,Storage,File Organizer,58.8,5,0.2,10.89
+882,ORD-2024-00882,2024-07-17,2024-07-22,Second Class,C-1185,Riley Johnson,Consumer,United States,Atlanta,Georgia,30301,South,P-15920,Office Supplies,Art,Marker Set,290.09,5,0.0,111.18
+883,ORD-2023-00883,2023-02-25,2023-02-26,Standard Class,C-1114,Cameron Smith,Corporate,United States,Seattle,Washington,98101,West,P-14541,Furniture,Bookcases,Wood Bookcase,2083.79,5,0.05,687.11
+884,ORD-2024-00884,2024-03-16,2024-03-18,Second Class,C-1554,Taylor Moore,Home Office,United States,Phoenix,Arizona,85001,West,P-10285,Furniture,Tables,Side Table,868.32,5,0.2,128.54
+885,ORD-2023-00885,2023-04-04,2023-04-09,Standard Class,C-1003,Morgan Wilson,Consumer,United States,Chicago,Illinois,60601,Central,P-15054,Technology,Machines,Document Scanner,503.86,2,0.0,107.19
+886,ORD-2024-00886,2024-08-16,2024-08-21,Standard Class,C-1554,Cameron Moore,Corporate,United States,San Antonio,Texas,78201,Central,P-13360,Office Supplies,Art,Marker Set,156.54,4,0.0,57.74
+887,ORD-2024-00887,2024-11-20,2024-11-24,Same Day,C-1172,Jordan Thomas,Corporate,United States,Atlanta,Georgia,30301,South,P-13393,Office Supplies,Storage,Desktop Drawer,31.76,1,0.15,10.4
+888,ORD-2023-00888,2023-11-18,2023-11-21,Same Day,C-1730,Robin Johnson,Consumer,United States,Houston,Texas,77001,Central,P-16371,Office Supplies,Storage,File Organizer,377.55,5,0.05,64.84
+889,ORD-2023-00889,2023-12-20,2023-12-23,Second Class,C-1172,Casey Taylor,Consumer,United States,Jacksonville,Florida,32099,South,P-19592,Office Supplies,Binders,Presentation Binder,198.33,7,0.3,48.26
+890,ORD-2024-00890,2024-06-13,2024-06-18,First Class,C-1081,Drew Smith,Home Office,United States,Columbus,Ohio,43004,East,P-14180,Technology,Accessories,Wireless Mouse,4092.32,7,0.1,1368.81
+891,ORD-2023-00891,2023-06-02,2023-06-05,First Class,C-1561,Cameron Brown,Corporate,United States,San Diego,California,92101,West,P-16934,Furniture,Furnishings,Wall Clock,700.74,3,0.05,75.48
+892,ORD-2023-00892,2023-06-21,2023-06-23,Second Class,C-1156,Drew Miller,Home Office,United States,Atlanta,Georgia,30301,South,P-13060,Furniture,Tables,Side Table,866.02,2,0.0,206.51
+893,ORD-2023-00893,2023-01-09,2023-01-12,First Class,C-1587,Taylor Davis,Corporate,United States,Houston,Texas,77001,Central,P-17576,Furniture,Bookcases,Corner Shelf,235.86,1,0.2,87.89
+894,ORD-2024-00894,2024-04-10,2024-04-12,Same Day,C-1693,Avery Anderson,Corporate,United States,Houston,Texas,77001,Central,P-19016,Technology,Phones,Conference Phone,388.92,4,0.05,111.49
+895,ORD-2024-00895,2024-02-18,2024-02-23,First Class,C-1862,Morgan Johnson,Corporate,United States,Dallas,Texas,75201,Central,P-11892,Office Supplies,Storage,Storage Box,246.08,7,0.1,52.15
+896,ORD-2024-00896,2024-02-27,2024-03-02,Second Class,C-1664,Avery Thomas,Corporate,United States,Jacksonville,Florida,32099,South,P-16493,Office Supplies,Storage,Desktop Drawer,61.67,1,0.1,7.41
+897,ORD-2023-00897,2023-05-26,2023-05-27,Second Class,C-1918,Alex Davis,Home Office,United States,Houston,Texas,77001,Central,P-11659,Furniture,Furnishings,Wall Clock,1871.15,8,0.15,422.22
+898,ORD-2024-00898,2024-01-19,2024-01-20,First Class,C-1339,Avery Johnson,Consumer,United States,Phoenix,Arizona,85001,West,P-15084,Office Supplies,Art,Sketch Pens,241.57,7,0.0,62.27
+899,ORD-2024-00899,2024-06-02,2024-06-04,First Class,C-1636,Cameron Taylor,Corporate,United States,Atlanta,Georgia,30301,South,P-14668,Furniture,Chairs,Ergonomic Office Chair,238.56,5,0.0,98.24
+900,ORD-2023-00900,2023-02-22,2023-02-27,Same Day,C-1338,Jordan Brown,Home Office,United States,Philadelphia,Pennsylvania,19103,East,P-17206,Technology,Phones,Cordless Office Phone,4836.9,8,0.15,616.8
+901,ORD-2024-00901,2024-10-12,2024-10-15,Second Class,C-1427,Morgan Moore,Consumer,United States,Charlotte,North Carolina,28202,South,P-16994,Furniture,Tables,Office Desk,372.32,2,0.2,85.73
+902,ORD-2024-00902,2024-08-04,2024-08-07,Standard Class,C-1081,Robin Taylor,Home Office,United States,Dallas,Texas,75201,Central,P-17530,Furniture,Chairs,Ergonomic Office Chair,515.21,3,0.0,134.35
+903,ORD-2023-00903,2023-12-17,2023-12-22,First Class,C-1825,Drew Brown,Home Office,United States,Seattle,Washington,98101,West,P-14018,Technology,Machines,Document Scanner,2965.18,5,0.2,714.76
+904,ORD-2023-00904,2023-01-23,2023-01-27,Second Class,C-1568,Casey Johnson,Consumer,United States,Houston,Texas,77001,Central,P-13587,Office Supplies,Storage,Desktop Drawer,379.32,5,0.15,61.35
+905,ORD-2023-00905,2023-09-12,2023-09-16,First Class,C-1948,Avery Johnson,Consumer,United States,Atlanta,Georgia,30301,South,P-17137,Furniture,Chairs,Mesh Task Chair,2128.74,6,0.15,785.27
+906,ORD-2024-00906,2024-03-18,2024-03-20,Same Day,C-1440,Cameron Davis,Consumer,United States,San Antonio,Texas,78201,Central,P-14693,Office Supplies,Art,Marker Set,131.05,6,0.1,27.42
+907,ORD-2024-00907,2024-09-17,2024-09-19,Same Day,C-1918,Drew Moore,Consumer,United States,Houston,Texas,77001,Central,P-12488,Office Supplies,Paper,Sticky Notes Pack,53.41,6,0.2,6.87
+908,ORD-2023-00908,2023-01-03,2023-01-07,First Class,C-1102,Taylor Wilson,Consumer,United States,New York City,New York,10001,East,P-19549,Furniture,Chairs,Ergonomic Office Chair,1730.48,5,0.1,312.31
+909,ORD-2023-00909,2023-02-10,2023-02-15,Standard Class,C-1473,Casey Brown,Home Office,United States,Los Angeles,California,90001,West,P-14259,Furniture,Tables,Office Desk,537.77,7,0.15,98.12
+910,ORD-2024-00910,2024-10-20,2024-10-26,First Class,C-1300,Avery Miller,Home Office,United States,Chicago,Illinois,60601,Central,P-16571,Technology,Phones,Cordless Office Phone,936.75,4,0.3,266.99
+911,ORD-2023-00911,2023-08-29,2023-09-01,Second Class,C-1152,Jordan Taylor,Home Office,United States,San Antonio,Texas,78201,Central,P-11203,Technology,Machines,Laser Printer,383.97,4,0.15,76.41
+912,ORD-2023-00912,2023-12-07,2023-12-13,Same Day,C-1671,Casey Davis,Consumer,United States,Phoenix,Arizona,85001,West,P-15967,Office Supplies,Paper,Sticky Notes Pack,570.99,8,0.15,79.0
+913,ORD-2024-00913,2024-02-05,2024-02-07,Second Class,C-1835,Riley Taylor,Corporate,United States,Chicago,Illinois,60601,Central,P-16919,Office Supplies,Binders,Ring Binder Pack,66.49,1,0.1,3.59
+914,ORD-2023-00914,2023-11-19,2023-11-24,Same Day,C-1980,Morgan Anderson,Corporate,United States,Columbus,Ohio,43004,East,P-13313,Technology,Accessories,Wireless Mouse,2403.15,3,0.1,789.86
+915,ORD-2023-00915,2023-07-04,2023-07-08,Second Class,C-1151,Drew Davis,Corporate,United States,Charlotte,North Carolina,28202,South,P-18273,Furniture,Chairs,Mesh Task Chair,888.83,6,0.3,243.03
+916,ORD-2024-00916,2024-06-27,2024-07-01,Standard Class,C-1417,Casey Miller,Home Office,United States,Phoenix,Arizona,85001,West,P-11028,Technology,Accessories,Keyboard,249.15,1,0.15,10.5
+917,ORD-2024-00917,2024-03-03,2024-03-07,Same Day,C-1271,Cameron Wilson,Consumer,United States,San Diego,California,92101,West,P-18695,Technology,Accessories,Keyboard,2630.24,4,0.15,242.55
+918,ORD-2023-00918,2023-02-11,2023-02-13,First Class,C-1787,Jamie Smith,Home Office,United States,Houston,Texas,77001,Central,P-10838,Office Supplies,Paper,Premium Notepad,8.96,1,0.15,1.58
+919,ORD-2024-00919,2024-08-17,2024-08-19,Second Class,C-1969,Jordan Miller,Corporate,United States,San Diego,California,92101,West,P-10338,Technology,Machines,Laser Printer,1737.5,4,0.15,522.89
+920,ORD-2023-00920,2023-05-13,2023-05-19,Standard Class,C-1078,Casey Wilson,Consumer,United States,Los Angeles,California,90001,West,P-11989,Technology,Machines,Laser Printer,1433.65,5,0.3,149.29
+921,ORD-2023-00921,2023-01-04,2023-01-06,First Class,C-1804,Avery Thomas,Consumer,United States,Denver,Colorado,80201,West,P-15836,Furniture,Bookcases,Wood Bookcase,355.01,2,0.15,69.73
+922,ORD-2023-00922,2023-04-05,2023-04-08,Second Class,C-1350,Jordan Brown,Consumer,United States,Seattle,Washington,98101,West,P-18553,Furniture,Furnishings,Desk Lamp,155.36,5,0.3,17.28
+923,ORD-2024-00923,2024-12-07,2024-12-12,Second Class,C-1194,Jamie Davis,Home Office,United States,Denver,Colorado,80201,West,P-17920,Furniture,Furnishings,Decorative Vase,1261.16,6,0.0,485.28
+924,ORD-2024-00924,2024-08-23,2024-08-29,Standard Class,C-1037,Riley Davis,Corporate,United States,Seattle,Washington,98101,West,P-13081,Technology,Phones,Conference Phone,1460.55,4,0.3,292.84
+925,ORD-2024-00925,2024-08-07,2024-08-10,Standard Class,C-1607,Jordan Thomas,Consumer,United States,New York City,New York,10001,East,P-17756,Furniture,Bookcases,Corner Shelf,2147.67,6,0.15,516.25
+926,ORD-2024-00926,2024-07-20,2024-07-25,Second Class,C-1712,Alex Wilson,Corporate,United States,San Diego,California,92101,West,P-16219,Technology,Machines,Laser Printer,523.57,1,0.3,104.75
+927,ORD-2023-00927,2023-10-15,2023-10-18,Second Class,C-1953,Taylor Johnson,Home Office,United States,Chicago,Illinois,60601,Central,P-19878,Office Supplies,Binders,Lever Arch File,405.13,6,0.0,166.55
+928,ORD-2023-00928,2023-04-13,2023-04-16,Standard Class,C-1831,Casey Wilson,Home Office,United States,Jacksonville,Florida,32099,South,P-18993,Furniture,Chairs,Wooden Dining Chair,2659.66,6,0.1,345.15
+929,ORD-2024-00929,2024-08-14,2024-08-20,First Class,C-1758,Robin Miller,Consumer,United States,Atlanta,Georgia,30301,South,P-12242,Technology,Machines,Laminator,399.15,5,0.0,42.95
+930,ORD-2023-00930,2023-04-07,2023-04-12,First Class,C-1172,Morgan Johnson,Consumer,United States,Los Angeles,California,90001,West,P-19322,Furniture,Chairs,Wooden Dining Chair,384.11,1,0.15,115.88
+931,ORD-2023-00931,2023-04-17,2023-04-23,First Class,C-1590,Robin Anderson,Home Office,United States,Charlotte,North Carolina,28202,South,P-13072,Furniture,Furnishings,Desk Lamp,1182.75,3,0.05,386.45
+932,ORD-2024-00932,2024-07-14,2024-07-16,First Class,C-1255,Cameron Wilson,Home Office,United States,San Diego,California,92101,West,P-12042,Furniture,Furnishings,Desk Lamp,3058.26,7,0.05,234.67
+933,ORD-2024-00933,2024-03-06,2024-03-09,Second Class,C-1135,Cameron Johnson,Home Office,United States,Charlotte,North Carolina,28202,South,P-10658,Technology,Copiers,Multifunction Copier,1081.3,2,0.15,179.7
+934,ORD-2023-00934,2023-09-13,2023-09-19,Same Day,C-1109,Jordan Smith,Corporate,United States,Houston,Texas,77001,Central,P-13380,Furniture,Chairs,Mesh Task Chair,3538.39,7,0.05,1452.03
+935,ORD-2023-00935,2023-05-28,2023-05-30,Same Day,C-1361,Taylor Davis,Consumer,United States,San Diego,California,92101,West,P-13977,Technology,Phones,Cordless Office Phone,1428.92,6,0.15,192.2
+936,ORD-2024-00936,2024-05-15,2024-05-18,Same Day,C-1113,Casey Davis,Corporate,United States,San Diego,California,92101,West,P-12305,Office Supplies,Binders,Presentation Binder,7.89,1,0.15,2.85
+937,ORD-2023-00937,2023-10-14,2023-10-16,First Class,C-1164,Avery Moore,Corporate,United States,Phoenix,Arizona,85001,West,P-13613,Office Supplies,Binders,Presentation Binder,48.12,2,0.2,13.05
+938,ORD-2023-00938,2023-05-17,2023-05-18,First Class,C-1882,Sam Johnson,Home Office,United States,San Diego,California,92101,West,P-18462,Furniture,Furnishings,Wall Clock,951.98,4,0.2,112.56
+939,ORD-2023-00939,2023-11-14,2023-11-20,Second Class,C-1642,Cameron Thomas,Corporate,United States,Seattle,Washington,98101,West,P-18656,Office Supplies,Binders,Ring Binder Pack,48.79,2,0.05,3.57
+940,ORD-2023-00940,2023-06-02,2023-06-03,Second Class,C-1643,Sam Wilson,Corporate,United States,New York City,New York,10001,East,P-19856,Office Supplies,Art,Drawing Paper,120.68,6,0.0,21.11
+941,ORD-2024-00941,2024-07-31,2024-08-03,Same Day,C-1980,Avery Davis,Home Office,United States,Jacksonville,Florida,32099,South,P-10269,Furniture,Furnishings,Wall Clock,768.47,4,0.05,113.46
+942,ORD-2023-00942,2023-03-20,2023-03-21,Second Class,C-1226,Drew Taylor,Home Office,United States,Charlotte,North Carolina,28202,South,P-13514,Technology,Accessories,Wireless Mouse,6275.8,7,0.0,2480.92
+943,ORD-2024-00943,2024-01-15,2024-01-16,Standard Class,C-1095,Morgan Thomas,Corporate,United States,Houston,Texas,77001,Central,P-19802,Furniture,Bookcases,Wood Bookcase,3818.69,7,0.0,444.29
+944,ORD-2024-00944,2024-10-06,2024-10-08,First Class,C-1102,Morgan Moore,Consumer,United States,Dallas,Texas,75201,Central,P-18252,Furniture,Furnishings,Decorative Vase,484.1,5,0.2,24.6
+945,ORD-2023-00945,2023-08-23,2023-08-28,First Class,C-1197,Cameron Smith,Consumer,United States,Jacksonville,Florida,32099,South,P-12571,Office Supplies,Binders,Presentation Binder,279.94,6,0.1,34.84
+946,ORD-2023-00946,2023-02-16,2023-02-22,First Class,C-1642,Sam Davis,Corporate,United States,Houston,Texas,77001,Central,P-17074,Furniture,Tables,Office Desk,710.31,4,0.05,144.98
+947,ORD-2024-00947,2024-12-05,2024-12-06,Standard Class,C-1157,Taylor Davis,Corporate,United States,Chicago,Illinois,60601,Central,P-11776,Furniture,Furnishings,Wall Clock,216.49,1,0.05,23.71
+948,ORD-2023-00948,2023-08-23,2023-08-29,Same Day,C-1285,Jamie Brown,Corporate,United States,San Antonio,Texas,78201,Central,P-14263,Furniture,Bookcases,Corner Shelf,591.9,6,0.15,95.92
+949,ORD-2023-00949,2023-08-08,2023-08-14,Second Class,C-1754,Taylor Smith,Home Office,United States,Jacksonville,Florida,32099,South,P-18741,Furniture,Tables,Conference Table,1839.69,5,0.15,304.47
+950,ORD-2023-00950,2023-04-26,2023-05-01,Standard Class,C-1247,Drew Thomas,Home Office,United States,Denver,Colorado,80201,West,P-19048,Office Supplies,Art,Drawing Paper,151.07,3,0.0,56.96
+951,ORD-2023-00951,2023-12-14,2023-12-19,Standard Class,C-1530,Taylor Davis,Consumer,United States,Los Angeles,California,90001,West,P-17247,Technology,Phones,Cordless Office Phone,371.86,5,0.1,79.54
+952,ORD-2024-00952,2024-03-08,2024-03-14,Standard Class,C-1085,Alex Smith,Corporate,United States,Los Angeles,California,90001,West,P-12702,Technology,Phones,Conference Phone,3923.83,6,0.15,1391.49
+953,ORD-2024-00953,2024-10-14,2024-10-19,Standard Class,C-1736,Robin Thomas,Consumer,United States,Seattle,Washington,98101,West,P-15789,Furniture,Chairs,Mesh Task Chair,1787.86,4,0.15,361.55
+954,ORD-2024-00954,2024-01-24,2024-01-30,Standard Class,C-1154,Avery Anderson,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-14734,Furniture,Bookcases,Metal Bookcase,374.28,5,0.05,78.86
+955,ORD-2024-00955,2024-09-28,2024-09-29,First Class,C-1651,Morgan Moore,Corporate,United States,Dallas,Texas,75201,Central,P-11453,Office Supplies,Art,Sketch Pens,5.01,1,0.2,1.91
+956,ORD-2024-00956,2024-06-12,2024-06-15,First Class,C-1317,Riley Smith,Consumer,United States,Philadelphia,Pennsylvania,19103,East,P-19450,Technology,Accessories,Keyboard,4071.39,7,0.2,637.91
+957,ORD-2023-00957,2023-02-12,2023-02-17,Second Class,C-1128,Riley Smith,Consumer,United States,San Antonio,Texas,78201,Central,P-10994,Technology,Phones,Conference Phone,4478.38,8,0.0,945.7
+958,ORD-2023-00958,2023-02-18,2023-02-19,Same Day,C-1510,Robin Brown,Consumer,United States,Phoenix,Arizona,85001,West,P-18448,Office Supplies,Storage,Storage Box,108.02,2,0.2,9.0
+959,ORD-2024-00959,2024-01-23,2024-01-29,First Class,C-1417,Taylor Anderson,Corporate,United States,Houston,Texas,77001,Central,P-12598,Furniture,Chairs,Wooden Dining Chair,545.08,5,0.05,108.66
+960,ORD-2023-00960,2023-09-06,2023-09-10,Same Day,C-1160,Jamie Wilson,Corporate,United States,New York City,New York,10001,East,P-16122,Technology,Accessories,Keyboard,1731.21,7,0.05,445.3
+961,ORD-2023-00961,2023-10-25,2023-10-26,Same Day,C-1386,Robin Johnson,Corporate,United States,Seattle,Washington,98101,West,P-16736,Furniture,Furnishings,Desk Lamp,1700.39,6,0.1,153.4
+962,ORD-2023-00962,2023-10-14,2023-10-17,Same Day,C-1624,Sam Brown,Home Office,United States,Seattle,Washington,98101,West,P-11008,Technology,Phones,Smartphone,879.35,2,0.1,103.78
+963,ORD-2024-00963,2024-12-05,2024-12-08,First Class,C-1904,Drew Wilson,Home Office,United States,Columbus,Ohio,43004,East,P-12001,Furniture,Bookcases,Corner Shelf,142.19,1,0.1,19.55
+964,ORD-2023-00964,2023-08-16,2023-08-18,Standard Class,C-1646,Morgan Thomas,Home Office,United States,San Antonio,Texas,78201,Central,P-13243,Furniture,Chairs,Ergonomic Office Chair,1761.42,8,0.2,555.33
+965,ORD-2023-00965,2023-08-10,2023-08-12,First Class,C-1398,Drew Taylor,Consumer,United States,San Diego,California,92101,West,P-17564,Office Supplies,Storage,File Organizer,56.28,1,0.15,3.42
+966,ORD-2024-00966,2024-02-21,2024-02-26,Second Class,C-1857,Jordan Anderson,Home Office,United States,Dallas,Texas,75201,Central,P-18583,Technology,Phones,Smartphone,199.89,3,0.05,72.98
+967,ORD-2023-00967,2023-01-14,2023-01-16,Standard Class,C-1903,Sam Moore,Home Office,United States,Atlanta,Georgia,30301,South,P-13501,Technology,Copiers,Color Copier,1610.11,8,0.3,71.76
+968,ORD-2024-00968,2024-01-12,2024-01-17,First Class,C-1231,Jordan Anderson,Consumer,United States,San Antonio,Texas,78201,Central,P-16504,Office Supplies,Paper,Copy Paper,132.36,2,0.1,22.83
+969,ORD-2024-00969,2024-05-03,2024-05-06,First Class,C-1343,Morgan Taylor,Corporate,United States,Dallas,Texas,75201,Central,P-16852,Furniture,Tables,Conference Table,1727.85,4,0.05,358.95
+970,ORD-2023-00970,2023-04-05,2023-04-08,Same Day,C-1989,Jamie Moore,Home Office,United States,Los Angeles,California,90001,West,P-10759,Furniture,Bookcases,Wood Bookcase,279.64,7,0.3,26.78
+971,ORD-2024-00971,2024-12-11,2024-12-12,Standard Class,C-1837,Jamie Thomas,Consumer,United States,Dallas,Texas,75201,Central,P-16328,Furniture,Tables,Conference Table,521.08,1,0.0,62.07
+972,ORD-2024-00972,2024-12-02,2024-12-06,Second Class,C-1446,Jamie Anderson,Home Office,United States,Chicago,Illinois,60601,Central,P-11782,Furniture,Bookcases,Corner Shelf,2102.74,4,0.0,639.69
+973,ORD-2024-00973,2024-10-03,2024-10-07,Same Day,C-1798,Drew Smith,Consumer,United States,San Diego,California,92101,West,P-15613,Office Supplies,Paper,Sticky Notes Pack,92.72,4,0.2,31.46
+974,ORD-2023-00974,2023-09-01,2023-09-05,Standard Class,C-1519,Avery Smith,Corporate,United States,Phoenix,Arizona,85001,West,P-19248,Technology,Accessories,Keyboard,630.7,1,0.05,242.93
+975,ORD-2024-00975,2024-12-25,2024-12-26,Same Day,C-1785,Cameron Thomas,Home Office,United States,Jacksonville,Florida,32099,South,P-19383,Office Supplies,Storage,Storage Box,128.9,3,0.0,18.76
+976,ORD-2024-00976,2024-01-20,2024-01-26,Standard Class,C-1301,Riley Thomas,Consumer,United States,Seattle,Washington,98101,West,P-18199,Office Supplies,Art,Marker Set,168.58,5,0.05,14.67
+977,ORD-2023-00977,2023-11-14,2023-11-19,Standard Class,C-1417,Jamie Moore,Home Office,United States,Atlanta,Georgia,30301,South,P-10376,Technology,Accessories,Wireless Mouse,2982.23,4,0.0,954.0
+978,ORD-2024-00978,2024-04-29,2024-05-01,Second Class,C-1333,Morgan Anderson,Home Office,United States,Dallas,Texas,75201,Central,P-19869,Office Supplies,Binders,Presentation Binder,132.7,7,0.0,30.39
+979,ORD-2024-00979,2024-01-06,2024-01-12,Same Day,C-1349,Taylor Thomas,Consumer,United States,Atlanta,Georgia,30301,South,P-18998,Furniture,Tables,Side Table,415.28,1,0.1,43.27
+980,ORD-2023-00980,2023-05-31,2023-06-04,Second Class,C-1015,Robin Johnson,Home Office,United States,Seattle,Washington,98101,West,P-17895,Technology,Machines,Laminator,1315.23,3,0.15,252.67
+981,ORD-2024-00981,2024-03-12,2024-03-13,Second Class,C-1246,Jamie Anderson,Home Office,United States,Seattle,Washington,98101,West,P-15091,Technology,Accessories,Wireless Mouse,709.24,6,0.2,41.75
+982,ORD-2024-00982,2024-06-05,2024-06-08,Standard Class,C-1119,Jamie Johnson,Corporate,United States,Denver,Colorado,80201,West,P-18255,Technology,Phones,Smartphone,1570.54,3,0.15,312.15
+983,ORD-2023-00983,2023-03-18,2023-03-19,Standard Class,C-1878,Casey Thomas,Home Office,United States,Houston,Texas,77001,Central,P-15265,Technology,Accessories,USB-C Hub,2977.68,6,0.0,630.96
+984,ORD-2024-00984,2024-04-09,2024-04-13,Same Day,C-1453,Alex Taylor,Home Office,United States,New York City,New York,10001,East,P-14612,Furniture,Tables,Side Table,1381.71,8,0.3,394.68
+985,ORD-2023-00985,2023-06-16,2023-06-17,Same Day,C-1945,Avery Taylor,Consumer,United States,San Antonio,Texas,78201,Central,P-12637,Technology,Copiers,Multifunction Copier,2020.56,7,0.15,426.96
+986,ORD-2024-00986,2024-12-17,2024-12-22,First Class,C-1366,Jordan Brown,Home Office,United States,Jacksonville,Florida,32099,South,P-12805,Furniture,Bookcases,Wood Bookcase,2141.64,7,0.2,644.12
+987,ORD-2023-00987,2023-12-20,2023-12-24,Standard Class,C-1388,Cameron Brown,Consumer,United States,Houston,Texas,77001,Central,P-13585,Furniture,Furnishings,Decorative Vase,68.82,2,0.15,23.66
+988,ORD-2024-00988,2024-03-08,2024-03-10,First Class,C-1314,Robin Anderson,Corporate,United States,Seattle,Washington,98101,West,P-19708,Technology,Machines,Laser Printer,2491.95,8,0.15,789.39
+989,ORD-2023-00989,2023-06-22,2023-06-27,Second Class,C-1698,Morgan Taylor,Corporate,United States,New York City,New York,10001,East,P-11664,Office Supplies,Binders,Ring Binder Pack,552.41,7,0.1,155.53
+990,ORD-2024-00990,2024-04-26,2024-05-01,Second Class,C-1104,Avery Thomas,Home Office,United States,San Antonio,Texas,78201,Central,P-13168,Furniture,Tables,Conference Table,1676.62,8,0.3,65.98
+991,ORD-2024-00991,2024-06-15,2024-06-19,Standard Class,C-1868,Drew Davis,Home Office,United States,Phoenix,Arizona,85001,West,P-12903,Furniture,Bookcases,Corner Shelf,2176.67,8,0.3,154.63
+992,ORD-2024-00992,2024-11-28,2024-12-01,Same Day,C-1697,Sam Moore,Consumer,United States,Dallas,Texas,75201,Central,P-17431,Office Supplies,Binders,Presentation Binder,276.93,4,0.2,25.39
+993,ORD-2024-00993,2024-12-17,2024-12-18,Standard Class,C-1674,Drew Brown,Consumer,United States,San Diego,California,92101,West,P-12956,Office Supplies,Art,Marker Set,92.98,7,0.2,25.64
+994,ORD-2024-00994,2024-10-06,2024-10-09,Same Day,C-1583,Jordan Wilson,Consumer,United States,Houston,Texas,77001,Central,P-11193,Office Supplies,Paper,Copy Paper,173.85,7,0.3,27.77
+995,ORD-2024-00995,2024-10-28,2024-10-30,First Class,C-1802,Morgan Moore,Home Office,United States,Dallas,Texas,75201,Central,P-10264,Furniture,Tables,Conference Table,2521.65,7,0.15,472.95
+996,ORD-2023-00996,2023-05-10,2023-05-11,First Class,C-1903,Casey Brown,Home Office,United States,Chicago,Illinois,60601,Central,P-15533,Office Supplies,Binders,Lever Arch File,115.5,4,0.3,13.86
+997,ORD-2024-00997,2024-09-16,2024-09-21,Standard Class,C-1365,Alex Taylor,Consumer,United States,Denver,Colorado,80201,West,P-13854,Technology,Phones,Conference Phone,862.1,2,0.1,48.69
+998,ORD-2024-00998,2024-07-11,2024-07-15,Standard Class,C-1736,Jordan Thomas,Home Office,United States,Atlanta,Georgia,30301,South,P-17559,Office Supplies,Art,Sketch Pens,193.53,4,0.2,33.18
+999,ORD-2024-00999,2024-09-17,2024-09-22,Second Class,C-1505,Taylor Miller,Home Office,United States,San Diego,California,92101,West,P-10625,Office Supplies,Art,Drawing Paper,99.69,3,0.2,5.38
+1000,ORD-2024-01000,2024-10-20,2024-10-25,Same Day,C-1745,Riley Moore,Home Office,United States,Seattle,Washington,98101,West,P-15437,Office Supplies,Binders,Presentation Binder,51.29,3,0.3,15.15
